@@ -570,6 +570,14 @@
     },
     {
       "date": "2026-11-27",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-morning-flyer-2026-11-27-bf-flag.jpg",
+      "rule": "morning_flyer",
+      "campaign": "today",
+      "platform": "retired",
+      "note": "Wrong Tina Tarot cream. Replaced by runes-bf-flag. Never reuse."
+    },
+    {
+      "date": "2026-11-27",
       "url": "https://shopsacredground.com/wp-content/uploads/sg-morning-flyer-2026-11-27-runes-bf-flag.jpg",
       "rule": "morning_flyer",
       "campaign": "today",
@@ -584,11 +592,49 @@
     },
     {
       "date": "2026-11-27",
-      "url": "https://shopsacredground.com/wp-content/uploads/sg-morning-flyer-2026-11-27-bf-flag.jpg",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-afternoon-spotlight-2026-11-27-bf-flag-tina-lisa.jpg",
+      "rule": "afternoon_spotlight_plate",
+      "campaign": "afternoon_spotlight"
+    },
+    {
+      "date": "2026-11-27",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-night-2026-11-27-bf-flag.jpg",
+      "rule": "week_ahead_creative_bf_night_2026-11-27",
+      "campaign": "week_ahead"
+    },
+    {
+      "date": "2026-11-28",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-afternoon-spotlight-2026-11-28-bf-flag-deep-rest.jpg",
+      "rule": "afternoon_spotlight_plate",
+      "campaign": "afternoon_spotlight"
+    },
+    {
+      "date": "2026-11-28",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-morning-flyer-2026-11-28-bf-flag.jpg",
       "rule": "morning_flyer",
       "campaign": "today",
-      "platform": "retired",
-      "note": "Wrong Tina Tarot cream. Replaced by runes-bf-flag. Never reuse."
+      "platform": "facebook"
+    },
+    {
+      "date": "2026-11-28",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-morning-flyer-2026-11-28-bf-flag.jpg",
+      "rule": "morning_flyer",
+      "campaign": "today",
+      "platform": "instagram"
+    },
+    {
+      "date": "2026-11-28",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-morning-flyer-2026-11-28-bf-flag.jpg",
+      "rule": "morning_flyer",
+      "campaign": "today",
+      "platform": "threads"
+    },
+    {
+      "date": "2026-11-28",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-morning-flyer-2026-11-28-bf-flag.jpg",
+      "rule": "morning_flyer",
+      "campaign": "today",
+      "platform": "tiktok"
     }
   ],
   "https://shopsacredground.com/wp-content/uploads/ai-generated-Sacred-Ground-EQUAL-WEIGHT-mul-1787594477.jpg": {
