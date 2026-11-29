@@ -7,6 +7,8 @@ alwaysApply: true
 
 Libra Season was on the master calendar as `needs_creative` and never got a plate. 5pm still posted a store still. That is the bug.
 
+When a 5pm plate shows the store, use media **21718** only (`storefront-lock.mdc`).
+
 ## How we know
 
 `python3 -m marketing check-slot-readiness --days 7`

@@ -22,21 +22,21 @@ Acceptable in-photo anchors (any one is enough if obvious at a glance):
 - **“Sacred Ground” / “SACRED GROUND”** glowing in sky, clouds, mountains, or neon
 - Searchlights / light beams projecting the name or circular logo (“bat signal”)
 
-## Hard rule (Founder — Aug 10, 2026) — real storefront resemblance
+## Hard rule (Founder — Nov 28, 2026) — this storefront only
 
 Creative surroundings are OK (mountains, side streets, water, celestial skies).
 
-**When a shop / building facade appears in frame**, it must resemble the **real
-Sacred Ground storefront** customers would recognize:
-
-- Front of shop, **eggplant-purple awning**, tan stone architecture
-- **Optima Regular** `SACRED GROUND` on the awning — tight lockup, tipped to the roof when the photo is angled. Do not paste/stretch the logo PNGs. Do not let the model invent letters.
-- Reference look: `assets/sg-night-fall.png`, `assets/sg-night-summer.png`,
-  `assets/sg-example-night-fall-storefront.png`, `assets/refs/exterior-*.png`
+**When a shop / building facade appears in frame** (night, morning, afternoon, or
+any other plate), use **only** media **21718**
+(`assets/refs/sacred-ground-storefront-lock.png`). Pass `selectedImages: [21718]`.
+Keep that building. Cart, weather (rain / snow / moonlight), and holiday dress
+(Christmas trees, Valentine hearts) may change. Sky and world behind the roof
+may change. The awning already says SACRED GROUND — no extra banner, no invented shop.
+Full lock: `.cursor/rules/storefront-lock.mdc`.
 
 **Banned:** invented / fantasy shop facades (Victorian fairy-tale fronts, corrugated
-metal rooftops, generic neon-only silhouettes, random apothecary buildings that are
-not Sacred Ground’s awning + architecture).
+metal rooftops, generic neon-only silhouettes, random apothecary buildings, any
+other storefront photo or AI shop).
 
 Also restore the **circular sun logo** bottom-left of the photo area
 (`config/brand/sacred-ground-logo-circle-transparent.png`, ~10–13% width, 80–90%

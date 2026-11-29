@@ -5,6 +5,8 @@ alwaysApply: true
 
 # Morning flyers (today + tomorrow @ 9am CT)
 
+When a morning plate shows the store, use media **21718** only (`storefront-lock.mdc`).
+
 Date-keyed finished flyers in `config/morning_flyers.json` are the **main** morning look.
 The morning Autopilot post runs at **9:00 AM America/Chicago** and promotes **today’s
 full day**, then **tomorrow**. Prefer today’s date-key flyer when today has events;

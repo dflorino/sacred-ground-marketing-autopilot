@@ -1,0 +1,40 @@
+---
+description: HARD — Only storefront photo for morning, afternoon, night, or any shop facade
+alwaysApply: true
+---
+
+# Storefront lock (HARD — Founder Nov 28, 2026)
+
+This is the **only** Sacred Ground storefront picture. Use it whenever the store
+appears: **morning**, **afternoon**, **night**, and any other image of the shop.
+
+| | |
+|---|---|
+| WP media | **21718** |
+| Title | sacred ground storefront |
+| File | `Screenshot-2026-02-20-at-10.04.27-AM.png` |
+| URL | `https://shopsacredground.com/wp-content/uploads/Screenshot-2026-02-20-at-10.04.27-AM.png` |
+| Local | `assets/refs/sacred-ground-storefront-lock.png` |
+| Size | 946 × 1092 PNG |
+
+Pass `selectedImages: [21718]` on every generate that shows the store. Keep this
+building. The awning already says **SACRED GROUND**. Do not add a banner, a second
+sign, or a blank fascia. Do not stamp Optima over this photo. Do not invent a
+different shop.
+
+## Keep this building — dress the day
+
+The stone, navy awning, doors **160**, windows, and sidewalk stay this store.
+
+Allowed on top of that same facade:
+
+- **Cart** — change what is on it (crystals, wreaths, flowers, whatever the day is)
+- **Weather / light** — rain, snow, moonlight, wet brick, storm, clear night
+- **Season** — Christmas trees, Valentine hearts, and other holiday dress
+- **Sky / world behind the roof** — celestial sets, mountains, movie worlds
+
+## Do not use as the facade
+
+- Generated shops (Hogwarts-style fake buildings, `_real-shop-crop`, fall-store AI facades)
+- `assets/refs/exterior-1.png` / `exterior-2.png` / `exterior-3.png`
+- Any other media ID as the storefront

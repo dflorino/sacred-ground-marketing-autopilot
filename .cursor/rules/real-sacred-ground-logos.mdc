@@ -5,7 +5,11 @@ alwaysApply: true
 
 # Shop name in Optima Regular (HARD — Founder Oct 30, 2026)
 
-On awnings, windows, signs, and any place the shop name appears: **set SACRED GROUND in Optima Regular**, tight, like the Saturn lockup. Do **not** paste or stretch the long / stacked logo PNGs.
+**Storefront in the picture (Founder Nov 28 2026):** use media **21718** only —
+morning, afternoon, night, any shop facade. The awning already says SACRED GROUND.
+Do not generate a different shop. See `.cursor/rules/storefront-lock.mdc`.
+
+On other awnings, windows, signs: **set SACRED GROUND in Optima Regular**, tight, like the Saturn lockup. Do **not** paste or stretch the long / stacked logo PNGs.
 
 The image model still must never invent the letters. That is how plates come back as SACREED / GROUNDD / REALED.
 

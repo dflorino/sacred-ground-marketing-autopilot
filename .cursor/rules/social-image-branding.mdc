@@ -130,3 +130,4 @@ Reference: `assets/_look/cosmic-batch-one/01-saturn.jpg`
 - Overlay logo + campaign text + cream footer still apply for non-prebranded plates;
   overlays do **not** replace the in-photo SG identity requirement
 - Same footer rule: website + phone under the image
+- Store in the picture (morning, afternoon, or night): media **21718** only. See `storefront-lock.mdc`.
