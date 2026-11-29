@@ -10,9 +10,15 @@ Every Sacred Ground social graphic for Autopilot / ML Social / Zernio **must** i
 1. **Sacred Ground circular logo** — `config/brand/sacred-ground-logo-circle-transparent.png` (corner mark)
 2. **Optima Regular on awnings / windows / signs** — tight `SACRED GROUND` lockup. Do not paste the logo PNGs. Never invent SACRED GROUND type. See `real-sacred-ground-logos.mdc`.
 3. **Short text overlay** on the photo (no black/dark panel behind text)
-4. **Website + phone in a clean footer band under the photo** (always)
+4. **Website + phone** — morning / afternoon: cream footer under the photo. **Nights: on the photo in gold. Never a beige band.** See `night-no-beige-banner.mdc`.
 
-## Contact footer (required — always)
+## Contact footer
+
+**Nights (HARD — Founder Nov 29 2026):** no cream / beige banner. Full 4:5 photo.
+Gold title on the stone. Gold `shopsacredground.com  ·  847-749-3922` (Avenir Next
+Bold 36) on the brick. See `.cursor/rules/night-no-beige-banner.mdc`.
+
+**Morning and afternoon (required):**
 
 - Extend the canvas below the photo (cream/light band)
 - Always include, centered and readable:
@@ -59,7 +65,7 @@ Reference: `assets/_look/cosmic-batch-one/01-saturn.jpg`
 |---|---|
 | **Top (on photo)** | Campaign word — e.g. `TOMORROW` (morning) or `NEXT 7 DAYS` |
 | **Middle (on photo)** | Who / what + day·time · Arlington Heights |
-| **Below photo** | Footer band with website + phone |
+| **Below photo** | Morning / afternoon: cream footer with website + phone. **Nights: no band** — gold website + phone on the brick |
 
 ## Contrast rule (required)
 
@@ -127,7 +133,7 @@ Reference: `assets/_look/cosmic-batch-one/01-saturn.jpg`
   holiday / full moon) — **the photo itself must carry a Sacred Ground visual anchor**
   (storefront, logo-sun / bat-signal, glowing “Sacred Ground” in the landscape).
   Pure generic aurora/sky with no SG cue is not enough. See `night-image-sacred-ground.mdc`.
-- Overlay logo + campaign text + cream footer still apply for non-prebranded plates;
+- Overlay logo + campaign text still apply for non-prebranded plates;
   overlays do **not** replace the in-photo SG identity requirement
-- Same footer rule: website + phone under the image
+- **Nights:** no cream footer. Gold website + phone on the photo (`night-no-beige-banner.mdc`)
 - Store in the picture (morning, afternoon, or night): media **21718** only. See `storefront-lock.mdc`.

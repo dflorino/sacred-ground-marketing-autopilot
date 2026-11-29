@@ -8,7 +8,7 @@ Every night plate must include a **clear Sacred Ground visual anchor inside the 
 
 **When a shop appears:** use real Sacred Ground storefront resemblance (eggplant awning, tan stone architecture). Invented fantasy facades are banned. Creative surroundings (sky, mountains, water) are fine without a shop.
 
-Autopilot overlay logo + cream footer (see `.cursor/rules/social-image-branding.mdc`) still apply for non-prebranded posts, but **do not replace** in-photo SG identity. Bake the circular sun logo bottom-left when overlays do not run.
+Autopilot overlay logo still applies for non-prebranded posts, but **does not replace** in-photo SG identity. Bake the circular sun logo bottom-left when overlays do not run. **Nights never get a cream / beige footer** — gold website + phone on the brick (`night-no-beige-banner.mdc`).
 
 ## Hard rule (Founder — Aug 9, 2026) — night mood + rotation
 

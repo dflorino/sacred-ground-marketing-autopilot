@@ -56,9 +56,10 @@ opacity) on social plates — bake into prebranded plates when overlays do not r
 
 - Pure generic northern lights, Milky Way, star trails, moonlit lake, meadow, temple,
   or sacred-geometry sky **with no SG name, logo-sun, or storefront**
-- Relying only on the Autopilot overlay logo + “NEXT …” text + cream footer
-  (those still apply for non-prebranded posts — see `social-image-branding.mdc` —
-  but they do **not** replace an in-photo SG anchor)
+- Relying only on the Autopilot overlay logo + “NEXT …” text
+  (logo + gold website/phone on the photo still apply — see
+  `night-no-beige-banner.mdc` — but they do **not** replace an in-photo SG anchor)
+- A cream / beige footer band under a night plate (banned Nov 29 2026)
 - Large daytime sun / sunrise / sun-in-sky plates (even with the SG folk-art face)
 
 ## Pool hygiene
@@ -102,8 +103,8 @@ event titles on the image (e.g. `CELESTIAL NIGHT — FULL MOON IN TAURUS`,
 `TOTAL SOLAR ECLIPSE IN LEO`) — that is not “week-ahead” meta.
 
 If a generic plate ships with leaked meta text, scrub or regenerate before wiring
-into `creative_pool`. Autopilot overlays (NEXT … / footer) still apply for
-non-prebranded posts.
+into `creative_pool`. Autopilot overlays (NEXT …) still apply for
+non-prebranded posts. Nights never get a cream footer.
 
 ## Do not
 

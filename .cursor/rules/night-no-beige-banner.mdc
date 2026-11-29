@@ -1,0 +1,35 @@
+---
+description: Night plates never get a beige/cream footer — gold type on the photo
+alwaysApply: true
+---
+
+# Night plates — no beige banner (HARD — Founder Nov 29 2026)
+
+Celestial nights, week-ahead nights, and any other **night storefront plate**
+are a full 4:5 photograph. **Never** extend the canvas with a cream / beige
+footer band.
+
+Bar: `assets/_look/december-2026/nights/n-dec31-nye.jpg`
+
+## On the photo
+
+| Zone | Type |
+|---|---|
+| Light stone fascia above the awning | Event title — Avenir Next Bold **52**, Sacred Ground gold `(238, 191, 42)` |
+| Brick sidewalk at the bottom | `shopsacredground.com  ·  847-749-3922` — Avenir Next Bold **36**, same gold |
+| Bottom-left of the photo | Circular sun, ~10–13% width, 80–90% opacity |
+
+Canvas **1080 × 1350**. Photo fills it. No extra strip.
+
+## BAN
+
+- Cream / beige / light footer under the photo (`188px` band, fill `(245, 236, 214)`)
+- Black or tiny type for website / phone on the brick
+- Skinny colored schedule bars (already banned)
+
+## Still true
+
+Morning and afternoon plates keep their cream footer. This lock is **nights only**.
+Website + phone still belong on the graphic — they live **on the photo**, in gold.
+
+Compositor: `assets/_look/december-2026/nights/compose_nights.py` — `FOOTER_H = 0`.
