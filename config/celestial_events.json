@@ -652,47 +652,269 @@
       "one_liner_night": "Sagittarius new moon with golden light-arrow over Sacred Ground",
       "one_liner_morning": "Dawn Sagittarius new moon over Sacred Ground storefront",
       "night": {
-        "look": "Sagittarius new moon with golden light-arrow over Sacred Ground",
-        "sg_anchor": "lit Sacred Ground storefront (eggplant awning)",
+        "look": "Sagittarius new moon over the real Sacred Ground storefront",
+        "sg_anchor": "lit Sacred Ground storefront (eggplant awning) — media 21718 only",
         "urls": [
-          "https://shopsacredground.com/wp-content/uploads/ai-generated-Sacred-Ground-CELESTIAL-NIGHT-1788731349.jpg"
+          "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-08-newmoon-sag.jpg"
         ],
-        "local": "assets/celestial-2026/sg-night-celestial-2026-12-09-new-moon-sagittarius.png",
-        "url": "https://shopsacredground.com/wp-content/uploads/ai-generated-Add-elegant-gold-serif-title-a-1788751882.jpg",
-        "sg_identity": "pass",
-        "status": "ready",
-        "wp_media_id": 27702,
-        "logo_baked": true,
-        "pride_baked_in": true,
-        "prior_url": "https://shopsacredground.com/wp-content/uploads/ai-generated-Sacred-Ground-CELESTIAL-NIGHT-1788731349.jpg",
-        "title_on_image": true,
-        "title_restored_at": "2026-09-07T03:35:31.746647+00:00",
-        "prior_urls": [
-          "https://shopsacredground.com/wp-content/uploads/ai-generated-Sacred-Ground-CELESTIAL-NIGHT-1788731349.jpg"
-        ]
-      },
-      "morning": {
-        "look": "Dawn Sagittarius new moon over Sacred Ground storefront",
-        "sg_anchor": "lit Sacred Ground storefront (eggplant awning)",
-        "urls": [
-          "https://shopsacredground.com/wp-content/uploads/ai-generated-Sacred-Ground-CELESTIAL-MORNIN-1788731341.jpg"
-        ],
-        "local": "assets/celestial-2026/sg-morning-celestial-2026-12-09-new-moon-sagittarius.png",
-        "url": "https://shopsacredground.com/wp-content/uploads/ai-generated-Add-elegant-gold-serif-title-a-1788751848.jpg",
+        "local": "assets/sg-night-2026-12-08-newmoon-sag.jpg",
+        "url": "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-08-newmoon-sag.jpg",
         "prebranded": true,
         "sg_identity": "pass",
         "status": "ready",
-        "wp_media_id": 27698,
+        "wp_media_id": 36174,
         "logo_baked": true,
         "pride_baked_in": true,
-        "prior_url": "https://shopsacredground.com/wp-content/uploads/ai-generated-Sacred-Ground-CELESTIAL-MORNIN-1788731341.jpg",
         "title_on_image": true,
-        "title_restored_at": "2026-09-07T03:35:31.746647+00:00",
+        "do_not_remake": true,
+        "founder_approved": true,
+        "founder_approved_at": "2026-11-29T22:40:00-06:00",
+        "prior_url": "https://shopsacredground.com/wp-content/uploads/ai-generated-Add-elegant-gold-serif-title-a-1788751882.jpg",
         "prior_urls": [
-          "https://shopsacredground.com/wp-content/uploads/ai-generated-Sacred-Ground-CELESTIAL-MORNIN-1788731341.jpg"
+          "https://shopsacredground.com/wp-content/uploads/ai-generated-Add-elegant-gold-serif-title-a-1788751882.jpg"
         ]
       },
-      "updated_at": "2026-09-06T21:49:39Z"
+      "morning": {
+        "look": "",
+        "sg_anchor": "lit Sacred Ground storefront (eggplant awning)",
+        "urls": [],
+        "local": "",
+        "url": "",
+        "prebranded": true,
+        "sg_identity": "pass",
+        "status": "skipped_december_flyer_wins",
+        "do_not_publish": true,
+        "logo_baked": true,
+        "pride_baked_in": true,
+        "title_on_image": true,
+        "note": "Founder Nov 29: Dec 9 9am uses KEEP morning flyer 36144. Old Sag celestial morning skipped so it cannot steal the slot. Night-before Dec 8 Sag plate stays.",
+        "prior_url": "https://shopsacredground.com/wp-content/uploads/ai-generated-Add-elegant-gold-serif-title-a-1788751848.jpg",
+        "prior_urls": [
+          "https://shopsacredground.com/wp-content/uploads/ai-generated-Add-elegant-gold-serif-title-a-1788751848.jpg"
+        ],
+        "wp_media_id": 27698
+      },
+      "updated_at": "2026-11-29T22:40:00-06:00"
+    },
+    "portal_1212_2026": {
+      "label": "12/12 Portal",
+      "event_date": "2026-12-12",
+      "post_night_before": "2026-12-11",
+      "caption_tomorrow": "Tomorrow’s 12/12 portal…",
+      "caption_today": "Today’s 12/12 portal…",
+      "one_liner_night": "12/12 portal night over the real Sacred Ground storefront",
+      "one_liner_morning": "",
+      "night": {
+        "look": "12/12 portal night over the real Sacred Ground storefront",
+        "sg_anchor": "lit Sacred Ground storefront (eggplant awning) — media 21718 only",
+        "urls": [
+          "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-11-1212-portal.jpg"
+        ],
+        "local": "assets/sg-night-2026-12-11-1212-portal.jpg",
+        "url": "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-11-1212-portal.jpg",
+        "prebranded": true,
+        "sg_identity": "pass",
+        "status": "ready",
+        "wp_media_id": 36171,
+        "logo_baked": true,
+        "pride_baked_in": true,
+        "title_on_image": true,
+        "do_not_remake": true,
+        "founder_approved": true,
+        "founder_approved_at": "2026-11-29T22:40:00-06:00"
+      },
+      "morning": {
+        "look": "",
+        "sg_anchor": "lit Sacred Ground storefront (eggplant awning)",
+        "urls": [],
+        "local": "",
+        "url": "",
+        "prebranded": true,
+        "sg_identity": "pass",
+        "status": "skipped_december_flyer_wins",
+        "do_not_publish": true,
+        "logo_baked": true,
+        "pride_baked_in": true,
+        "title_on_image": true,
+        "note": "Founder Nov 29: December 9am KEEP flyer wins. Celestial morning skipped so it cannot steal the slot. Night-before plate stays."
+      },
+      "updated_at": "2026-11-29T22:40:00-06:00"
+    },
+    "geminids_peak_2026": {
+      "label": "Geminids",
+      "event_date": "2026-12-13",
+      "post_night_before": "2026-12-12",
+      "caption_tomorrow": "Tomorrow Geminids peak…",
+      "caption_today": "Today’s Geminids peak…",
+      "one_liner_night": "Geminids over the real Sacred Ground storefront",
+      "one_liner_morning": "",
+      "night": {
+        "look": "Geminids over the real Sacred Ground storefront",
+        "sg_anchor": "lit Sacred Ground storefront (eggplant awning) — media 21718 only",
+        "urls": [
+          "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-12-geminids.jpg"
+        ],
+        "local": "assets/sg-night-2026-12-12-geminids.jpg",
+        "url": "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-12-geminids.jpg",
+        "prebranded": true,
+        "sg_identity": "pass",
+        "status": "ready",
+        "wp_media_id": 36173,
+        "logo_baked": true,
+        "pride_baked_in": true,
+        "title_on_image": true,
+        "do_not_remake": true,
+        "founder_approved": true,
+        "founder_approved_at": "2026-11-29T22:40:00-06:00"
+      },
+      "morning": {
+        "look": "",
+        "sg_anchor": "lit Sacred Ground storefront (eggplant awning)",
+        "urls": [],
+        "local": "",
+        "url": "",
+        "prebranded": true,
+        "sg_identity": "pass",
+        "status": "skipped_december_flyer_wins",
+        "do_not_publish": true,
+        "logo_baked": true,
+        "pride_baked_in": true,
+        "title_on_image": true,
+        "note": "Founder Nov 29: December 9am KEEP flyer wins. Celestial morning skipped so it cannot steal the slot. Night-before plate stays."
+      },
+      "updated_at": "2026-11-29T22:40:00-06:00"
+    },
+    "winter_solstice_2026": {
+      "label": "Winter Solstice",
+      "event_date": "2026-12-21",
+      "post_night_before": "2026-12-20",
+      "caption_tomorrow": "Tomorrow is the winter solstice…",
+      "caption_today": "Today is the winter solstice…",
+      "one_liner_night": "Winter solstice night over the real Sacred Ground storefront",
+      "one_liner_morning": "",
+      "night": {
+        "look": "Winter solstice night over the real Sacred Ground storefront",
+        "sg_anchor": "lit Sacred Ground storefront (eggplant awning) — media 21718 only",
+        "urls": [
+          "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-20-solstice.jpg"
+        ],
+        "local": "assets/sg-night-2026-12-20-solstice.jpg",
+        "url": "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-20-solstice.jpg",
+        "prebranded": true,
+        "sg_identity": "pass",
+        "status": "ready",
+        "wp_media_id": 36172,
+        "logo_baked": true,
+        "pride_baked_in": true,
+        "title_on_image": true,
+        "do_not_remake": true,
+        "founder_approved": true,
+        "founder_approved_at": "2026-11-29T22:40:00-06:00"
+      },
+      "morning": {
+        "look": "",
+        "sg_anchor": "lit Sacred Ground storefront (eggplant awning)",
+        "urls": [],
+        "local": "",
+        "url": "",
+        "prebranded": true,
+        "sg_identity": "pass",
+        "status": "skipped_december_flyer_wins",
+        "do_not_publish": true,
+        "logo_baked": true,
+        "pride_baked_in": true,
+        "title_on_image": true,
+        "note": "Founder Nov 29: December 9am KEEP flyer wins. Celestial morning skipped so it cannot steal the slot. Night-before plate stays."
+      },
+      "updated_at": "2026-11-29T22:40:00-06:00"
+    },
+    "full_moon_cancer_supermoon_2026": {
+      "label": "Full Moon in Cancer",
+      "event_date": "2026-12-24",
+      "post_night_before": "2026-12-23",
+      "caption_tomorrow": "Tomorrow’s full moon in Cancer…",
+      "caption_today": "Today’s full moon in Cancer…",
+      "one_liner_night": "Cancer supermoon over the real Sacred Ground storefront",
+      "one_liner_morning": "",
+      "night": {
+        "look": "Cancer supermoon over the real Sacred Ground storefront",
+        "sg_anchor": "lit Sacred Ground storefront (eggplant awning) — media 21718 only",
+        "urls": [
+          "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-23-fullmoon.jpg"
+        ],
+        "local": "assets/sg-night-2026-12-23-fullmoon.jpg",
+        "url": "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-23-fullmoon.jpg",
+        "prebranded": true,
+        "sg_identity": "pass",
+        "status": "ready",
+        "wp_media_id": 36175,
+        "logo_baked": true,
+        "pride_baked_in": true,
+        "title_on_image": true,
+        "do_not_remake": true,
+        "founder_approved": true,
+        "founder_approved_at": "2026-11-29T22:40:00-06:00"
+      },
+      "morning": {
+        "look": "",
+        "sg_anchor": "lit Sacred Ground storefront (eggplant awning)",
+        "urls": [],
+        "local": "",
+        "url": "",
+        "prebranded": true,
+        "sg_identity": "pass",
+        "status": "skipped_december_flyer_wins",
+        "do_not_publish": true,
+        "logo_baked": true,
+        "pride_baked_in": true,
+        "title_on_image": true,
+        "note": "Founder Nov 29: December 9am KEEP flyer wins. Celestial morning skipped so it cannot steal the slot. Night-before plate stays."
+      },
+      "updated_at": "2026-11-29T22:40:00-06:00"
+    },
+    "new_years_eve_2026": {
+      "label": "New Year's Eve",
+      "event_date": "2026-12-31",
+      "post_night_before": "2026-12-30",
+      "caption_tomorrow": "Tomorrow is New Year’s Eve…",
+      "caption_today": "Today is New Year’s Eve…",
+      "one_liner_night": "New Year's Eve night over the real Sacred Ground storefront",
+      "one_liner_morning": "",
+      "night": {
+        "look": "New Year's Eve night over the real Sacred Ground storefront",
+        "sg_anchor": "lit Sacred Ground storefront (eggplant awning) — media 21718 only",
+        "urls": [
+          "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-30-nye.jpg"
+        ],
+        "local": "assets/sg-night-2026-12-30-nye.jpg",
+        "url": "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-30-nye.jpg",
+        "prebranded": true,
+        "sg_identity": "pass",
+        "status": "ready",
+        "wp_media_id": 36176,
+        "logo_baked": true,
+        "pride_baked_in": true,
+        "title_on_image": true,
+        "do_not_remake": true,
+        "founder_approved": true,
+        "founder_approved_at": "2026-11-29T22:40:00-06:00"
+      },
+      "morning": {
+        "look": "",
+        "sg_anchor": "lit Sacred Ground storefront (eggplant awning)",
+        "urls": [],
+        "local": "",
+        "url": "",
+        "prebranded": true,
+        "sg_identity": "pass",
+        "status": "skipped_december_flyer_wins",
+        "do_not_publish": true,
+        "logo_baked": true,
+        "pride_baked_in": true,
+        "title_on_image": true,
+        "note": "Founder Nov 29: December 9am KEEP flyer wins. Celestial morning skipped so it cannot steal the slot. Night-before plate stays."
+      },
+      "updated_at": "2026-11-29T22:40:00-06:00"
     }
   },
   "founder_unlocked_oct_nights_at": "2026-09-26T11:41:00-05:00"

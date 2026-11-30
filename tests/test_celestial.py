@@ -22,9 +22,11 @@ class CelestialCadenceTests(unittest.TestCase):
         celestial_config.cache_clear()
         atmosphere_config.cache_clear()
 
-    def test_schedule_has_ten_events(self) -> None:
+    def test_schedule_has_locked_events(self) -> None:
         rows = schedule_rows()
-        self.assertEqual(len(rows), 10)
+        # Dual cadence through Sag, plus December KEEP nights:
+        # 12/12 portal, Geminids, solstice, Cancer supermoon, NYE.
+        self.assertEqual(len(rows), 18)
         self.assertEqual(rows[0]["night_before"], "2026-08-11")
         self.assertEqual(rows[0]["morning_of"], "2026-08-12")
 
@@ -87,6 +89,28 @@ class CelestialCadenceTests(unittest.TestCase):
         self.assertIsNone(celestial_morning_for(date(2026, 8, 11)))
         # Non-celestial ordinary night
         self.assertIsNone(celestial_night_for(date(2026, 8, 20)))
+
+    def test_december_keep_nights_and_flyer_mornings(self) -> None:
+        from marketing.images import morning_flyers as mf_cache
+
+        mf_cache.cache_clear()
+        self.assertIsNone(morning_plan(date(2026, 12, 9), platform="facebook"))
+        url, rule, _ = select_today_image([], date(2026, 12, 9), platform="facebook")
+        self.assertEqual(rule, "morning_flyer")
+        self.assertIn("sg-morning-flyer-2026-12-09.jpg", url)
+
+        night = nighttime_plan(date(2026, 12, 8), platform="facebook")
+        self.assertIn("sg-night-2026-12-08-newmoon-sag.jpg", night["image_url"])
+        self.assertEqual(night["celestial"], "new_moon_sagittarius_2026")
+
+        sag_night = night_plan(date(2026, 12, 8), platform="facebook")
+        self.assertIsNotNone(sag_night)
+        assert sag_night is not None
+        self.assertEqual(sag_night["id"], "new_moon_sagittarius_2026")
+        self.assertIn("newmoon-sag", sag_night["image_url"])
+
+        cap = caption_week_ahead([], "facebook", date(2026, 12, 11))
+        self.assertIn("12/12", cap["hook"])
 
 
 if __name__ == "__main__":
