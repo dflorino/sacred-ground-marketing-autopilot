@@ -100,14 +100,15 @@ class CelestialCadenceTests(unittest.TestCase):
         self.assertIn("sg-morning-flyer-2026-12-09.jpg", url)
 
         night = nighttime_plan(date(2026, 12, 8), platform="facebook")
-        self.assertIn("sg-night-2026-12-08-newmoon-sag.jpg", night["image_url"])
+        self.assertIn("sg-night-2026-12-08-fifth-night-sag.jpg", night["image_url"])
         self.assertEqual(night["celestial"], "new_moon_sagittarius_2026")
+        self.assertEqual(night["holiday"], "hanukkah")
 
         sag_night = night_plan(date(2026, 12, 8), platform="facebook")
         self.assertIsNotNone(sag_night)
         assert sag_night is not None
         self.assertEqual(sag_night["id"], "new_moon_sagittarius_2026")
-        self.assertIn("newmoon-sag", sag_night["image_url"])
+        self.assertIn("fifth-night-sag", sag_night["image_url"])
 
         cap = caption_week_ahead([], "facebook", date(2026, 12, 11))
         self.assertIn("12/12", cap["hook"])

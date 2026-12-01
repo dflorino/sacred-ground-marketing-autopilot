@@ -649,30 +649,32 @@
       "post_night_before": "2026-12-08",
       "caption_tomorrow": "Tomorrow’s new moon in Sagittarius…",
       "caption_today": "Today’s new moon in Sagittarius…",
-      "one_liner_night": "Sagittarius new moon with golden light-arrow over Sacred Ground",
+      "one_liner_night": "Fifth Night and Sagittarius new moon over Sacred Ground",
       "one_liner_morning": "Dawn Sagittarius new moon over Sacred Ground storefront",
       "night": {
-        "look": "Sagittarius new moon over the real Sacred Ground storefront",
+        "look": "Fifth Night of Hanukkah and Sagittarius new moon over the real Sacred Ground storefront",
         "sg_anchor": "lit Sacred Ground storefront (eggplant awning) — media 21718 only",
         "urls": [
-          "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-08-newmoon-sag.jpg"
+          "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-08-fifth-night-sag.jpg"
         ],
-        "local": "assets/sg-night-2026-12-08-newmoon-sag.jpg",
-        "url": "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-08-newmoon-sag.jpg",
+        "local": "assets/sg-night-2026-12-08-fifth-night-sag.jpg",
+        "url": "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-08-fifth-night-sag.jpg",
         "prebranded": true,
         "sg_identity": "pass",
         "status": "ready",
-        "wp_media_id": 36174,
+        "wp_media_id": 36267,
         "logo_baked": true,
         "pride_baked_in": true,
         "title_on_image": true,
         "do_not_remake": true,
         "founder_approved": true,
-        "founder_approved_at": "2026-11-29T22:40:00-06:00",
-        "prior_url": "https://shopsacredground.com/wp-content/uploads/ai-generated-Add-elegant-gold-serif-title-a-1788751882.jpg",
+        "founder_approved_at": "2026-12-01T10:23:44-06:00",
+        "prior_url": "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-08-newmoon-sag.jpg",
         "prior_urls": [
-          "https://shopsacredground.com/wp-content/uploads/ai-generated-Add-elegant-gold-serif-title-a-1788751882.jpg"
-        ]
+          "https://shopsacredground.com/wp-content/uploads/ai-generated-Add-elegant-gold-serif-title-a-1788751882.jpg",
+          "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-08-newmoon-sag.jpg"
+        ],
+        "updated_at": "2026-12-01T10:23:44-06:00"
       },
       "morning": {
         "look": "",
@@ -694,7 +696,7 @@
         ],
         "wp_media_id": 27698
       },
-      "updated_at": "2026-11-29T22:40:00-06:00"
+      "updated_at": "2026-12-01T10:23:44-06:00"
     },
     "portal_1212_2026": {
       "label": "12/12 Portal",
@@ -702,26 +704,31 @@
       "post_night_before": "2026-12-11",
       "caption_tomorrow": "Tomorrow’s 12/12 portal…",
       "caption_today": "Today’s 12/12 portal…",
-      "one_liner_night": "12/12 portal night over the real Sacred Ground storefront",
+      "one_liner_night": "Eighth Night and the 12/12 portal over Sacred Ground",
       "one_liner_morning": "",
       "night": {
-        "look": "12/12 portal night over the real Sacred Ground storefront",
+        "look": "Eighth Night of Hanukkah and the 12/12 portal over the real Sacred Ground storefront",
         "sg_anchor": "lit Sacred Ground storefront (eggplant awning) — media 21718 only",
         "urls": [
-          "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-11-1212-portal.jpg"
+          "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-11-eighth-night-portal.jpg"
         ],
-        "local": "assets/sg-night-2026-12-11-1212-portal.jpg",
-        "url": "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-11-1212-portal.jpg",
+        "local": "assets/sg-night-2026-12-11-eighth-night-portal.jpg",
+        "url": "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-11-eighth-night-portal.jpg",
         "prebranded": true,
         "sg_identity": "pass",
         "status": "ready",
-        "wp_media_id": 36171,
+        "wp_media_id": 36268,
         "logo_baked": true,
         "pride_baked_in": true,
         "title_on_image": true,
         "do_not_remake": true,
         "founder_approved": true,
-        "founder_approved_at": "2026-11-29T22:40:00-06:00"
+        "founder_approved_at": "2026-12-01T10:23:44-06:00",
+        "prior_url": "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-11-1212-portal.jpg",
+        "prior_urls": [
+          "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-11-1212-portal.jpg"
+        ],
+        "updated_at": "2026-12-01T10:23:44-06:00"
       },
       "morning": {
         "look": "",
@@ -738,7 +745,7 @@
         "title_on_image": true,
         "note": "Founder Nov 29: December 9am KEEP flyer wins. Celestial morning skipped so it cannot steal the slot. Night-before plate stays."
       },
-      "updated_at": "2026-11-29T22:40:00-06:00"
+      "updated_at": "2026-12-01T10:23:44-06:00"
     },
     "geminids_peak_2026": {
       "label": "Geminids",

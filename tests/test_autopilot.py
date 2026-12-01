@@ -1406,7 +1406,7 @@ class AutopilotTests(unittest.TestCase):
         self.assertEqual(oct10.get("creative_id"), "civ_egypt_pyramid")
 
     def test_hanukkah_night_date_plates_dec4_11(self) -> None:
-        """Founder Dec 1: unique Hanukkah 7pm Dec 4–7 and 9–10. Sag 8 and portal 11 stay."""
+        """Founder Dec 1: unique Hanukkah 7pm every night. Dec 8 and 11 are combo plates."""
         from marketing.atmosphere import atmosphere_config, nighttime_plan
         from marketing.images import plan_image, skip_brand_overlays
 
@@ -1416,8 +1416,10 @@ class AutopilotTests(unittest.TestCase):
             date(2026, 12, 5): "sg-night-2026-12-05-hanukkah-second-night.jpg",
             date(2026, 12, 6): "sg-night-2026-12-06-hanukkah-eight-lights.jpg",
             date(2026, 12, 7): "sg-night-2026-12-07-hanukkah-fourth-night.jpg",
+            date(2026, 12, 8): "sg-night-2026-12-08-fifth-night-sag.jpg",
             date(2026, 12, 9): "sg-night-2026-12-09-hanukkah-sixth-night.jpg",
             date(2026, 12, 10): "sg-night-2026-12-10-hanukkah-seventh-night.jpg",
+            date(2026, 12, 11): "sg-night-2026-12-11-eighth-night-portal.jpg",
         }
         urls = []
         for day, slug in expected.items():
@@ -1433,20 +1435,15 @@ class AutopilotTests(unittest.TestCase):
         self.assertEqual(len(urls), len(set(urls)))
 
         sag = nighttime_plan(date(2026, 12, 8))
-        sag_url = str(sag.get("image_url") or "")
-        self.assertIn("sg-night-2026-12-08-newmoon-sag.jpg", sag_url)
-        self.assertNotIn("hanukkah", sag_url)
-
+        self.assertEqual(sag.get("celestial"), "new_moon_sagittarius_2026")
         portal = nighttime_plan(date(2026, 12, 11))
-        portal_url = str(portal.get("image_url") or "")
-        self.assertIn("sg-night-2026-12-11-1212-portal.jpg", portal_url)
-        self.assertNotIn("hanukkah", portal_url)
+        self.assertEqual(portal.get("celestial"), "portal_1212_2026")
 
         plates = (atmosphere_config().get("nighttime") or {}).get("date_plates") or {}
-        self.assertEqual(plates["2026-12-08"].get("held_spare_media_id"), 36261)
-        self.assertEqual(plates["2026-12-11"].get("held_spare_media_id"), 36263)
-        self.assertEqual(plates["2026-12-08"].get("media_id"), 36174)
-        self.assertEqual(plates["2026-12-11"].get("media_id"), 36171)
+        self.assertEqual(plates["2026-12-08"].get("media_id"), 36267)
+        self.assertEqual(plates["2026-12-11"].get("media_id"), 36268)
+        self.assertEqual(plates["2026-12-08"].get("held_spare_media_id"), 36174)
+        self.assertEqual(plates["2026-12-11"].get("held_spare_media_id"), 36171)
 
     def test_night_pool_excludes_daytime_sun_and_repeats(self) -> None:
         """Founder 2026-08-09: no sun-in-sky plates; no same URL two nights in a row."""
