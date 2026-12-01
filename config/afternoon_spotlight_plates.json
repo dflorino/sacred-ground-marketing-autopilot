@@ -814,20 +814,22 @@
     "2026-12-21": {
       "label": "World Meditation Day",
       "caption_opener": "The whole world sits down.",
-      "local": "assets/sg-afternoon-spotlight-2026-12-21-world-meditation.jpg",
-      "url": "https://shopsacredground.com/wp-content/uploads/sg-afternoon-spotlight-2026-12-21-world-meditation.jpg",
-      "media_id": 36187,
-      "source_scene": "assets/_look/december-2026/afternoons/a-dec21-03-room.jpg",
+      "local": "assets/sg-afternoon-spotlight-2026-12-21-world-meditation-street.jpg",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-afternoon-spotlight-2026-12-21-world-meditation-street.jpg",
+      "media_id": 36189,
+      "source_scene": "assets/_look/december-2026/afternoons/a-dec21-01-street.jpg",
       "held_spare_local": "assets/_look/december-2026/afternoons/a-dec21-02-earth.jpg",
+      "retired_local": "assets/_look/december-2026/afternoons/a-dec21-03-room.jpg",
+      "prior_media_id": 36187,
       "prebranded": true,
       "pride_baked_in": true,
       "do_not_publish": false,
       "founder_approved": true,
       "status": "founder_approved",
       "do_not_remake": true,
-      "founder_approved_at": "2026-12-01T08:57:00-06:00",
-      "note": "Founder Dec 1: KEEP people sitting on the world (Room). Earth mosaic also KEEP, held spare — 5pm is one plate FB+IG. Street out. Capricorn Season + World Meditation Day. Morning flyer and solstice night stay as they are.",
-      "updated_at": "2026-12-01T08:57:00-06:00"
+      "founder_approved_at": "2026-12-01T09:00:00-06:00",
+      "note": "Founder Dec 1: KEEP Street. KEEP Earth as held spare. Room out (the sitters-in-the-middle plate). 5pm is one plate FB+IG. Capricorn Season + World Meditation Day. Morning flyer and solstice night stay.",
+      "updated_at": "2026-12-01T09:00:00-06:00"
     }
   }
 }
