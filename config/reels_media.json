@@ -750,25 +750,25 @@
       "episode": 22,
       "library_name": "S1E22",
       "title": "North Pole",
-      "media_id": 35941,
-      "poster_id": 35942,
-      "file": "ml-persona-20261128-152534-2VhkZA-8404582817.mp4",
-      "url": "https://shopsacredground.com/wp-content/uploads/ml-persona-20261128-152534-2VhkZA-8404582817.mp4",
-      "admin": "https://shopsacredground.com/wp-admin/upload.php?item=35941",
+      "media_id": 36179,
+      "poster_id": 36182,
+      "file": "North-Pole-workshop-Kobi-voice.mp4",
+      "url": "https://shopsacredground.com/wp-content/uploads/North-Pole-workshop-Kobi-voice.mp4",
+      "admin": "https://shopsacredground.com/wp-admin/upload.php?item=36179",
       "filebird_folder": "SG Reels (54)",
       "mime_type": "video/mp4",
       "runtime_seconds": 30,
-      "clip": 129,
+      "clip": 130,
       "schedule_status": "scheduled_same_minute_2026-12-09_6pm",
-      "handed_off": "2026-11-28",
-      "note": "Founder Nov 28: USE library S1E22 / media 35941 / North Pole take. KEEP clip #129. All five Wed Dec 9 2026 6:00 PM America/Chicago. Do not remake. Do not roll TopView. Do not post poster 35942. Gift shop 35796 is S1E21, not this file.",
+      "handed_off": "2026-12-01",
+      "note": "Founder Dec 1: USE library S1E22 / media 36179 / North Pole workshop KEEP (Luca + Kobi locked stems). Picture is gen 130. All five Wed Dec 9 2026 6:00 PM America/Chicago. Replaced earlier take 35941 on that slot. Do not remake. Do not roll TopView. Do not post poster 36182. Do not schedule 36120. Gift shop 35796 is S1E21, not this file.",
       "ml_social_ids": {
-        "parent": "6b0afe6484991f3748f1278a",
-        "instagram": "6b0afe6584991f3748f1278b",
-        "facebook": "6b0afe6584991f3748f1278c",
-        "tiktok": "6b0afe6584991f3748f1278d",
-        "youtube": "6b0afe6584991f3748f1278e",
-        "threads": "6b0afe6584991f3748f1278f"
+        "parent": "6b0edf9f90e2e080597c2599",
+        "instagram": "6b0edf9f90e2e080597c259a",
+        "facebook": "6b0edf9f90e2e080597c259b",
+        "tiktok": "6b0edf9f90e2e080597c259c",
+        "youtube": "6b0edf9f90e2e080597c259d",
+        "threads": "6b0edf9f90e2e080597c259e"
       },
       "scheduled_for": {
         "instagram": "2026-12-09T18:00:00-06:00",
@@ -777,11 +777,20 @@
         "youtube": "2026-12-09T18:00:00-06:00",
         "threads": "2026-12-09T18:00:00-06:00"
       },
-      "do_not_use": {
+      "prior_take": {
+        "media_id": 35941,
         "poster_id": 35942,
-        "note": "35942 poster still only. USE video 35941 only."
+        "file": "ml-persona-20261128-152534-2VhkZA-8404582817.mp4",
+        "ml_social_parent": "6b0afe6484991f3748f1278a",
+        "note": "Earlier North Pole take. Pulled from Dec 9 so 36179 could take the slot. Do not post."
       },
-      "updated_at": "2026-11-28T10:16:00-06:00"
+      "do_not_use": {
+        "poster_id": 36182,
+        "earlier_take": 35941,
+        "picture_only": 36120,
+        "note": "36182 poster still only. 35941 is the earlier take. 36120 is picture without locked stems. USE video 36179 only."
+      },
+      "updated_at": "2026-12-01T08:54:00-06:00"
     }
   }
 }

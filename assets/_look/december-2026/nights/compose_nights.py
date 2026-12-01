@@ -36,6 +36,36 @@ CONTACT = "shopsacredground.com  ·  847-749-3922"
 
 JOBS = [
     {
+        "src": "n-hanukkah-dec4.jpg",
+        "dest": "n-dec4-hanukkah.jpg",
+        "title": "First Night",
+        "crop_top": 60,
+        "title_y": 36,
+        "lift_lower": 1.12,
+        "lift_band": 220,
+        "skip": True,
+    },
+    {
+        "src": "n-hanukkah-dec5.jpg",
+        "dest": "n-dec5-hanukkah.jpg",
+        "title": "Second Night",
+        "crop_top": 360,
+        "title_y": 28,
+        "lift_lower": 1.08,
+        "lift_band": 180,
+        "skip": True,
+    },
+    {
+        "src": "n-hanukkah-dec6.jpg",
+        "dest": "n-dec6-hanukkah.jpg",
+        "title": "Eight Lights",
+        "crop_top": 80,
+        "title_y": 630,
+        "lift_lower": 1.10,
+        "lift_band": 220,
+        "skip": True,
+    },
+    {
         "src": "n3-dec9.jpg",
         "dest": "n-dec9-newmoon-sag.jpg",
         "title": "New Moon in Sagittarius",
@@ -648,6 +678,7 @@ JOBS = [
         "awning": 440,
         "shop_end": 1260,
         "title_fill": GOLD,
+        "skip": True,
     },
     {
         "src": "n17-dec13.jpg",
@@ -676,6 +707,7 @@ JOBS = [
         "shop_end": 1260,
         "title_y": 16,
         "title_fill": GOLD,
+        "skip": True,
     },
     {
         "src": "n18-dec27.jpg",
@@ -689,6 +721,7 @@ JOBS = [
         "awning": 500,
         "shop_end": 1260,
         "title_fill": GOLD,
+        "skip": True,
     },
     {
         "src": "n18-dec31.jpg",
@@ -701,6 +734,169 @@ JOBS = [
         "world_scale": 1.0,
         "awning": 480,
         "shop_end": 1260,
+        "title_fill": GOLD,
+        "skip": True,
+    },
+    {
+        "src": "n19-jan2.jpg",
+        "dest": "n-jan2-introvert.jpg",
+        "title": "World Introvert Day",
+        "date": "Sat January 2  ·  #1 Chicagoland",
+        "fit": "condense",
+        "world_start": 0,
+        "world_end": 340,
+        "world_scale": 1.0,
+        "awning": 500,
+        "shop_end": 1260,
+        "title_fill": GOLD,
+        "lift_lower": 1.7,
+        "lift_band": 280,
+        "skip": True,
+    },
+    {
+        "src": "n19-jan10.jpg",
+        "dest": "n-jan10-houseplants.jpg",
+        "title": "Houseplant Day",
+        "date": "Sun January 10  ·  #1 Chicagoland",
+        "fit": "condense",
+        "world_start": 0,
+        "world_end": 280,
+        "world_scale": 1.0,
+        "awning": 500,
+        "shop_end": 1260,
+        "title_fill": GOLD,
+        "skip": True,
+    },
+    {
+        "src": "n19-jan13.jpg",
+        "dest": "n-jan13-dream.jpg",
+        "title": "Make Your Own Dream Come True",
+        "date": "Wed January 13  ·  #1 Chicagoland",
+        "fit": "condense",
+        "world_start": 0,
+        "world_end": 340,
+        "world_scale": 1.0,
+        "awning": 500,
+        "shop_end": 1260,
+        "title_fill": GOLD,
+        "skip": True,
+    },
+    {
+        "src": "n20-jan24.jpg",
+        "dest": "n-jan24-education.jpg",
+        "title": "International Day of Education",
+        "date": "Sun January 24  ·  #1 Chicagoland",
+        "fit": "condense",
+        "world_start": 0,
+        "world_end": 340,
+        "world_scale": 1.0,
+        "awning": 500,
+        "shop_end": 1260,
+        "title_fill": GOLD,
+        "skip": True,
+    },
+    {
+        "src": "n20-jan28.jpg",
+        "dest": "n-jan28-peaceful.jpg",
+        "title": "Peaceful Coexistence",
+        "date": "Thu January 28  ·  #1 Chicagoland",
+        "fit": "condense",
+        "world_start": 0,
+        "world_end": 300,
+        "world_scale": 1.0,
+        "awning": 500,
+        "shop_end": 1260,
+        "title_y": 372,
+        "title_fill": GOLD,
+        "skip": True,
+    },
+    {
+        "src": "n20-jan29.jpg",
+        "dest": "n-jan29-puzzle.jpg",
+        "title": "Puzzle Day",
+        "date": "Fri January 29  ·  #1 Chicagoland",
+        "fit": "condense",
+        "world_start": 0,
+        "world_end": 340,
+        "world_scale": 1.0,
+        "awning": 500,
+        "shop_end": 1260,
+        "title_y": 430,
+        "title_fill": GOLD,
+        "skip": True,
+    },
+    {
+        "src": "n23-feb13.jpg",
+        "dest": "n-feb13-galentines.jpg",
+        "title": "Galentine's Day",
+        "date": "Sat February 13  ·  #1 Chicagoland",
+        "fit": "condense",
+        "world_start": 0,
+        "world_end": 300,
+        "world_scale": 1.0,
+        "awning": 500,
+        "shop_end": 1260,
+        "title_y": 418,
+        "title_fill": GOLD,
+        "skip": True,
+    },
+    {
+        "src": "n21-feb14.jpg",
+        "dest": "n-feb14-sound.jpg",
+        "title": "World Sound Healing Day",
+        "date": "Sun February 14  ·  #1 Chicagoland",
+        "fit": "condense",
+        "world_start": 0,
+        "world_end": 320,
+        "world_scale": 1.0,
+        "awning": 500,
+        "shop_end": 1260,
+        "title_fill": GOLD,
+        "contact_fill": INK,
+        "skip": True,
+    },
+    {
+        "src": "n25-feb17.jpg",
+        "dest": "n-feb17-kindness.jpg",
+        "title": "Random Acts of Kindness",
+        "date": "Wed February 17  ·  #1 Chicagoland",
+        "fit": "condense",
+        "world_start": 0,
+        "world_end": 110,
+        "world_scale": 1.0,
+        "keep_fascia": 0,
+        "awning": 520,
+        "shop_end": 1376,
+        "title_y": 48,
+        "title_fill": GOLD,
+    },
+    {
+        "src": "n22-jan11.jpg",
+        "dest": "n-jan11-111.jpg",
+        "title": "111 Portal",
+        "date": "Mon January 11  ·  #1 Chicagoland",
+        "fit": "condense",
+        "world_start": 0,
+        "world_end": 320,
+        "world_scale": 1.0,
+        "awning": 500,
+        "shop_end": 1260,
+        "title_fill": GOLD,
+        "contact_fill": INK,
+        "skip": True,
+    },
+    {
+        "src": "n22-jan21.jpg",
+        "dest": "n-jan21-hugging.jpg",
+        "title": "Hugging Day",
+        "date": "Thu January 21  ·  #1 Chicagoland",
+        "fit": "condense",
+        "world_start": 0,
+        "world_end": 300,
+        "world_scale": 1.0,
+        "awning": 500,
+        "shop_end": 1260,
+        "title_y": 372,
         "title_fill": GOLD,
         "skip": True,
     },
@@ -794,7 +990,7 @@ def fit_condense(im: Image.Image, w: int, h: int, job: dict) -> tuple[Image.Imag
     world_end = int(job["world_end"])
     awning = int(job["awning"])
     shop_end = min(src_h, int(job.get("shop_end") or src_h))
-    keep_fascia = int(job.get("keep_fascia") or 80)
+    keep_fascia = int(job["keep_fascia"]) if job.get("keep_fascia") is not None else 80
     world = im.crop((0, world_start, src_w, world_end))
     world_scale = float(job.get("world_scale") if job.get("world_scale") is not None else 0.70)
     if world_scale >= 0.99:
@@ -802,13 +998,14 @@ def fit_condense(im: Image.Image, w: int, h: int, job: dict) -> tuple[Image.Imag
     else:
         world_h = max(250, int(world.size[1] * world_scale))
         world = world.resize((src_w, world_h), Image.Resampling.LANCZOS)
-    stone = im.crop((0, max(0, awning - keep_fascia), src_w, awning))
-    if stone.size[1] != keep_fascia:
-        stone = stone.resize((src_w, keep_fascia), Image.Resampling.LANCZOS)
     shop = im.crop((0, awning, src_w, shop_end))
     stacked = Image.new("RGB", (src_w, world_h + keep_fascia + shop.size[1]))
     stacked.paste(world, (0, 0))
-    stacked.paste(stone, (0, world_h))
+    if keep_fascia > 0:
+        stone = im.crop((0, max(0, awning - keep_fascia), src_w, awning))
+        if stone.size[1] != keep_fascia:
+            stone = stone.resize((src_w, keep_fascia), Image.Resampling.LANCZOS)
+        stacked.paste(stone, (0, world_h))
     stacked.paste(shop, (0, world_h + keep_fascia))
     scale = w / stacked.size[0]
     nh = int(stacked.size[1] * scale + 0.5)
@@ -858,10 +1055,38 @@ def paste_logo(canvas: Image.Image) -> None:
     canvas.paste(logo, (18, H - lw - 28), logo)
 
 
-def stamp_contact(photo: Image.Image) -> None:
-    """Gold website + phone on the brick. No beige band."""
+def lift_lower(photo: Image.Image, gain: float, band: int) -> Image.Image:
+    """Feathered warm lift on the brick so gold contact has light.
+
+    Night plates stay night. This is sidewalk light, not a cream band.
+    """
+    im = photo.convert("RGB")
+    w, h = im.size
+    band = max(40, min(band, h // 2))
+    px = im.load()
+    top = h - band
+    extra_r = 1.06
+    extra_b = 0.88
+    for y in range(top, h):
+        t = (y - top) / band
+        t = t * t
+        g = 1.0 + (gain - 1.0) * t
+        for x in range(w):
+            r, gc, b = px[x, y]
+            nr = min(255, int(r * g * extra_r))
+            ng = min(255, int(gc * g))
+            nb = min(255, int(b * g * extra_b))
+            px[x, y] = (nr, ng, nb)
+    return im
+
+
+def stamp_contact(photo: Image.Image, fill=GOLD) -> None:
+    """Website + phone on the brick. No beige band.
+
+    Gold on dark brick. Black (INK) when the sidewalk is already gold-lit.
+    """
     draw = ImageDraw.Draw(photo)
-    center(draw, H - 62, CONTACT, bold(36), GOLD)
+    center(draw, H - 62, CONTACT, bold(36), tuple(fill))
 
 
 def compose(job: dict) -> Path:
@@ -871,6 +1096,12 @@ def compose(job: dict) -> Path:
         photo, title_y_auto = fit_condense(src, W, PHOTO_H, job)
     else:
         photo = fit_cover(src, W, PHOTO_H, crop_top=job.get("crop_top"))
+    if job.get("lift_lower"):
+        photo = lift_lower(
+            photo,
+            gain=float(job["lift_lower"]),
+            band=int(job.get("lift_band") or 240),
+        )
     draw = ImageDraw.Draw(photo)
     for cover in job.get("cover") or []:
         draw.rectangle(cover["box"], fill=tuple(cover["fill"]))
@@ -886,11 +1117,11 @@ def compose(job: dict) -> Path:
             y = stone_title_y(photo)
         else:
             y = int(job.get("title_y") or 40)
-        fill = tuple(job.get("title_fill") or INK)
+        fill = tuple(job.get("title_fill") or GOLD)
         center(draw, y, title, bold(52), fill)
         print(f"  title_y={y} {job['dest']}")
     paste_logo(photo)
-    stamp_contact(photo)
+    stamp_contact(photo, fill=job.get("contact_fill") or GOLD)
     dest = LOOK / job["dest"]
     photo.convert("RGB").save(dest, quality=93, optimize=True)
     print(dest)
@@ -898,8 +1129,16 @@ def compose(job: dict) -> Path:
 
 
 def main() -> None:
+    import sys
+
+    restamp = "--restamp" in sys.argv
     for job in JOBS:
-        if job.get("skip"):
+        src = SCENES / (job.get("src") or "")
+        if restamp:
+            if not src.is_file():
+                print(f"  skip missing {job.get('src')} → {job['dest']}")
+                continue
+        elif job.get("skip"):
             continue
         compose(job)
 
