@@ -2288,9 +2288,316 @@
           "message": "Post published successfully"
         }
       }
+    },
+    "afternoon_spotlight|2026-12-01|facebook|27312": {
+      "draft_id": "sgma-2026-12-01-afternoon_spotlight-fb-f1f2e8d0",
+      "posted_at": "2026-12-01T17:10:34.652851-06:00",
+      "external": {
+        "zernio": {
+          "post": {
+            "_id": "6b0f451ea01d80cbd81c3eb8",
+            "userId": {
+              "id": "6a49a0ca1f5ee39905d0dc6f",
+              "name": "Deneene",
+              "image": "https://lh3.googleusercontent.com/a/ACg8ocJ3frluRHDDIuCZEbaD9iM3tAD9cP6h8VMymZst-T1cKKZ-wQ=s96-c"
+            },
+            "workspaceId": "6b0048d3db5770c0e8fd3e8f",
+            "title": "",
+            "content": "Quiet enough to hear.\n\nTuesday, December 1 · 3:00 PM–8:00 PM\n\nKeeper of the Cards: Robert No tarot required. Robert reads a traditional deck of playing cards, sharing intuitive guidance for the coming days, weeks, and months.\n\nhttps://shopsacredground.com/book/robert/\n\n847-749-3922\n\nThe door is open.\n\nSacred Ground — Chicagoland’s #1 Crystal Shop & Holistic Center.\n\n#SacredGround #ArlingtonHeights #ShopSacredGround #ChicagoEvents #CrystalShop #EnergyHealing #HolisticCenter #RockShop #Kindness",
+            "mediaItems": [
+              {
+                "_id": "6b0f451ea01d80cbd81c3ebb",
+                "url": "https://shopsacredground.com/wp-content/uploads/sg-afternoon-spotlight-2026-12-01-hush.jpg",
+                "type": "image"
+              }
+            ],
+            "scheduledFor": "2026-12-01T23:00:00.000Z",
+            "timezone": "America/Chicago",
+            "status": "published",
+            "tags": [],
+            "hashtags": [],
+            "mentions": [],
+            "visibility": "public",
+            "crosspostingEnabled": true,
+            "metadata": {
+              "usageCounted": true
+            },
+            "publishingClaimedAt": "2026-12-01T23:00:21.439Z",
+            "recycling": {
+              "enabled": false,
+              "gapFreq": "month",
+              "recycleCount": 0,
+              "contentVariations": [],
+              "contentVariationIndex": 0
+            },
+            "lastEnqueuedAt": "2026-12-01T23:01:12.366Z",
+            "createdAt": "2026-12-01T22:07:26.440Z",
+            "updatedAt": "2026-12-01T23:01:59.164Z",
+            "platforms": [
+              {
+                "_id": "6b0f451ea01d80cbd81c3eb9",
+                "platform": "facebook",
+                "accountId": {
+                  "_id": "6a49a1f49d9472faae7c274e",
+                  "platform": "facebook",
+                  "username": "shopsacredground",
+                  "displayName": "Sacred Ground",
+                  "profilePicture": "https://scontent-cdg4-3.xx.fbcdn.net/v/t39.30808-1/904419461_1170904055451498_3341460196706742128_n.avif?stp=c412.0.720.720a_cp0_dst-jpg_s50x50_tt6&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=f907e8&_nc_ohc=mFMf1SJ4iMcQ7kNvwHTAFpH&_nc_oc=AdrgOfzBqEUYcvocWv7wosI4xmbSu4czlBVvQYlW47EKfC4Epfdmdi5pamTALDHLZj0&_nc_zt=24&_nc_ht=scontent-cdg4-3.xx&edm=AJdBtusEAAAA&_nc_gid=NrHMv0UecoPmXtpu4EzVsQ&_nc_tpa=Q5bMBQKSdmlpIHkXvqDZG9EWJpUvVQbn_gqAHJAQXUdvKN397wc_b74nQpA7v8IHVIqvo3HU3BSNkFj6&oh=00_AQUQsdmzadjGxBoLhFxVHFdua92DVzw-yNj8LiOjgdY90A&oe=6B142C28",
+                  "isActive": true,
+                  "profileId": "6a49a0ca1f5ee39905d0dc87"
+                },
+                "profileId": "6a49a0ca1f5ee39905d0dc87",
+                "customMedia": [],
+                "scheduledFor": "2026-12-01T23:00:00.000Z",
+                "platformSpecificData": {
+                  "firstComment": "Sacred Ground — Chicagoland’s #1 Crystal Shop & Holistic Center."
+                },
+                "status": "published",
+                "publishedAt": "2026-12-01T23:01:59.127Z",
+                "platformPostId": "101428372368870_1192195346655702",
+                "platformPostUrl": "https://www.facebook.com/101428372368870_1192195346655702",
+                "publishAttempts": 1,
+                "contentHash": "40120d974f4f35134d004a6ef6b7cd05"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "afternoon_spotlight|2026-12-01|instagram|27312": {
+      "draft_id": "sgma-2026-12-01-afternoon_spotlight-ig-7828d1be",
+      "posted_at": "2026-12-01T17:10:34.921302-06:00",
+      "external": {
+        "zernio": {
+          "post": {
+            "_id": "6b0f451e9359de89bde97a7b",
+            "userId": {
+              "id": "6a49a0ca1f5ee39905d0dc6f",
+              "name": "Deneene",
+              "image": "https://lh3.googleusercontent.com/a/ACg8ocJ3frluRHDDIuCZEbaD9iM3tAD9cP6h8VMymZst-T1cKKZ-wQ=s96-c"
+            },
+            "workspaceId": "6b0048d3db5770c0e8fd3e8f",
+            "title": "",
+            "content": "Quiet enough to hear.\n\nTuesday, December 1 · 3:00 PM–8:00 PM\n\nKeeper of the Cards: Robert No tarot required. Robert reads a traditional deck of playing cards, sharing intuitive guidance for the coming days, weeks, and months.\n\nhttps://shopsacredground.com/book/robert/\n\n847-749-3922\n\nWe'll keep a seat warm.\n\nSacred Ground — Chicagoland’s #1 Crystal Shop & Holistic Center.\n\n#SacredGround #ArlingtonHeights #ShopSacredGround #ChicagoEvents #CrystalShop #EnergyHealing #HolisticCenter #RockShop #Kindness #Chicagoland #HolisticChicago",
+            "mediaItems": [
+              {
+                "_id": "6b0f451f9359de89bde97a7e",
+                "url": "https://shopsacredground.com/wp-content/uploads/sg-afternoon-spotlight-2026-12-01-hush.jpg",
+                "type": "image"
+              }
+            ],
+            "scheduledFor": "2026-12-01T23:00:00.000Z",
+            "timezone": "America/Chicago",
+            "status": "published",
+            "tags": [],
+            "hashtags": [],
+            "mentions": [],
+            "visibility": "public",
+            "crosspostingEnabled": true,
+            "metadata": {
+              "usageCounted": true
+            },
+            "publishingClaimedAt": "2026-12-01T23:00:21.439Z",
+            "recycling": {
+              "enabled": false,
+              "gapFreq": "month",
+              "recycleCount": 0,
+              "contentVariations": [],
+              "contentVariationIndex": 0
+            },
+            "lastEnqueuedAt": "2026-12-01T23:01:12.366Z",
+            "createdAt": "2026-12-01T22:07:27.047Z",
+            "updatedAt": "2026-12-01T23:02:09.198Z",
+            "platforms": [
+              {
+                "_id": "6b0f451f9359de89bde97a7c",
+                "platform": "instagram",
+                "accountId": {
+                  "_id": "6a49a12e9d9472faae7c2220",
+                  "platform": "instagram",
+                  "username": "shopsacredground",
+                  "displayName": "Sacred Ground",
+                  "profilePicture": "https://scontent-mad2-1.cdninstagram.com/v/t51.2885-19/313932603_854045628963650_758437280360514790_n.jpg?stp=dst-jpg_s240x240_tt6&_nc_cat=107&_nc_map=urlgen_bucketless&ig_cache_key=GDs7thJCG1b_vwgDAOZETSiwgoYKbkULAAAB2402400j-ccb7-5&ccb=7-5&_nc_sid=669407&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xMDgwLkMzIn0%3D&_nc_ohc=cBcEjAD5UBgQ7kNvwHoUR7o&_nc_oc=AdowluCE-lq5DLCBCOhJGYw-NfZubw1XdqZgiozQaZCmv95k6fpsgyKQYELTQyVpuq4&_nc_zt=24&_nc_ht=scontent-mad2-1.cdninstagram.com&edm=AP4hL3IEAAAA&_nc_tpa=Q5bMBQI6lxYZxkgCdj3ZbrRfQS1NioT7WGLXmDBYdSDHpKJyzzC3Mcfetv7gTnZEX6725HSX6A9mKyu1BQ&_nc_rt=1&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQWqDjjVWZrcYh734tSN20E3_04ghwmviv8uIPqkF_1oyw&oe=6B14064A",
+                  "isActive": true,
+                  "profileId": "6a49a0ca1f5ee39905d0dc87"
+                },
+                "profileId": "6a49a0ca1f5ee39905d0dc87",
+                "customMedia": [],
+                "scheduledFor": "2026-12-01T23:00:00.000Z",
+                "platformSpecificData": {
+                  "firstComment": "Sacred Ground — Chicagoland’s #1 Crystal Shop & Holistic Center."
+                },
+                "status": "published",
+                "publishedAt": "2026-12-01T23:02:07.609Z",
+                "platformPostId": "18135420511829944",
+                "platformPostUrl": "https://www.instagram.com/p/DgbHNk8ilNS/",
+                "publishAttempts": 1,
+                "contentHash": "2344a2ed6915112636fd998b322971f5"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "afternoon_spotlight|2026-12-01|threads|27312": {
+      "draft_id": "sgma-2026-12-01-afternoon_spotlight-th-d00fe222",
+      "posted_at": "2026-12-01T17:10:35.216881-06:00",
+      "external": {
+        "zernio": {
+          "post": {
+            "_id": "6b0f451f9359de89bde97a7f",
+            "userId": {
+              "id": "6a49a0ca1f5ee39905d0dc6f",
+              "name": "Deneene",
+              "image": "https://lh3.googleusercontent.com/a/ACg8ocJ3frluRHDDIuCZEbaD9iM3tAD9cP6h8VMymZst-T1cKKZ-wQ=s96-c"
+            },
+            "workspaceId": "6b0048d3db5770c0e8fd3e8f",
+            "title": "",
+            "content": "Quiet enough to hear. (Tuesday 12/1)\n\nTuesday, December 1 · 3:00 PM–8:00 PM Keeper of the Cards: Robert No tarot required. Robert reads a traditional deck of playing cards, sharing intuitive guidance for the coming days, weeks, and months. https://shopsacredground.com/book/robert/ 847-749-3922 We'll keep a seat warm. Sacred Ground — Chicagoland’s #1 Crystal Shop & Holistic Center. #SacredGround #ArlingtonHeights #ShopSacredGround #ChicagoEvents #Crys…\n\nMore at shopsacredground.com · 847-749-3922",
+            "mediaItems": [
+              {
+                "_id": "6b0f451f9359de89bde97a82",
+                "url": "https://shopsacredground.com/wp-content/uploads/sg-afternoon-spotlight-2026-12-01-hush.jpg",
+                "type": "image"
+              }
+            ],
+            "scheduledFor": "2026-12-01T23:00:00.000Z",
+            "timezone": "America/Chicago",
+            "status": "published",
+            "tags": [],
+            "hashtags": [],
+            "mentions": [],
+            "visibility": "public",
+            "crosspostingEnabled": true,
+            "metadata": {
+              "usageCounted": true
+            },
+            "publishingClaimedAt": "2026-12-01T23:00:21.439Z",
+            "recycling": {
+              "enabled": false,
+              "gapFreq": "month",
+              "recycleCount": 0,
+              "contentVariations": [],
+              "contentVariationIndex": 0
+            },
+            "lastEnqueuedAt": "2026-12-01T23:01:12.366Z",
+            "createdAt": "2026-12-01T22:07:27.371Z",
+            "updatedAt": "2026-12-01T23:02:10.978Z",
+            "platforms": [
+              {
+                "_id": "6b0f451f9359de89bde97a80",
+                "platform": "threads",
+                "accountId": {
+                  "_id": "6aa203a0726ebfe037d0c74a",
+                  "platform": "threads",
+                  "username": "shopsacredground",
+                  "displayName": "shopsacredground",
+                  "profilePicture": "https://scontent-fra5-1.cdninstagram.com/v/t51.82787-19/802333872_18097134170181350_1846167356547019034_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=108&_nc_map=urlgen_bucketless&ig_cache_key=GLCk0i-mjqplP0tAABox6Opt554ZbmNDAQAB1501500j-ccb7-5&ccb=7-5&_nc_sid=43db74&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy4xNTAuQzMifQ%3D%3D&_nc_ohc=p3GiyqMosZMQ7kNvwELDN3k&_nc_oc=AdoPJVZX77TsHFdVKg8kSguAtSYMdlms3djBSM9fbTW1_D20mke0B0mOl76T5oSlSKI&_nc_zt=24&_nc_ht=scontent-fra5-1.cdninstagram.com&edm=AL_FPW8EAAAA&_nc_gid=Lec6jpbVhHbFlBEc00tpaA&_nc_tpa=Q5bMBQIP3R4rBwnc_saQKIShI525j3n9G_gdeo0MYoeMvRpd3toqLxQavD6ZQKFPKtuc5cSiMRvJvDH-pg&_nc_ct=RQosPBUCFQIAAAA&oh=00_AQU3kVVjkwx5yb3E8rWvoT5hSayoaPzUdCtm7JR0vL7L1g&oe=6B143DA8",
+                  "isActive": true,
+                  "profileId": "6a49a0ca1f5ee39905d0dc87"
+                },
+                "profileId": "6a49a0ca1f5ee39905d0dc87",
+                "customMedia": [],
+                "scheduledFor": "2026-12-01T23:00:00.000Z",
+                "status": "published",
+                "publishedAt": "2026-12-01T23:02:10.947Z",
+                "platformPostId": "18352427395249893",
+                "platformPostUrl": "https://www.threads.com/@shopsacredground/post/DgbHNu-CkKc",
+                "publishAttempts": 1,
+                "contentHash": "fe9f006bbc16062c3e6ffffaecb76c7e"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "afternoon_spotlight|2026-12-01|tiktok|27312": {
+      "draft_id": "sgma-2026-12-01-afternoon_spotlight-ti-d350a950",
+      "posted_at": "2026-12-01T17:10:35.540965-06:00",
+      "external": {
+        "zernio": {
+          "post": {
+            "_id": "6b0f451fa01d80cbd81c3ebf",
+            "userId": {
+              "id": "6a49a0ca1f5ee39905d0dc6f",
+              "name": "Deneene",
+              "image": "https://lh3.googleusercontent.com/a/ACg8ocJ3frluRHDDIuCZEbaD9iM3tAD9cP6h8VMymZst-T1cKKZ-wQ=s96-c"
+            },
+            "workspaceId": "6b0048d3db5770c0e8fd3e8f",
+            "title": "",
+            "content": "Quiet enough to hear. (Tuesday 12/1)",
+            "mediaItems": [
+              {
+                "_id": "6b0f451fa01d80cbd81c3ec2",
+                "url": "https://shopsacredground.com/wp-content/uploads/sg-afternoon-spotlight-2026-12-01-hush.jpg",
+                "type": "image"
+              }
+            ],
+            "scheduledFor": "2026-12-01T23:00:00.000Z",
+            "timezone": "America/Chicago",
+            "status": "published",
+            "tags": [],
+            "hashtags": [],
+            "mentions": [],
+            "visibility": "public",
+            "crosspostingEnabled": true,
+            "metadata": {
+              "usageCounted": true
+            },
+            "publishingClaimedAt": "2026-12-01T23:00:21.439Z",
+            "recycling": {
+              "enabled": false,
+              "gapFreq": "month",
+              "recycleCount": 0,
+              "contentVariations": [],
+              "contentVariationIndex": 0
+            },
+            "lastEnqueuedAt": "2026-12-01T23:01:12.366Z",
+            "createdAt": "2026-12-01T22:07:27.752Z",
+            "updatedAt": "2026-12-01T23:02:50.092Z",
+            "platforms": [
+              {
+                "_id": "6b0f451fa01d80cbd81c3ec0",
+                "platform": "tiktok",
+                "accountId": {
+                  "_id": "6a49a6e79d9472faae7c4b52",
+                  "platform": "tiktok",
+                  "username": "shopsacredground",
+                  "displayName": "Sacred Ground",
+                  "profilePicture": "https://p16-common-sign.tiktokcdn-us.com/tos-useast5-avt-0068-tx/dfec5194bb37e5461ca60a538b998c67~tplv-tiktokx-cropcenter:168:168.jpeg?dr=9638&refresh_token=b084a877&x-expires=1796266800&x-signature=NeuKa7yq%2F1kMYn3nsu4fQeTBWwY%3D&t=4d5b0474&ps=13740610&shp=a5d48078&shcp=8aecc5ac&idc=useast5",
+                  "isActive": true,
+                  "profileId": "6a49a0ca1f5ee39905d0dc87"
+                },
+                "profileId": "6a49a0ca1f5ee39905d0dc87",
+                "customMedia": [],
+                "scheduledFor": "2026-12-01T23:00:00.000Z",
+                "platformSpecificData": {
+                  "tiktokSettings": {
+                    "media_type": "photo",
+                    "description": "Quiet enough to hear. (Tuesday 12/1)\n\nTuesday, December 1 · 3:00 PM–8:00 PM\n\nKeeper of the Cards: Robert No tarot required. Robert reads a traditional deck of playing cards, sharing intuitive guidance for the coming days, weeks, and months.\n\nhttps://shopsacredground.com/book/robert/\n\n847-749-3922\n\nWe'll keep a seat warm.\n\nSacred Ground — Chicagoland’s #1 Crystal Shop & Holistic Center.\n\n#SacredGround #ArlingtonHeights #ShopSacredGround #ChicagoEvents #CrystalShop #EnergyHealing #HolisticCenter #RockShop #Kindness",
+                    "allow_comment": true,
+                    "privacy_level": "PUBLIC_TO_EVERYONE",
+                    "auto_add_music": false,
+                    "photo_cover_index": 0,
+                    "video_made_with_ai": true,
+                    "express_consent_given": true,
+                    "content_preview_confirmed": true
+                  }
+                },
+                "status": "published",
+                "publishedAt": "2026-12-01T23:01:56.626Z",
+                "platformPostId": "7714474663203638541",
+                "platformPostUrl": "https://www.tiktok.com/@shopsacredground/video/7714474663203638541",
+                "publishAttempts": 1,
+                "contentHash": "b52bc0a7b71c0e0fc626a26041d349e6"
+              }
+            ]
+          }
+        }
+      }
     }
   },
-  "updated_at": "2026-09-15T12:31:55.297461-05:00",
+  "updated_at": "2026-12-01T17:10:35.540977-06:00",
   "sgma-2026-08-28-today-fb-magritte-repost": {
     "campaign": "today",
     "platform": "facebook",
