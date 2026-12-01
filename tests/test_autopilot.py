@@ -1445,6 +1445,55 @@ class AutopilotTests(unittest.TestCase):
         self.assertEqual(plates["2026-12-08"].get("held_spare_media_id"), 36174)
         self.assertEqual(plates["2026-12-11"].get("held_spare_media_id"), 36171)
 
+    def test_christmas_night_date_plates_dec13_26(self) -> None:
+        """Founder Dec 1: unique Christmas 7pm. Solstice 20 and Cancer 23 stay celestial."""
+        from marketing.atmosphere import atmosphere_config, nighttime_plan
+        from marketing.images import plan_image, skip_brand_overlays
+
+        atmosphere_config.cache_clear()
+        expected = {
+            date(2026, 12, 13): "sg-night-2026-12-13-christmas-tree.jpg",
+            date(2026, 12, 14): "sg-night-2026-12-14-christmas-wreath.jpg",
+            date(2026, 12, 15): "sg-night-2026-12-15-christmas-for-you.jpg",
+            date(2026, 12, 16): "sg-night-2026-12-16-christmas-bow.jpg",
+            date(2026, 12, 17): "sg-night-2026-12-17-christmas-pair.jpg",
+            date(2026, 12, 18): "sg-night-2026-12-18-christmas-ornament.jpg",
+            date(2026, 12, 19): "sg-night-2026-12-19-christmas-cane.jpg",
+            date(2026, 12, 21): "sg-night-2026-12-21-christmas-sleigh.jpg",
+            date(2026, 12, 22): "sg-night-2026-12-22-christmas-guard.jpg",
+            date(2026, 12, 24): "sg-night-2026-12-24-christmas-star.jpg",
+            date(2026, 12, 25): "sg-night-2026-12-25-christmas-path.jpg",
+            date(2026, 12, 26): "sg-night-2026-12-26-christmas-bells.jpg",
+        }
+        urls = []
+        for day, slug in expected.items():
+            plan = nighttime_plan(day)
+            url = str(plan.get("image_url") or "")
+            self.assertIn(slug, url, day)
+            self.assertTrue(plan.get("prebranded"), day)
+            self.assertEqual(plan.get("holiday"), "christmas", day)
+            self.assertNotIn("sg-night-christmas.png", url)
+            self.assertNotIn("christmas-forest-tree", url)
+            self.assertNotIn("sg-night-full-moon", url)
+            img = plan_image([], "week_ahead", day=day)
+            self.assertEqual(img.url, url)
+            self.assertTrue(skip_brand_overlays(img), day)
+            urls.append(url)
+        self.assertEqual(len(urls), len(set(urls)))
+
+        solstice = nighttime_plan(date(2026, 12, 20))
+        self.assertIn("sg-night-2026-12-20-solstice.jpg", str(solstice.get("image_url") or ""))
+        self.assertEqual(solstice.get("celestial"), "winter_solstice_2026")
+        cancer = nighttime_plan(date(2026, 12, 23))
+        self.assertIn("sg-night-2026-12-23-fullmoon.jpg", str(cancer.get("image_url") or ""))
+        self.assertEqual(cancer.get("celestial"), "full_moon_cancer_supermoon_2026")
+
+        plates = (atmosphere_config().get("nighttime") or {}).get("date_plates") or {}
+        self.assertEqual(plates["2026-12-13"].get("media_id"), 36281)
+        self.assertEqual(plates["2026-12-26"].get("media_id"), 36290)
+        self.assertEqual(plates["2026-12-20"].get("media_id"), 36172)
+        self.assertEqual(plates["2026-12-23"].get("media_id"), 36175)
+
     def test_night_pool_excludes_daytime_sun_and_repeats(self) -> None:
         """Founder 2026-08-09: no sun-in-sky plates; no same URL two nights in a row."""
         import json
