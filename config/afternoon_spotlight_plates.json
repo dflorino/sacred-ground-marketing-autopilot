@@ -810,6 +810,24 @@
       "founder_approved_at": "2026-11-13T09:45:00-06:00",
       "note": "Founder Nov 13: make the open 5pm stills. Linn 1:00–6:00. Lisa Maria until 5. Scene 35492 still-only.",
       "updated_at": "2026-11-13T09:45:00-06:00"
+    },
+    "2026-12-21": {
+      "label": "World Meditation Day",
+      "caption_opener": "The whole world sits down.",
+      "local": "assets/sg-afternoon-spotlight-2026-12-21-world-meditation.jpg",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-afternoon-spotlight-2026-12-21-world-meditation.jpg",
+      "media_id": 36187,
+      "source_scene": "assets/_look/december-2026/afternoons/a-dec21-03-room.jpg",
+      "held_spare_local": "assets/_look/december-2026/afternoons/a-dec21-02-earth.jpg",
+      "prebranded": true,
+      "pride_baked_in": true,
+      "do_not_publish": false,
+      "founder_approved": true,
+      "status": "founder_approved",
+      "do_not_remake": true,
+      "founder_approved_at": "2026-12-01T08:57:00-06:00",
+      "note": "Founder Dec 1: KEEP people sitting on the world (Room). Earth mosaic also KEEP, held spare — 5pm is one plate FB+IG. Street out. Capricorn Season + World Meditation Day. Morning flyer and solstice night stay as they are.",
+      "updated_at": "2026-12-01T08:57:00-06:00"
     }
   }
 }
