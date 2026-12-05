@@ -1,11 +1,13 @@
 from __future__ import annotations
 
-from datetime import datetime, timedelta
+from dataclasses import replace
+from datetime import date, datetime, timedelta
 from typing import Any, Dict, List, Optional
+from urllib.parse import urlparse
 
 from . import captions, classify, images, schedule, store
 from .control import is_paused, phase, publish_allowed
-from .ingest import load_events, today_local, tzinfo
+from .ingest import fetch_tec_event, load_events, parse_tec_datetime, today_local, tzinfo
 from .models import DraftPackage, Event
 from .paths import settings
 
@@ -34,6 +36,79 @@ def _image_never_reuse_blocked(image) -> bool:
     rule = str(getattr(image, "rule", "") or "")
     url = getattr(image, "url", None)
     return rule == "reuse_blocked" or not url
+
+
+def _norm_event_url(url: str) -> str:
+    raw = (url or "").strip()
+    if not raw:
+        return ""
+    parsed = urlparse(raw if "://" in raw else f"https://shopsacredground.com{raw}")
+    path = (parsed.path or "/").rstrip("/") or "/"
+    return path.lower()
+
+
+def _event_on_day(ev: Event, day: date, *, event_id: int) -> Event:
+    """Keep wall-clock hours; land the occurrence on the plate's Chicago day."""
+    start = parse_tec_datetime(ev.start_date)
+    end = parse_tec_datetime(ev.end_date)
+    start_s = ev.start_date
+    end_s = ev.end_date
+    if start:
+        start_s = start.replace(
+            year=day.year, month=day.month, day=day.day
+        ).strftime("%Y-%m-%d %H:%M:%S")
+    if end:
+        end_s = end.replace(
+            year=day.year, month=day.month, day=day.day
+        ).strftime("%Y-%m-%d %H:%M:%S")
+    return replace(ev, id=event_id, start_date=start_s, end_date=end_s)
+
+
+def _apply_plate_spotlight_event(
+    events: List[Event],
+    pinned: Optional[Dict[str, Any]],
+    picked: Optional[Event],
+    *,
+    day: Optional[date] = None,
+) -> Optional[Event]:
+    """Honor afternoon_spotlight_plates.json spotlight_event_id when present.
+
+    Leftover daytime sessions can drop off TEC's upcoming feed before 4pm.
+    Fetch by id, then clone a same-series future occurrence onto the plate day.
+    """
+    if not pinned:
+        return picked
+    raw_id = pinned.get("spotlight_event_id")
+    if raw_id is None or str(raw_id).strip() == "":
+        return picked
+    try:
+        want = int(raw_id)
+    except (TypeError, ValueError):
+        return picked
+    for ev in events:
+        if int(getattr(ev, "id", 0) or 0) == want:
+            return ev
+    fetched = None
+    try:
+        fetched = fetch_tec_event(want)
+    except Exception:
+        fetched = None
+    if fetched is not None:
+        return fetched
+    on = day or today_local()
+    want_url = _norm_event_url(str(pinned.get("event_url") or ""))
+    if want_url:
+        for ev in events:
+            if _norm_event_url(ev.url) == want_url:
+                return _event_on_day(ev, on, event_id=want)
+    label = str(pinned.get("label") or "").lower()
+    needles = [n for n in ("tai chi", "sherry", "reiki share") if n in label]
+    if needles:
+        for ev in events:
+            title = (ev.title or "").lower()
+            if all(n in title for n in needles):
+                return _event_on_day(ev, on, event_id=want)
+    return picked
 
 
 def _make_draft(
@@ -411,6 +486,12 @@ def generate_batch(source: str = "auto", as_of: Optional[datetime] = None) -> Di
         )
         day_events = classify.events_on_day(events, day)
         pinned_af = images._afternoon_plate_for_day(day)
+        # Founder-locked date plates may pin the session on the still
+        # (Nov 14 Robert cards leftover / Nov 15 Reiki Share 3–5) even when
+        # start hour is before 17.
+        spotlight_ev = _apply_plate_spotlight_event(
+            events, pinned_af, spotlight_ev, day=day
+        )
         list_day = bool(pinned_af and pinned_af.get("list_day_events"))
         empty_af = bool(af_cfg.get("empty_day_fallback", True))
         if spotlight_ev or empty_af or list_day:
