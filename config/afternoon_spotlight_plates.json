@@ -998,8 +998,10 @@
       "status": "founder_approved",
       "do_not_remake": true,
       "founder_approved_at": "2026-12-01T09:58:18-06:00",
-      "note": "Founder Dec 1 KEEP unique 5pm LOOK. Pictures KEEP. Headlines restamped (no already). Wired so afternoon_spotlight uses this URL. Single-image FB+IG.",
-      "updated_at": "2026-12-01T09:58:18-06:00"
+      "spotlight_event_id": 30288,
+      "event_url": "https://shopsacredground.com/eve-quantum/",
+      "note": "Founder Dec 1 KEEP unique 5pm LOOK. Pictures KEEP. Headlines restamped (no already). Wired so afternoon_spotlight uses this URL. Single-image FB+IG. 5pm Dec 10 pin: same-day evening Eve Quantum TEC 30288 7:00–9:00 PM.",
+      "updated_at": "2026-12-10T16:05:00-06:00"
     },
     "2026-12-11": {
       "label": "12/12 Portal",
