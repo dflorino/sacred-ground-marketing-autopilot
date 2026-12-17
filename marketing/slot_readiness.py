@@ -144,6 +144,63 @@ def afternoon_block(day: date) -> Optional[Dict[str, Any]]:
     return None
 
 
+def repeat_window_reminders(start: Optional[date] = None) -> List[Dict[str, Any]]:
+    """Return expiry reminders for `repeat_windows` that set `remind_days_before`."""
+    from . import images
+
+    on = start or today_local()
+    windows = images.afternoon_spotlight_plates().get("repeat_windows") or []
+    reminders: List[Dict[str, Any]] = []
+    if not isinstance(windows, list):
+        return reminders
+    for window in windows:
+        if not isinstance(window, dict) or window.get("archived"):
+            continue
+        raw_days = window.get("remind_days_before")
+        if raw_days is None:
+            continue
+        try:
+            lead = max(0, int(raw_days))
+        except (TypeError, ValueError):
+            continue
+        end = images._parse_iso_day(window.get("through"))
+        if not end:
+            continue
+        label = str(window.get("label") or window.get("id") or "5pm flyer rotation").strip()
+        win_id = str(window.get("id") or label).strip()
+        days_left = (end - on).days
+        if 0 <= days_left <= lead:
+            reminders.append(
+                {
+                    "id": win_id,
+                    "label": label,
+                    "through": end.isoformat(),
+                    "days_left": days_left,
+                    "status": "expiring_soon",
+                    "message": (
+                        f"5pm flyer rotation '{label}' ends {end.isoformat()} "
+                        f"({days_left} day{'s' if days_left != 1 else ''} left) — "
+                        "time to make new flyers."
+                    ),
+                }
+            )
+        elif days_left < 0:
+            reminders.append(
+                {
+                    "id": win_id,
+                    "label": label,
+                    "through": end.isoformat(),
+                    "days_left": days_left,
+                    "status": "expired",
+                    "message": (
+                        f"5pm flyer rotation '{label}' ended {end.isoformat()} — "
+                        "make new flyers or mark this window archived."
+                    ),
+                }
+            )
+    return reminders
+
+
 def check_range(days: int = 7, start: Optional[date] = None) -> Dict[str, Any]:
     """Next N Chicago days — ready vs missing planned plates."""
     start = start or today_local()
@@ -168,10 +225,12 @@ def check_range(days: int = 7, start: Optional[date] = None) -> Dict[str, Any]:
         if reason == "cinematic_short_owns_slot":
             cinematic += 1
         rows.append(row)
+    reminders = repeat_window_reminders(start=start)
     return {
         "ok": missing == 0,
         "missing": missing,
         "cinematic_skips": cinematic,
+        "reminders": reminders,
         "days": rows,
         "how": (
             "Wire a URL into config/afternoon_spotlight_plates.json "

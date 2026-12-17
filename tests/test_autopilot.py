@@ -1909,6 +1909,92 @@ class AutopilotTests(unittest.TestCase):
             "Holistic Fair", after["social_proof"].get("first_comment") or ""
         )
 
+    def test_holistic_fair_dec12_on_every_post_through_fair_week(self) -> None:
+        """Founder Dec 7 2026: Holistic Fair Dec 12 on every post Dec 7–12."""
+        from marketing import captions
+        from marketing.models import Event
+
+        event = Event(
+            id=1,
+            title="Keeper of the Cards: Robert",
+            start_date="2026-12-08 15:00:00",
+            end_date="2026-12-08 20:00:00",
+            url="https://shopsacredground.com/book/robert/",
+        )
+        call_now = "Call Now To Book 847-749-3922"
+        fair_url = "https://shopsacredground.com/event/holiday-fair/"
+        hours = "12–5:30pm"
+
+        night = captions.caption_week_ahead(
+            [event], "facebook", date(2026, 12, 7)
+        )
+        self.assertIn("Holistic Fair", night["text"])
+        self.assertIn(hours, night["text"])
+        self.assertIn(call_now, night["text"])
+        self.assertIn(fair_url, night["text"])
+        self.assertLess(
+            night["text"].find("Fourth night") if "Fourth night" in night["text"] else 0,
+            night["text"].find("Holistic Fair"),
+        )
+        self.assertLess(
+            night["text"].find("Holistic Fair"),
+            night["text"].find("Observatory"),
+        )
+        self.assertIn("Holistic Fair", night["social_proof"].get("first_comment") or "")
+
+        morning = captions.caption_today(
+            [event],
+            "facebook",
+            date(2026, 12, 8),
+            today_events=[event],
+            publish_day=date(2026, 12, 7),
+        )
+        afternoon = captions.caption_afternoon_spotlight(
+            event, "instagram", date(2026, 12, 7)
+        )
+        tuesday = captions.caption_tuesday_meditation("facebook", date(2026, 12, 8))
+        for cap in (morning, afternoon, tuesday):
+            self.assertIn("Holistic Fair", cap["text"])
+            self.assertIn(hours, cap["text"])
+            self.assertIn(call_now, cap["text"])
+            self.assertIn(fair_url, cap["text"])
+            self.assertIn(
+                "Holistic Fair", cap["social_proof"].get("first_comment") or ""
+            )
+            self.assertIn(hours, cap["social_proof"].get("first_comment") or "")
+
+        fair_morning = captions.caption_today(
+            [event],
+            "facebook",
+            date(2026, 12, 12),
+            today_events=[event],
+            publish_day=date(2026, 12, 12),
+        )
+        self.assertIn("Holistic Fair", fair_morning["text"])
+        self.assertIn(
+            "Holistic Fair", fair_morning["social_proof"].get("first_comment") or ""
+        )
+
+        fair_day_afternoon = captions.caption_afternoon_spotlight(
+            event, "instagram", date(2026, 12, 12)
+        )
+        fair_day_night = captions.caption_week_ahead(
+            [event], "facebook", date(2026, 12, 12)
+        )
+        for cap in (fair_day_afternoon, fair_day_night):
+            self.assertNotIn("Holistic Fair", cap["text"])
+            self.assertNotIn(
+                "Holistic Fair", cap["social_proof"].get("first_comment") or ""
+            )
+
+        after = captions.caption_week_ahead(
+            [event], "facebook", date(2026, 12, 13)
+        )
+        self.assertNotIn("Holistic Fair", after["text"])
+        self.assertNotIn(
+            "Holistic Fair", after["social_proof"].get("first_comment") or ""
+        )
+
     def test_week_ahead_closers_pool_and_day_rotation(self) -> None:
         from marketing import captions
         from marketing.paths import voice
@@ -2836,6 +2922,118 @@ class AutopilotTests(unittest.TestCase):
             self.assertIn("Tarot with Adie", cap)
             self.assertNotIn("• Witches Night at Sacred Ground", cap)
             self.assertLess(cap.find("Witches Night"), cap.find("Tarot with Adie"))
+        finally:
+            images.AFTERNOON_PLATES_PATH = prev_path
+            images.IMAGE_USAGE_PATH = usage_path
+            images.afternoon_spotlight_plates.cache_clear()
+
+    def test_repeat_window_alternates_skips_meditation_and_reminds(self) -> None:
+        """Founder Dec 17: cycle 3 flyers on non-meditation days + expiry reminder."""
+        import json
+        from marketing import captions, images, slot_readiness
+
+        url_a = "https://shopsacredground.com/wp-content/uploads/flyer-special-events.jpg"
+        url_b = "https://shopsacredground.com/wp-content/uploads/flyer-regular-classes.jpg"
+        url_c = "https://shopsacredground.com/wp-content/uploads/flyer-practitioners.jpg"
+        tue_url = "https://shopsacredground.com/wp-content/uploads/tuesday-plate.jpg"
+        plates_path = os.path.join(self._tmpdir, "afternoon_spotlight_plates_rot.json")
+        with open(plates_path, "w", encoding="utf-8") as fh:
+            json.dump(
+                {
+                    "prebranded_default": True,
+                    "skip_publish_dates": ["2026-12-25"],
+                    "repeat_windows": [
+                        {
+                            "id": "old_no_remind",
+                            "from": "2026-10-17",
+                            "through": "2026-10-31",
+                            "allow_repeat": True,
+                            "url": "https://shopsacredground.com/wp-content/uploads/old.jpg",
+                        },
+                        {
+                            "id": "winter_flyers",
+                            "label": "Winter Flyers",
+                            "from": "2026-12-17",
+                            "through": "2027-01-31",
+                            "skip_meditation_days": True,
+                            "allow_repeat": True,
+                            "list_day_events": True,
+                            "remind_days_before": 7,
+                            "prebranded": True,
+                            "rotate": [
+                                {
+                                    "id": "special_events",
+                                    "url": url_a,
+                                    "caption_opener": "Special events coming up at Sacred Ground.",
+                                    "caption_body": "Special workshops lineup.",
+                                },
+                                {
+                                    "id": "regular_classes",
+                                    "url": url_b,
+                                    "caption_opener": "Our regular classes and monthly gatherings at Sacred Ground.",
+                                    "caption_body": "Weekly offerings lineup.",
+                                },
+                                {
+                                    "id": "practitioners",
+                                    "url": url_c,
+                                    "caption_opener": "Meet our practitioners at Sacred Ground.",
+                                    "caption_body": "Practitioners schedule.",
+                                },
+                            ],
+                        },
+                    ],
+                    "plates": {
+                        "2026-12-22": {
+                            "label": "Tuesday plate",
+                            "url": tue_url,
+                            "prebranded": True,
+                        }
+                    },
+                },
+                fh,
+            )
+        prev_path = images.AFTERNOON_PLATES_PATH
+        usage_path = images.IMAGE_USAGE_PATH
+        images.AFTERNOON_PLATES_PATH = plates_path
+        images.IMAGE_USAGE_PATH = os.path.join(self._tmpdir, "state", "image_usage_rot.json")
+        images.afternoon_spotlight_plates.cache_clear()
+        images.image_rules.cache_clear()
+        try:
+            expected = [
+                (date(2026, 12, 17), url_a),
+                (date(2026, 12, 18), url_b),
+                (date(2026, 12, 19), url_c),
+                (date(2026, 12, 20), url_a),
+                (date(2026, 12, 21), url_b),
+                # Tue 22 is Community Meditation -> falls back to regular Tuesday plate
+                (date(2026, 12, 22), tue_url),
+                # Wed 23 resumes cycle cleanly -> C, Thu 24 -> A
+                (date(2026, 12, 23), url_c),
+                (date(2026, 12, 24), url_a),
+                # Fri 25 is in skip_publish_dates -> Sat 26 resumes -> B
+                (date(2026, 12, 26), url_b),
+            ]
+            for d, want_url in expected:
+                plan = images.plan_image([], "afternoon_spotlight", day=d, platform="facebook")
+                self.assertEqual(plan.url, want_url, f"mismatch on {d}")
+                images.record_image_use(day=d, url=plan.url, rule=plan.rule or "", campaign="afternoon_spotlight")
+
+            cap_a = captions.caption_afternoon_spotlight(None, "facebook", date(2026, 12, 17))["text"]
+            cap_b = captions.caption_afternoon_spotlight(None, "facebook", date(2026, 12, 18))["text"]
+            cap_c = captions.caption_afternoon_spotlight(None, "facebook", date(2026, 12, 19))["text"]
+            self.assertIn("Special events coming up", cap_a)
+            self.assertIn("Our regular classes", cap_b)
+            self.assertIn("Meet our practitioners", cap_c)
+
+            # Reminders: none on Dec 17, expiring_soon on Jan 24, expired on Feb 1
+            self.assertEqual(slot_readiness.repeat_window_reminders(date(2026, 12, 17)), [])
+            rem_soon = slot_readiness.repeat_window_reminders(date(2027, 1, 24))
+            self.assertEqual(len(rem_soon), 1)
+            self.assertEqual(rem_soon[0]["status"], "expiring_soon")
+            self.assertEqual(rem_soon[0]["days_left"], 7)
+            rem_exp = slot_readiness.repeat_window_reminders(date(2027, 2, 1))
+            self.assertEqual(len(rem_exp), 1)
+            self.assertEqual(rem_exp[0]["status"], "expired")
         finally:
             images.AFTERNOON_PLATES_PATH = prev_path
             images.IMAGE_USAGE_PATH = usage_path

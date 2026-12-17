@@ -189,8 +189,42 @@ def _parse_iso_day(raw: Any) -> Optional[date]:
         return None
 
 
+_WEEKDAY_NAMES = (
+    "monday",
+    "tuesday",
+    "wednesday",
+    "thursday",
+    "friday",
+    "saturday",
+    "sunday",
+)
+
+
+def _repeat_window_applies_on(window: Dict[str, Any], day: date) -> bool:
+    """True when `day` is an active day for a `repeat_windows` entry."""
+    if skip_afternoon_publish(day):
+        return False
+    excluded = window.get("exclude_weekdays") or []
+    if excluded:
+        day_name = _WEEKDAY_NAMES[day.weekday()]
+        norm = {
+            _WEEKDAY_NAMES[int(x)]
+            if isinstance(x, int) and 0 <= x <= 6
+            else str(x).strip().lower()
+            for x in excluded
+        }
+        if day_name in norm:
+            return False
+    if window.get("skip_meditation_days"):
+        from . import schedule
+
+        if schedule.should_run_tuesday_meditation(day):
+            return False
+    return True
+
+
 def _afternoon_repeat_window_for_day(day: date) -> Optional[Dict[str, Any]]:
-    """Founder-locked plate that repeats on every Chicago day in [from, through]."""
+    """Founder-locked plate (or rotating set) for active days in [from, through]."""
     windows = afternoon_spotlight_plates().get("repeat_windows") or []
     if not isinstance(windows, list):
         return None
@@ -199,8 +233,27 @@ def _afternoon_repeat_window_for_day(day: date) -> Optional[Dict[str, Any]]:
             continue
         start = _parse_iso_day(window.get("from"))
         end = _parse_iso_day(window.get("through"))
-        if start and end and start <= day <= end:
-            return window
+        if not (start and end and start <= day <= end):
+            continue
+        if not _repeat_window_applies_on(window, day):
+            continue
+        rotate = window.get("rotate")
+        if isinstance(rotate, list) and rotate:
+            eligible = 0
+            cursor = start
+            while cursor < day:
+                if _repeat_window_applies_on(window, cursor):
+                    eligible += 1
+                cursor += timedelta(days=1)
+            chosen = rotate[eligible % len(rotate)]
+            if isinstance(chosen, dict):
+                merged = {k: v for k, v in window.items() if k != "rotate"}
+                merged.update(chosen)
+                base_id = str(window.get("id") or "afternoon_repeat").strip()
+                item_id = str(chosen.get("id") or f"item{eligible % len(rotate)}").strip()
+                merged["id"] = f"{base_id}_{item_id}"
+                return merged
+        return window
     return None
 
 
