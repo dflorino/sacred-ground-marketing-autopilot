@@ -98,7 +98,10 @@ Canonical file: **`config/reels_media.json`**. Agents must use these IDs / URLs 
 | Season 1 Episode 19 — Yellow Merkabah | **S1E19** | **35360** (plate **35093**) | `https://shopsacredground.com/wp-content/uploads/ml-persona-20261105-030017-IzI0HY-f050415273.mp4` |
 | Season 1 Episode 20 — Bermuda Tow Yard | **S1E20** | **35691** (plate **35680**) | `https://shopsacredground.com/wp-content/uploads/s01e20-gen127-kobi-try.mp4` |
 | Season 1 Episode 21 — Gift Shop | **S1E21** | **35796** (poster **35797**) | `https://shopsacredground.com/wp-content/uploads/giftshop-gen128-globe.mp4` |
-| Season 1 Episode 22 — North Pole | **S1E22** | **36179** (poster **36182**) | `https://shopsacredground.com/wp-content/uploads/North-Pole-workshop-Kobi-voice.mp4` |
+| Season 1 Episode 22 — North Pole | **S1E22** | **35941** (poster **35942**) | `https://shopsacredground.com/wp-content/uploads/ml-persona-20261128-152534-2VhkZA-8404582817.mp4` |
+| Season 1 Episode 23 — The Negotiation | **S1E23** | **36501** (poster **36502**) | `https://shopsacredground.com/wp-content/uploads/ml-persona-20261213-222558-it5Inq-3024372272.mp4` |
+| Holiday Adventure — Christmas Eve | **holiday** | **36471** (poster **36473**) | `https://shopsacredground.com/wp-content/uploads/ml-persona-20261213-173451-rOFqMR-1406872825.mp4` |
+| A Gift From Santa – FINAL | **holiday** | **36612** | `https://shopsacredground.com/wp-content/uploads/A-Gift-From-Santa-FINAL.mp4` |
 
 **Do not use** media ID **26546** or `…/s01e01-store-quest.mp4` for S1E1 — use **26545** / `S1E1-Store-Quest.mp4`.  
 **S1E2** — KEEP **26738** (not old Lemuria **26537**).  
@@ -114,8 +117,11 @@ Canonical file: **`config/reels_media.json`**. Agents must use these IDs / URLs 
 **S1E18** — USE video **34949** only (clip #123). Plate **34924** still-only. Do not remake. Founder Nov 11: all five **Wed Nov 11 2026 6:00 PM** America/Chicago, **once**. Do not repost this video. Next Wednesday is **S1E19**.  
 **S1E19** — USE video **35360** only (clip #125). Library title **S1E19**. FileBird **SG Reels (54)**. Plate **35093** still-only. Poster **35361** still-only. Do not remake. All five **Wed Nov 18 2026 6:00 PM** America/Chicago. KEEP cabin plate — do not remake to chase the Martian bar. Next KEEP is **S1E20** media **35691**.  
 **S1E20** — USE video **35691** only (clip #127, junkyard). Library title **S1E20**. FileBird **SG Reels (54)**. Plate **35680** still-only. Poster **35692** still-only. Do not remake. Do not post take 2 **35688** or gen 126 **35659**. All five **Wed Nov 25 2026 6:00 PM** America/Chicago. Gift shop **35796** is S1E21.  
-**S1E21** — USE video **35796** only (clip #128, gift shop globe). Library title **S1E21**. FileBird **SG Reels (54)**. Poster **35797** still-only. Do not remake. Do not post earlier gift-shop tries. All five **Wed Dec 2 2026 6:00 PM** America/Chicago. Junkyard **35691** is S1E20. Next KEEP is **S1E22** media **36179**.  
-**S1E22** — USE video **36179** only (clip #130, North Pole workshop KEEP with Luca + Kobi locked stems). Library title **North Pole workshop keep**. Poster **36182** still-only. Do not remake. Do not roll TopView. Do not post earlier take **35941** or picture-only **36120**. All five **Wed Dec 9 2026 6:00 PM** America/Chicago. Gift shop **35796** is S1E21.
+**S1E21** — USE video **35796** only (clip #128, gift shop globe). Library title **S1E21**. FileBird **SG Reels (54)**. Poster **35797** still-only. Do not remake. Do not post earlier gift-shop tries. All five **Wed Dec 2 2026 6:00 PM** America/Chicago. Junkyard **35691** is S1E20. Next is **S1E22** media **35941**.  
+**S1E22** — USE video **35941** only (clip #129, North Pole landing / Santa village). **SHIPPED** all five evening **Wed Dec 9 2026**. This is the KEEP — not banned. Poster **35942** still-only. Picture-only **36120** is not the reel. Workshop **36179** is **S1E23**.  
+**S1E23** — USE video **36501** only (clip #134, The Negotiation). Library title **The Negotiation**. FileBird **SG Reels (54)**. Poster **36502** still-only. Desktop: `The Negotiation.mp4`. All five **Wed Dec 16 2026 6:00 PM** America/Chicago. Replaces workshop **36179** on this slot. Do not remake. Do not roll TopView. Do not post gen 133 tries. Landing **35941** is S1E22.  
+**Holiday Adventure — Christmas Eve** — USE video **36471** only (clip #131, sleigh). Library title **Holiday Adventure — Christmas Eve**. FileBird **SG Reels (54)**. Poster **36473** still-only. Desktop: `Holiday Adventure sleigh gen131.mp4`. All five **Thu Dec 24 2026 6:00 PM** America/Chicago — Christmas Eve only, not before. Do not remake. Do not roll TopView.  
+**A Gift From Santa – FINAL** — USE video **36612** only (30s, 720×1280, 25,181,128 bytes). FileBird **SG Reels (54)**. All five **Fri Dec 25 2026 12:00 PM (noon)** America/Chicago — Christmas Day, back to back with Holiday Adventure the night before. Founder Dec 21: moved up from the following Wednesday. Do not post earlier tries **36604** / **36609**. Do not remake. Do not roll TopView.
 
 ## S1E1 Store Quest (media 26545)
 

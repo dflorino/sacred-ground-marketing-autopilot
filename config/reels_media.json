@@ -750,47 +750,161 @@
       "episode": 22,
       "library_name": "S1E22",
       "title": "North Pole",
-      "media_id": 36179,
-      "poster_id": 36182,
-      "file": "North-Pole-workshop-Kobi-voice.mp4",
-      "url": "https://shopsacredground.com/wp-content/uploads/North-Pole-workshop-Kobi-voice.mp4",
-      "admin": "https://shopsacredground.com/wp-admin/upload.php?item=36179",
+      "media_id": 35941,
+      "poster_id": 35942,
+      "file": "ml-persona-20261128-152534-2VhkZA-8404582817.mp4",
+      "url": "https://shopsacredground.com/wp-content/uploads/ml-persona-20261128-152534-2VhkZA-8404582817.mp4",
+      "admin": "https://shopsacredground.com/wp-admin/upload.php?item=35941",
       "filebird_folder": "SG Reels (54)",
       "mime_type": "video/mp4",
       "runtime_seconds": 30,
-      "clip": 130,
-      "schedule_status": "scheduled_same_minute_2026-12-09_6pm",
+      "clip": 129,
+      "schedule_status": "published_same_minute_2026-12-09_evening_correction",
       "handed_off": "2026-12-01",
-      "note": "Founder Dec 1: USE library S1E22 / media 36179 / North Pole workshop KEEP (Luca + Kobi locked stems). Picture is gen 130. All five Wed Dec 9 2026 6:00 PM America/Chicago. Replaced earlier take 35941 on that slot. Do not remake. Do not roll TopView. Do not post poster 36182. Do not schedule 36120. Gift shop 35796 is S1E21, not this file.",
+      "note": "S1E22 KEEP = landing take 35941 (We've landed at the North Pole / Santa village). SHIPPED all five evening Dec 9 2026. This is the episode — not locked, not banned. Poster 35942 is still-only. Picture-only 36120 is not the reel. Dec 16 S1E23 is The Negotiation 36501. Do not remake. Do not roll TopView.",
       "ml_social_ids": {
-        "parent": "6b0edf9f90e2e080597c2599",
-        "instagram": "6b0edf9f90e2e080597c259a",
-        "facebook": "6b0edf9f90e2e080597c259b",
-        "tiktok": "6b0edf9f90e2e080597c259c",
-        "youtube": "6b0edf9f90e2e080597c259d",
-        "threads": "6b0edf9f90e2e080597c259e"
+        "parent": "6b19fde38965ebf5fc6c4494",
+        "instagram": "6b19fde38965ebf5fc6c4496",
+        "facebook": "6b19fde38965ebf5fc6c4497",
+        "tiktok": "6b19fde38965ebf5fc6c4498",
+        "youtube": "6b19fde38965ebf5fc6c4499",
+        "threads": "6b19fde38965ebf5fc6c449a"
+      },
+      "published_for": {
+        "instagram": "2026-12-09T19:18:00-06:00",
+        "facebook": "2026-12-09T19:18:00-06:00",
+        "tiktok": "2026-12-09T19:18:00-06:00",
+        "youtube": "2026-12-09T19:18:00-06:00",
+        "threads": "2026-12-09T19:18:00-06:00"
+      },
+      "still_only": {
+        "poster_id": 35942,
+        "picture_only": 36120,
+        "note": "Stills only — not the reel. The reel is video 35941 and it already went out."
+      },
+      "updated_at": "2026-12-09T19:25:00-06:00"
+    },
+    "s1e23": {
+      "season": 1,
+      "episode": 23,
+      "library_name": "The Negotiation",
+      "title": "The Negotiation",
+      "media_id": 36501,
+      "poster_id": 36502,
+      "file": "ml-persona-20261213-222558-it5Inq-3024372272.mp4",
+      "url": "https://shopsacredground.com/wp-content/uploads/ml-persona-20261213-222558-it5Inq-3024372272.mp4",
+      "admin": "https://shopsacredground.com/wp-admin/upload.php?item=36501",
+      "filebird_folder": "SG Reels (54)",
+      "desktop_name": "The Negotiation.mp4",
+      "mime_type": "video/mp4",
+      "runtime_seconds": 28,
+      "clip": 134,
+      "schedule_status": "scheduled_same_minute_2026-12-16_6pm",
+      "handed_off": "2026-12-13",
+      "note": "Founder Dec 13 2026: The Negotiation gen 134 / media 36501 replaces workshop 36179 on this Wednesday. USE video 36501 only. All five Wed Dec 16 2026 6:00 PM America/Chicago. Do not remake. Do not roll TopView. Poster 36502 still-only. Do not post gen 133 tries 36497/36499. Workshop 36179 pulled from Dec 16.",
+      "ml_social_ids": {
+        "parent": "6b1f241c682412a9425c9711",
+        "instagram": "6b1f241c682412a9425c9713",
+        "facebook": "6b1f241c682412a9425c9714",
+        "tiktok": "6b1f241c682412a9425c9715",
+        "youtube": "6b1f241c682412a9425c9716",
+        "threads": "6b1f241c682412a9425c9717"
       },
       "scheduled_for": {
-        "instagram": "2026-12-09T18:00:00-06:00",
-        "facebook": "2026-12-09T18:00:00-06:00",
-        "tiktok": "2026-12-09T18:00:00-06:00",
-        "youtube": "2026-12-09T18:00:00-06:00",
-        "threads": "2026-12-09T18:00:00-06:00"
+        "instagram": "2026-12-16T18:00:00-06:00",
+        "facebook": "2026-12-16T18:00:00-06:00",
+        "tiktok": "2026-12-16T18:00:00-06:00",
+        "youtube": "2026-12-16T18:00:00-06:00",
+        "threads": "2026-12-16T18:00:00-06:00"
       },
-      "prior_take": {
-        "media_id": 35941,
-        "poster_id": 35942,
-        "file": "ml-persona-20261128-152534-2VhkZA-8404582817.mp4",
-        "ml_social_parent": "6b0afe6484991f3748f1278a",
-        "note": "Earlier North Pole take. Pulled from Dec 9 so 36179 could take the slot. Do not post."
+      "still_only": {
+        "poster_id": 36502,
+        "note": "Poster still only. The reel is video 36501."
       },
       "do_not_use": {
-        "poster_id": 36182,
-        "earlier_take": 35941,
-        "picture_only": 36120,
-        "note": "36182 poster still only. 35941 is the earlier take. 36120 is picture without locked stems. USE video 36179 only."
+        "gen133_tries": [36497, 36499],
+        "workshop_pulled": 36179,
+        "note": "USE 36501 only. Gen 133 tries and workshop 36179 stay off this slot."
       },
-      "updated_at": "2026-12-01T08:54:00-06:00"
+      "updated_at": "2026-12-13T17:03:00-06:00"
+    },
+    "holiday_adventure_christmas_eve": {
+      "season": 1,
+      "episode": null,
+      "library_name": "Holiday Adventure — Christmas Eve",
+      "title": "Holiday Adventure — Christmas Eve",
+      "media_id": 36471,
+      "poster_id": 36473,
+      "file": "ml-persona-20261213-173451-rOFqMR-1406872825.mp4",
+      "url": "https://shopsacredground.com/wp-content/uploads/ml-persona-20261213-173451-rOFqMR-1406872825.mp4",
+      "admin": "https://shopsacredground.com/wp-admin/upload.php?item=36471",
+      "filebird_folder": "SG Reels (54)",
+      "desktop_name": "Holiday Adventure sleigh gen131.mp4",
+      "mime_type": "video/mp4",
+      "runtime_seconds": 20,
+      "clip": 131,
+      "schedule_status": "scheduled_same_minute_2026-12-24_6pm",
+      "handed_off": "2026-12-13",
+      "note": "Founder Dec 13 2026: KEEP sleigh Holiday Adventure. Christmas Eve only — Dec 24 6:00 PM America/Chicago, not before. Media 36471 in SG Reels (54). Poster 36473 still-only. Do not remake. Do not roll TopView.",
+      "ml_social_ids": {
+        "parent": "6b1edb6dc63ce3893b418daf",
+        "instagram": "6b1edb6dc63ce3893b418db2",
+        "facebook": "6b1edb6dc63ce3893b418db3",
+        "tiktok": "6b1edb6dc63ce3893b418db4",
+        "youtube": "6b1edb6dc63ce3893b418db5",
+        "threads": "6b1edb6dc63ce3893b418db6"
+      },
+      "scheduled_for": {
+        "instagram": "2026-12-24T18:00:00-06:00",
+        "facebook": "2026-12-24T18:00:00-06:00",
+        "tiktok": "2026-12-24T18:00:00-06:00",
+        "youtube": "2026-12-24T18:00:00-06:00",
+        "threads": "2026-12-24T18:00:00-06:00"
+      },
+      "still_only": {
+        "poster_id": 36473,
+        "note": "Poster still only. The reel is video 36471."
+      },
+      "updated_at": "2026-12-13T11:53:00-06:00"
+    },
+    "gift_from_santa_christmas_day": {
+      "season": 1,
+      "episode": null,
+      "library_name": "A Gift From Santa – FINAL",
+      "title": "A Gift From Santa – FINAL",
+      "media_id": 36612,
+      "file": "A-Gift-From-Santa-FINAL.mp4",
+      "url": "https://shopsacredground.com/wp-content/uploads/A-Gift-From-Santa-FINAL.mp4",
+      "admin": "https://shopsacredground.com/wp-admin/upload.php?item=36612",
+      "filebird_folder": "SG Reels (54)",
+      "mime_type": "video/mp4",
+      "runtime_seconds": 30,
+      "width": 720,
+      "height": 1280,
+      "file_size_bytes": 25181128,
+      "schedule_status": "scheduled_same_minute_2026-12-25_noon",
+      "handed_off": "2026-12-21",
+      "note": "Founder Dec 21 2026: run A Gift From Santa FINAL on Christmas Day, Fri Dec 25 12:00 PM America/Chicago, all five platforms, back to back with Holiday Adventure (Christmas Eve Dec 24 6pm). Replaces the following-Wednesday plan. Media 36612 in SG Reels (54); upload size matches Desktop file (25,181,128 bytes). Do not remake. Do not roll TopView. Earlier tries stay off: 36604 (A Gift From Santa), 36609 (take 2).",
+      "ml_social_ids": {
+        "parent": "6b294def6dacfd05e22e4b57",
+        "instagram": "6b294df06dacfd05e22e4b5d",
+        "facebook": "6b294df06dacfd05e22e4b5e",
+        "tiktok": "6b294df06dacfd05e22e4b5f",
+        "youtube": "6b294df06dacfd05e22e4b60",
+        "threads": "6b294df06dacfd05e22e4b61"
+      },
+      "scheduled_for": {
+        "instagram": "2026-12-25T12:00:00-06:00",
+        "facebook": "2026-12-25T12:00:00-06:00",
+        "tiktok": "2026-12-25T12:00:00-06:00",
+        "youtube": "2026-12-25T12:00:00-06:00",
+        "threads": "2026-12-25T12:00:00-06:00"
+      },
+      "do_not_use": {
+        "earlier_tries": [36604, 36609],
+        "note": "USE 36612 only."
+      },
+      "updated_at": "2026-12-21T10:05:00-06:00"
     }
   }
 }
