@@ -55,34 +55,37 @@
       "rotate": [
         {
           "id": "special_events",
-          "label": "Special Events — Year-End & January 2027 (Purple)",
-          "url": "https://shopsacredground.com/wp-content/uploads/sg-afternoon-spotlight-2026-12-special-events-4x5-1.jpg",
-          "local": "assets/sg-afternoon-spotlight-2026-12-special-events-4x5.jpg",
-          "media_id": 36590,
+          "label": "Special Events — January 2027 (Purple)",
+          "url": "https://shopsacredground.com/wp-content/uploads/sg-afternoon-spotlight-2027-01-special-events-4x5-1.jpg",
+          "local": "assets/sg-afternoon-spotlight-2027-01-special-events-4x5.jpg",
+          "media_id": 36820,
+          "prior_media_id": 36590,
           "caption_opener": "Special events coming up at Sacred Ground.",
-          "caption_body": "Here is our lineup of special workshops and classes for Year-End 2026 and January 2027 — from Yule and Burning Bowl to Spirit 101, Bend the Spoon, Tarot & Astrology, Selenite Wand Workshop, Gene Keys, and Circle of Light.\n\nReserve your space at 160 W Campbell St, Arlington Heights:\nhttps://shopsacredground.com/events"
+          "caption_body": "Here is our lineup of special workshops and classes still ahead — Burning Bowl, Moon Alchemy, Bend the Spoon, Spirit 101, Crafting with Intention, New Year Empowerment, Tarot & Astrology, Reiki Weave with Mary Hoyer, Selenite Wand Workshop, Gene Keys with Kristie, and Circle of Light.\n\nReserve your space at 160 W Campbell St, Arlington Heights:\nhttps://shopsacredground.com/events"
         },
         {
           "id": "regular_classes",
           "label": "Our Regular Classes & Monthly Gatherings (Crimson)",
-          "url": "https://shopsacredground.com/wp-content/uploads/sg-afternoon-spotlight-2026-12-regular-classes-crimson-4x5-1.jpg",
-          "local": "assets/sg-afternoon-spotlight-2026-12-regular-classes-crimson-4x5.jpg",
-          "media_id": 36592,
+          "url": "https://shopsacredground.com/wp-content/uploads/sg-afternoon-spotlight-2027-01-regular-classes-4x5-1.jpg",
+          "local": "assets/sg-afternoon-spotlight-2027-01-regular-classes-4x5.jpg",
+          "media_id": 36821,
+          "prior_media_id": 36592,
           "caption_opener": "Our regular classes and monthly gatherings at Sacred Ground.",
-          "caption_body": "Weekly & regular offerings plus monthly gatherings for Year-End 2026 and January 2027 — Community Meditation, Tai Chi Gung with Sherry, Reiki with Renee, TarotHeads, Reiki Share, Awaken Your Intuition, Sonic Fusion Sound Bath, Sacred Creations, Educational Night, and Sacred Stillness.\n\nSee the full calendar at 160 W Campbell St, Arlington Heights:\nhttps://shopsacredground.com/events"
+          "caption_body": "Weekly & regular offerings plus monthly gatherings still ahead — Community Meditation, Tai Chi Gung with Sherry, Reiki with Renee, TarotHeads, Reiki Share, Awaken Your Intuition, Sonic Fusion Sound Bath, Crafting with Intention, Educational Night with Mary Hoyer, and Sacred Stillness.\n\nSee the full calendar at 160 W Campbell St, Arlington Heights:\nhttps://shopsacredground.com/events"
         },
         {
           "id": "practitioners",
-          "label": "Meet Our Practitioners — Year-End & January 2027 (Emerald)",
-          "url": "https://shopsacredground.com/wp-content/uploads/sg-afternoon-spotlight-2026-12-practitioners-emerald-4x5-1.jpg",
-          "local": "assets/sg-afternoon-spotlight-2026-12-practitioners-emerald-4x5.jpg",
-          "media_id": 36593,
+          "label": "Meet Our Practitioners — January 2027 (Emerald)",
+          "url": "https://shopsacredground.com/wp-content/uploads/sg-afternoon-spotlight-2027-01-practitioners-4x5-1.jpg",
+          "local": "assets/sg-afternoon-spotlight-2027-01-practitioners-4x5.jpg",
+          "media_id": 36822,
+          "prior_media_id": 36593,
           "caption_opener": "Meet our practitioners at Sacred Ground.",
-          "caption_body": "Personal guidance, balance, and connection — here are the Year-End 2026 and January 2027 dates for our practitioners (Robert, Janel, Eve, Karen, Lita, Kate, Lisa Maria, Adie, Amber, Andre, Linn, Lori, Mary, Melissa, Renee, Rose, and Tina).\n\nCheck the calendar for times, availability, and booking at 160 W Campbell St, Arlington Heights:\nhttps://shopsacredground.com/events"
+          "caption_body": "Personal guidance, balance, and connection — here are the dates still ahead for our practitioners (Robert, Janel, Eve, Karen, Lita, Kate, Lisa Maria, Adie, Amber, Andre, Linn, Lori, Mary, Mary Hoyer, Melissa, Renee, Rose, Tina, and Kristie).\n\nCheck the calendar for times, availability, and booking at 160 W Campbell St, Arlington Heights:\nhttps://shopsacredground.com/events"
         }
       ],
-      "note": "Founder Dec 17 2026: take over 5pm on non-meditation days starting today, cycling 3 color-coded flyers 1 -> 2 -> 3 -> 1: Special Events purple (36590), Regular Classes crimson (36592), Meet Our Practitioners emerald (36593). All padded to 1080x1350 (4:5) for Instagram feed without cropping. Unused Dec 17-31 plates stay intact underneath. Earlier purple regular-classes upload 36591 is unused. Remind 7 days before Jan 31 (starting Jan 24).",
-      "updated_at": "2026-12-17T09:36:00-06:00"
+      "note": "Founder Dec 22 2026 approved the refreshed flyers: Special Events 36820, Regular Classes 36821, Meet Our Practitioners 36822. January 15 is Crafting with Intention. Practitioners includes Mary Hoyer and Kristie. Cycle stays 1 -> 2 -> 3 on non-meditation days through Jan 31. Prior Dec 17 plates 36590 / 36592 / 36593 stay in the library unused. Informal first upload 36819 is unused. Remind 7 days before Jan 31 (starting Jan 24).",
+      "updated_at": "2026-12-22T20:34:00-06:00"
     }
   ],
   "cinematic_weekly_threshold": {

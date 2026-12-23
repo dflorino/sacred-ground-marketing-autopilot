@@ -1,3 +1,7 @@
+## 2026-12-22 — January 5pm flyers refreshed and wired
+
+Founder approved the three refreshed 5pm flyers. Live rotation now uses Special Events **36820**, Regular Classes **36821**, Meet Our Practitioners **36822**. January 15 is Crafting with Intention. Practitioners includes Mary Hoyer and Kristie. Prior Dec 17 plates **36590 / 36592 / 36593** stay unused. Cycle unchanged through Jan 31; reminder still starts Jan 24.
+
 ## 2026-10-29 — Cosmic 17–19 KEEP
 
 Founder locked: **17 traffic** **34983**, **18 The Star** **34984**, **19 moon** **34985**
