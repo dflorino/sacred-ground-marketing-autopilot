@@ -633,6 +633,34 @@
       "campaign": "week_ahead"
     },
     {
+      "date": "2026-12-24",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-christmas-eve-open-till-3.jpg",
+      "rule": "christmas_eve_hours",
+      "campaign": "christmas_eve_hours",
+      "platform": "facebook"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-christmas-eve-open-till-3.jpg",
+      "rule": "christmas_eve_hours",
+      "campaign": "christmas_eve_hours",
+      "platform": "instagram"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-christmas-eve-open-till-3.jpg",
+      "rule": "christmas_eve_hours",
+      "campaign": "christmas_eve_hours",
+      "platform": "threads"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-christmas-eve-open-till-3.jpg",
+      "rule": "christmas_eve_hours",
+      "campaign": "christmas_eve_hours",
+      "platform": "tiktok"
+    },
+    {
       "date": "2026-12-26",
       "url": "https://shopsacredground.com/wp-content/uploads/01-burning-bowl-one-week.jpg",
       "rule": "noon_event_plate",
