@@ -1,6 +1,27 @@
 {
   "history": [
     {
+      "date": "2026-03-05",
+      "url": "https://shopsacredground.com/wp-content/uploads/Screenshot-2026-03-05-at-9.20.28-AM-1.png",
+      "rule": "banned_never_reuse",
+      "campaign": "today",
+      "note": "founder screenshot trio"
+    },
+    {
+      "date": "2026-03-05",
+      "url": "https://shopsacredground.com/wp-content/uploads/Screenshot-2026-03-05-at-9.20.38-AM-1.png",
+      "rule": "banned_never_reuse",
+      "campaign": "today",
+      "note": "founder screenshot trio"
+    },
+    {
+      "date": "2026-08-01",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-morning-chakra.png",
+      "rule": "banned_never_reuse",
+      "campaign": "today",
+      "note": "banned mystic chakra"
+    },
+    {
       "date": "2026-08-03",
       "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Intuitive-tarot-cards-floating_1762837337.png",
       "rule": "tarot",
@@ -555,6 +576,13 @@
       "platform": "tiktok"
     },
     {
+      "date": "2026-11-17",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-night-creative-fall-store-leaf-confetti-1.png",
+      "rule": "week_ahead_creative_leaf",
+      "campaign": "week_ahead",
+      "note": "used Nov 17"
+    },
+    {
       "date": "2026-11-27",
       "url": "https://shopsacredground.com/wp-content/uploads/sg-morning-flyer-2026-11-27-runes-bf-flag.jpg",
       "rule": "morning_flyer",
@@ -633,10 +661,65 @@
       "campaign": "week_ahead"
     },
     {
+      "date": "2026-12-22",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-afternoon-spotlight-2026-12-22-capricorn.jpg",
+      "rule": "afternoon_spotlight_plate",
+      "campaign": "afternoon_spotlight",
+      "note": "Dec 22 Capricorn 36249"
+    },
+    {
+      "date": "2026-12-22",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-22-christmas-guard.jpg",
+      "rule": "week_ahead_creative_christmas_guard",
+      "campaign": "week_ahead",
+      "note": "used Dec 22 7pm"
+    },
+    {
+      "date": "2026-12-22",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-morning-flyer-2026-12-22.jpg",
+      "rule": "morning_flyer",
+      "campaign": "today",
+      "platform": "facebook"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-afternoon-spotlight-2027-01-practitioners-4x5-1.jpg",
+      "rule": "afternoon_spotlight_plate",
+      "campaign": "afternoon_spotlight",
+      "note": "Dec 23 Practitioners emerald 36822"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-23-fullmoon.jpg",
+      "rule": "week_ahead_creative_fullmoon",
+      "campaign": "week_ahead",
+      "note": "used Dec 23 7pm"
+    },
+    {
+      "date": "2026-12-23",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-morning-flyer-2026-12-23.jpg",
+      "rule": "morning_flyer",
+      "campaign": "today",
+      "platform": "facebook"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-afternoon-spotlight-2027-01-special-events-4x5-1.jpg",
+      "rule": "afternoon_spotlight_plate",
+      "campaign": "afternoon_spotlight"
+    },
+    {
       "date": "2026-12-24",
       "url": "https://shopsacredground.com/wp-content/uploads/sg-christmas-eve-open-till-3.jpg",
       "rule": "christmas_eve_hours",
       "campaign": "christmas_eve_hours",
+      "platform": "facebook"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-morning-flyer-2026-12-24.jpg",
+      "rule": "morning_flyer",
+      "campaign": "today",
       "platform": "facebook"
     },
     {
@@ -648,6 +731,13 @@
     },
     {
       "date": "2026-12-24",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-morning-flyer-2026-12-24.jpg",
+      "rule": "morning_flyer",
+      "campaign": "today",
+      "platform": "instagram"
+    },
+    {
+      "date": "2026-12-24",
       "url": "https://shopsacredground.com/wp-content/uploads/sg-christmas-eve-open-till-3.jpg",
       "rule": "christmas_eve_hours",
       "campaign": "christmas_eve_hours",
@@ -655,9 +745,23 @@
     },
     {
       "date": "2026-12-24",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-morning-flyer-2026-12-24.jpg",
+      "rule": "morning_flyer",
+      "campaign": "today",
+      "platform": "threads"
+    },
+    {
+      "date": "2026-12-24",
       "url": "https://shopsacredground.com/wp-content/uploads/sg-christmas-eve-open-till-3.jpg",
       "rule": "christmas_eve_hours",
       "campaign": "christmas_eve_hours",
+      "platform": "tiktok"
+    },
+    {
+      "date": "2026-12-24",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-morning-flyer-2026-12-24.jpg",
+      "rule": "morning_flyer",
+      "campaign": "today",
       "platform": "tiktok"
     },
     {
