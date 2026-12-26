@@ -297,14 +297,18 @@ def build_jan6_library() -> Dict[str, Any]:
                 original_source=source,
                 generation_provider="local",
                 actual_generation_cost_usd=0,
-                approval_status="experimental",
+                approval_status="rejected" if kind == "audio" else "experimental",
                 resolution=meta.get("resolution"),
                 duration=meta.get("duration"),
                 aspect_ratio=meta.get("aspect_ratio"),
                 file_exists=meta.get("exists"),
                 visual_mechanism="assembled-commercial-v2",
                 commercial_usage_rights="sacred_ground_owned_local_edit",
-                notes="Separately versioned. Original 16.9s cut is preserved. Not publishable. V2 soundtrack is retired for the next review version.",
+                notes=(
+                    "Rejected January 6 soundtrack. Preserve the file. Do not offer it as the next version."
+                    if kind == "audio"
+                    else "Separately versioned silent cut. Original 16.9s cut is preserved. Not publishable."
+                ),
             )
         )
 
@@ -350,7 +354,11 @@ def build_jan6_library() -> Dict[str, Any]:
                 original_source=source,
                 generation_provider="local",
                 actual_generation_cost_usd=0,
-                approval_status="experimental",
+                approval_status=(
+                    "rejected"
+                    if kind == "audio" or asset_id.endswith("-sound")
+                    else "experimental"
+                ),
                 character_identity="jan6-galaxy-eye-woman" if kind == "video" else None,
                 resolution=meta.get("resolution"),
                 duration=meta.get("duration"),
@@ -358,7 +366,11 @@ def build_jan6_library() -> Dict[str, Any]:
                 file_exists=meta.get("exists"),
                 visual_mechanism="assembled-commercial-v3",
                 commercial_usage_rights="sacred_ground_owned_local_edit",
-                notes="One face only. Shot A removed. Separately versioned. Original and v2 cuts are preserved. Not publishable.",
+                notes=(
+                    "Rejected January 6 sound. Founder: not worth having sound for that. Preserve the file. Do not offer it as the next version."
+                    if kind == "audio" or asset_id.endswith("-sound")
+                    else "One face only. Shot A removed. Silent review cut. Original and v2 cuts are preserved. Not publishable."
+                ),
             )
         )
 

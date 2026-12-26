@@ -302,6 +302,17 @@ class CinematicMorningEngineTests(unittest.TestCase):
         self.assertIn("multiple_character_identities", mixed["failures"])
         self.assertTrue(jan6_v3_continuity()["ok"])
 
+    def test_january_6_rejected_sound_is_not_promoted(self) -> None:
+        rejected = rejected_ids()
+        self.assertIn("jan6-v2-sfx", rejected)
+        self.assertIn("jan6-v3-atmosphere", rejected)
+        self.assertIn("jan6-v3-vertical-sound", rejected)
+        hits = search_library(query="assembled-commercial-v3")
+        ids = {item.get("asset_id") for item in hits}
+        self.assertIn("jan6-v3-vertical-silent", ids)
+        self.assertNotIn("jan6-v3-vertical-sound", ids)
+        self.assertNotIn("jan6-v3-atmosphere", ids)
+
     def test_january_6_galaxy_eye_is_watched_not_a_daily_template(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             db = os.path.join(tmp, "memory.sqlite")

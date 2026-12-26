@@ -31,7 +31,7 @@ from .jan6_v2 import (
     _write_video,
 )
 from .profiles import profile
-from .render import extract_frame, mix_audio
+from .render import extract_frame
 from .typography import mobile_preview
 from .validate import inspect_video
 
@@ -149,14 +149,8 @@ def build_v3() -> Dict[str, Any]:
     os.makedirs(SEE, exist_ok=True)
     vertical = _assemble_profile("vertical")
     feed = _assemble_profile("feed")
-    atmosphere = write_atmosphere(
-        os.path.join(OUT, "jan06-cinematic-v3-atmosphere.wav"),
-        vertical["duration_s"],
-    )
-    sounded = os.path.join(OUT, "jan06-cinematic-v3-vertical-sound.mp4")
-    feed_sound = os.path.join(OUT, "jan06-cinematic-v3-feed-sound.mp4")
-    mix_audio(vertical["video"], atmosphere, sounded)
-    mix_audio(feed["video"], atmosphere, feed_sound)
+    # Founder Dec 26, 2026 2:12pm CT: sound is not worth having on this commercial.
+    # Preserve rejected sound files. Do not mix them into the proposed review cut.
     thumbs = {}
     for key, src, at in (
         ("v3-open", vertical["video"], 0.12),
@@ -182,9 +176,13 @@ def build_v3() -> Dict[str, Any]:
         "removed_face": "jan6-shot-a closed-eye woman. Different person from the galaxy-eye woman.",
         "vertical_silent": vertical,
         "feed_silent": feed,
-        "vertical_sound": sounded,
-        "feed_sound": feed_sound,
-        "atmosphere": atmosphere,
+        "proposed_review": "silent",
+        "sound_decision": "Founder Dec 26, 2026 2:12pm CT: the sound is still terrible, and it is not worth having sound for that.",
+        "rejected_sound_preserved": {
+            "vertical_sound": os.path.join(OUT, "jan06-cinematic-v3-vertical-sound.mp4"),
+            "feed_sound": os.path.join(OUT, "jan06-cinematic-v3-feed-sound.mp4"),
+            "atmosphere": os.path.join(OUT, "jan06-cinematic-v3-atmosphere.wav"),
+        },
         "thumbs": thumbs,
         "mobile": mobile,
         "edit_notes": [
@@ -192,8 +190,20 @@ def build_v3() -> Dict[str, Any]:
             "Shot B never closes the eye, so the commercial opens on the galaxy-eye woman.",
             "Cards begin after the pupil face is gone.",
             "V2 pacing and typography stay. Loop returns to the same woman.",
-            "V2 soundtrack is not used. Silent cuts remain complete.",
+            "January 6 review copies are silent. Rejected sound files stay on disk.",
         ],
+        "review_urls": {
+            "vertical_silent": {
+                "media_id": 37142,
+                "url": "https://shopsacredground.com/wp-content/uploads/jan06-cinematic-v3-vertical.mp4",
+            },
+            "feed_silent": {
+                "media_id": 37144,
+                "url": "https://shopsacredground.com/wp-content/uploads/jan06-cinematic-v3-feed.mp4",
+            },
+        },
+        "scheduled": False,
+        "published": False,
         "built_at": datetime.now(CHICAGO).isoformat(),
     }
     with open(os.path.join(OUT, "jan06-cinematic-v3-report.json"), "w", encoding="utf-8") as fh:

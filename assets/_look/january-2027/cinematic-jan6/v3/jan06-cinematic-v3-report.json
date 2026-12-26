@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "label": "EXPERIMENTAL V3 RECUT \u2014 NOT FOR PUBLISH",
+  "label": "EXPERIMENTAL V3 RECUT — NOT FOR PUBLISH",
   "paid_generation": false,
   "original_cut_preserved": true,
   "v2_cut_preserved": true,
@@ -50,9 +50,21 @@
       "video_codec": "h264"
     }
   },
-  "vertical_sound": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/v3/jan06-cinematic-v3-vertical-sound.mp4",
-  "feed_sound": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/v3/jan06-cinematic-v3-feed-sound.mp4",
-  "atmosphere": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/v3/jan06-cinematic-v3-atmosphere.wav",
+  "proposed_review": "silent",
+  "sound_decision": "Founder Dec 26, 2026 2:12pm CT: the sound is still terrible, and it is not worth having sound for that.",
+  "rejected_sound_preserved": {
+    "vertical_sound": {
+      "media_id": 37143,
+      "url": "https://shopsacredground.com/wp-content/uploads/jan06-cinematic-v3-vertical-sound.mp4",
+      "local": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/v3/jan06-cinematic-v3-vertical-sound.mp4"
+    },
+    "feed_sound": {
+      "media_id": 37145,
+      "url": "https://shopsacredground.com/wp-content/uploads/jan06-cinematic-v3-feed-sound.mp4",
+      "local": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/v3/jan06-cinematic-v3-feed-sound.mp4"
+    },
+    "atmosphere": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/v3/jan06-cinematic-v3-atmosphere.wav"
+  },
   "thumbs": {
     "v3-open": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan6/jan06-cinematic-v3-open.jpg",
     "v3-galaxy": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan6/jan06-cinematic-v3-galaxy.jpg",
@@ -67,27 +79,20 @@
     "Shot B never closes the eye, so the commercial opens on the galaxy-eye woman.",
     "Cards begin after the pupil face is gone.",
     "V2 pacing and typography stay. Loop returns to the same woman.",
-    "V2 soundtrack is not used. Silent cuts remain complete."
+    "January 6 review copies are silent. Rejected sound files stay on disk."
   ],
   "review_urls": {
     "vertical_silent": {
       "media_id": 37142,
       "url": "https://shopsacredground.com/wp-content/uploads/jan06-cinematic-v3-vertical.mp4"
     },
-    "vertical_sound": {
-      "media_id": 37143,
-      "url": "https://shopsacredground.com/wp-content/uploads/jan06-cinematic-v3-vertical-sound.mp4"
-    },
     "feed_silent": {
       "media_id": 37144,
       "url": "https://shopsacredground.com/wp-content/uploads/jan06-cinematic-v3-feed.mp4"
-    },
-    "feed_sound": {
-      "media_id": 37145,
-      "url": "https://shopsacredground.com/wp-content/uploads/jan06-cinematic-v3-feed-sound.mp4"
     }
   },
   "scheduled": false,
   "published": false,
-  "built_at": "2026-12-26T14:01:53.996546-06:00"
+  "built_at": "2026-12-26T14:01:53.996546-06:00",
+  "sound_rejected_at": "2026-12-26T14:12:00-06:00"
 }

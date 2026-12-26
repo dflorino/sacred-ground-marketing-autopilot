@@ -194,3 +194,18 @@ Review copies, not scheduled, not published:
 - Feed sound: `https://shopsacredground.com/wp-content/uploads/jan06-cinematic-v3-feed-sound.mp4`
 
 Press Play. Do not treat these URLs as approval.
+
+---
+
+# JANUARY 6 SOUND DECISION — FOUNDER DECEMBER 26, 2026, 2:12 PM CT
+
+The sound is still terrible. I don't know what else we can do about the sound, but it's not worth having sound for that.
+
+January 6 review copies are silent.
+
+- Vertical silent: `https://shopsacredground.com/wp-content/uploads/jan06-cinematic-v3-vertical.mp4`
+- Feed silent: `https://shopsacredground.com/wp-content/uploads/jan06-cinematic-v3-feed.mp4`
+
+The v2 soundtrack and the v3 atmosphere are rejected. Keep the files. Do not offer them as the next version. Do not make another January 6 soundtrack unless the Founder authorizes it.
+
+Silence is the commercial.
