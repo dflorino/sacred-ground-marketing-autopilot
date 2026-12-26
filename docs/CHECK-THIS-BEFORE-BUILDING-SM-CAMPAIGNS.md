@@ -10,6 +10,8 @@ After the January 6 independent review, also read [`CHECK-THIS-BEFORE-CINEMATIC-
 
 Before any paid image or video generation, also read [`CHECK-THIS-BEFORE-PREMIUM-PAID-PRODUCTION.md`](CHECK-THIS-BEFORE-PREMIUM-PAID-PRODUCTION.md). Paid cinematic campaigns require **95 / 100**.
 
+Before accepting cinematic shots or designing commercial sound, also read [`CHECK-THIS-BEFORE-JANUARY-6-CONTINUITY-AND-SOUND.md`](CHECK-THIS-BEFORE-JANUARY-6-CONTINUITY-AND-SOUND.md).
+
 ---
 
 # SACRED GROUND

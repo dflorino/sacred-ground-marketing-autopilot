@@ -56,6 +56,10 @@ assets/_look/january-2027/cinematic-jan6/v2/*.mp4
 assets/_look/january-2027/cinematic-jan6/v2/*.wav
 assets/_look/january-2027/cinematic-jan6/v2/frames-*/
 assets/_look/january-2027/cinematic-jan6/v2/src-*/
+assets/_look/january-2027/cinematic-jan6/v3/*.mp4
+assets/_look/january-2027/cinematic-jan6/v3/*.wav
+assets/_look/january-2027/cinematic-jan6/v3/frames-*/
+assets/_look/january-2027/cinematic-jan6/v3/src-*/
 assets/_look/january-2027/cinematic-poc/*.mp4
 
 # Observatory sandbox card faces. Tarot art stays out of git.

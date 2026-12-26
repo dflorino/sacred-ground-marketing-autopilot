@@ -13,3 +13,5 @@ Before building cinematic morning production architecture, read [`docs/CHECK-THI
 After the January 6 independent review, also read [`docs/CHECK-THIS-BEFORE-CINEMATIC-MORNING-CREATIVE-REVIEW.md`](docs/CHECK-THIS-BEFORE-CINEMATIC-MORNING-CREATIVE-REVIEW.md).
 
 Before any paid image or video generation, also read [`docs/CHECK-THIS-BEFORE-PREMIUM-PAID-PRODUCTION.md`](docs/CHECK-THIS-BEFORE-PREMIUM-PAID-PRODUCTION.md).
+
+Before accepting cinematic shots or designing commercial sound, also read [`docs/CHECK-THIS-BEFORE-JANUARY-6-CONTINUITY-AND-SOUND.md`](docs/CHECK-THIS-BEFORE-JANUARY-6-CONTINUITY-AND-SOUND.md).

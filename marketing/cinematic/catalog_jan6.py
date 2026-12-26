@@ -93,7 +93,7 @@ def build_jan6_library() -> Dict[str, Any]:
                 "emotional_characteristics": "intimate, waiting",
                 "relevant_practitioner_services": ["runes"],
                 "potential_future_applications": ["opening hook", "interactive notice-first", "character reference"],
-                "notes": "Runes still read as surface marks. Do not treat as under-skin success.",
+                "notes": "Runes still read as surface marks. Do not treat as under-skin success. Different woman from shot B. Continuity fail. Do not pair with the galaxy-eye woman.",
             },
         ),
         (
@@ -108,7 +108,7 @@ def build_jan6_library() -> Dict[str, Any]:
                 "generation_settings": {"duration_s": 4, "resolution": "1080p", "generate_audio": False},
                 "actual_generation_cost_usd": 0.80,
                 "approval_status": "experimental",
-                "character_identity": "jan6-woman-open-eye",
+                "character_identity": "jan6-galaxy-eye-woman",
                 "lighting": "low-key cinematic, galaxy emission from iris",
                 "color_palette": "skin, gold runes, blue-violet galaxy",
                 "visual_mechanism": "galaxy-in-eye",
@@ -116,7 +116,7 @@ def build_jan6_library() -> Dict[str, Any]:
                 "emotional_characteristics": "wonder",
                 "relevant_practitioner_services": ["tarot", "runes", "reiki"],
                 "potential_future_applications": ["payoff shot", "recomposition component"],
-                "notes": "Strongest January 6 visual. Continuity with shot A is imperfect. Do not make glowing eyes the daily template.",
+                "notes": "Strongest January 6 visual. Master character for January 6. Different woman from shot A. Never closes the eye. Do not make glowing eyes the daily template.",
             },
         ),
         (
@@ -194,11 +194,11 @@ def build_jan6_library() -> Dict[str, Any]:
     ]
 
     still_map = [
-        ("jan6-still-a-37128", os.path.join(stills, "shot-a-37128.jpg"), "closed-eye-runes", 0.16),
-        ("jan6-still-b-37134", os.path.join(stills, "shot-b-open-37134.jpg"), "galaxy-in-eye", 0.16),
-        ("jan6-still-c-open-37135", os.path.join(stills, "shot-c-open-37135.jpg"), "pupil-universe", 0.16),
-        ("jan6-still-c-cards-37131", os.path.join(stills, "shot-c-37131.jpg"), "living-tarot-cards", 0.16),
-        ("jan6-still-energy-37132", os.path.join(stills, "shot-d-37132.jpg"), "cosmic-energy-field", 0.16),
+        ("jan6-still-a-37128", os.path.join(stills, "shot-a-37128.jpg"), "closed-eye-runes", 0.16, "jan6-woman-closed-eye", "Different woman from the galaxy-eye master. Continuity fail if paired."),
+        ("jan6-still-b-37134", os.path.join(stills, "shot-b-open-37134.jpg"), "galaxy-in-eye", 0.16, "jan6-galaxy-eye-woman", "January 6 master character reference. Galaxy-eye woman."),
+        ("jan6-still-c-open-37135", os.path.join(stills, "shot-c-open-37135.jpg"), "pupil-universe", 0.16, None, "Opening pupil face. Do not use while a different woman is already in the cut."),
+        ("jan6-still-c-cards-37131", os.path.join(stills, "shot-c-37131.jpg"), "living-tarot-cards", 0.16, None, None),
+        ("jan6-still-energy-37132", os.path.join(stills, "shot-d-37132.jpg"), "cosmic-energy-field", 0.16, None, None),
     ]
 
     for asset_id, path, kind, extra in mapping:
@@ -216,10 +216,10 @@ def build_jan6_library() -> Dict[str, Any]:
             )
         )
 
-    for asset_id, path, mechanism, cost in still_map:
+    for asset_id, path, mechanism, cost, character_identity, extra_notes in still_map:
         meta = _image_meta(path)
         status = "experimental"
-        notes = "Native still is not 1080x1920. Upscale is not native 1080p."
+        notes = extra_notes or "Native still is not 1080x1920. Upscale is not native 1080p."
         if "37132" in asset_id:
             notes = "Original flyer-like energy plate. Useful as a transition component, not as a closing advertisement."
         assets.append(
@@ -231,6 +231,7 @@ def build_jan6_library() -> Dict[str, Any]:
                 generation_provider="mlimg_openrouter",
                 actual_generation_cost_usd=cost,
                 approval_status=status,
+                character_identity=character_identity,
                 resolution=meta.get("resolution"),
                 aspect_ratio=meta.get("aspect_ratio"),
                 file_exists=meta.get("exists"),
@@ -303,7 +304,61 @@ def build_jan6_library() -> Dict[str, Any]:
                 file_exists=meta.get("exists"),
                 visual_mechanism="assembled-commercial-v2",
                 commercial_usage_rights="sacred_ground_owned_local_edit",
-                notes="Separately versioned. Original 16.9s cut is preserved. Not publishable.",
+                notes="Separately versioned. Original 16.9s cut is preserved. Not publishable. V2 soundtrack is retired for the next review version.",
+            )
+        )
+
+    v3_map = [
+        (
+            "jan6-v3-vertical-silent",
+            os.path.join(SRC, "v3/jan06-cinematic-v3-vertical.mp4"),
+            "video",
+            "January 6 v3 experimental recut, silent",
+        ),
+        (
+            "jan6-v3-feed-silent",
+            os.path.join(SRC, "v3/jan06-cinematic-v3-feed.mp4"),
+            "video",
+            "January 6 v3 experimental feed recut, silent",
+        ),
+        (
+            "jan6-v3-vertical-sound",
+            os.path.join(SRC, "v3/jan06-cinematic-v3-vertical-sound.mp4"),
+            "video",
+            "January 6 v3 experimental recut with restrained original atmosphere",
+        ),
+        (
+            "jan6-v3-feed-sound",
+            os.path.join(SRC, "v3/jan06-cinematic-v3-feed-sound.mp4"),
+            "video",
+            "January 6 v3 experimental feed recut with restrained original atmosphere",
+        ),
+        (
+            "jan6-v3-atmosphere",
+            os.path.join(SRC, "v3/jan06-cinematic-v3-atmosphere.wav"),
+            "audio",
+            "Original procedural January 6 v3 atmosphere. Optional. Silent cut remains complete.",
+        ),
+    ]
+    for asset_id, path, kind, source in v3_map:
+        meta = _video_meta(path) if kind == "video" else {"exists": os.path.isfile(path)}
+        assets.append(
+            _asset(
+                asset_id=asset_id,
+                local_path=os.path.relpath(path, ROOT),
+                media_kind=kind,
+                original_source=source,
+                generation_provider="local",
+                actual_generation_cost_usd=0,
+                approval_status="experimental",
+                character_identity="jan6-galaxy-eye-woman" if kind == "video" else None,
+                resolution=meta.get("resolution"),
+                duration=meta.get("duration"),
+                aspect_ratio=meta.get("aspect_ratio"),
+                file_exists=meta.get("exists"),
+                visual_mechanism="assembled-commercial-v3",
+                commercial_usage_rights="sacred_ground_owned_local_edit",
+                notes="One face only. Shot A removed. Separately versioned. Original and v2 cuts are preserved. Not publishable.",
             )
         )
 

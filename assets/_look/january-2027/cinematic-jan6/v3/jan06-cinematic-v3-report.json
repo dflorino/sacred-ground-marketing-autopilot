@@ -1,0 +1,93 @@
+{
+  "ok": true,
+  "label": "EXPERIMENTAL V3 RECUT \u2014 NOT FOR PUBLISH",
+  "paid_generation": false,
+  "original_cut_preserved": true,
+  "v2_cut_preserved": true,
+  "primary_character": {
+    "character_id": "jan6-galaxy-eye-woman",
+    "master_reference": "assets/_look/january-2027/cinematic-jan6/stills/shot-b-open-37134.jpg",
+    "source_shot": "jan6-shot-b",
+    "description": "Woman with the galaxy inside her open eye. Dark hair, dark coat, cooler cinematic light.",
+    "wardrobe": "dark textured coat",
+    "lighting": "low-key, cooler, galaxy emission from the iris",
+    "do_not_pair_with": [
+      "jan6-shot-a",
+      "jan6-woman-closed-eye"
+    ]
+  },
+  "continuity": {
+    "ok": true,
+    "master_character_id": "jan6-galaxy-eye-woman",
+    "character_ids": [
+      "jan6-galaxy-eye-woman"
+    ],
+    "failures": [],
+    "note": "A character inconsistency is a creative quality-control failure, not an accepted AI limitation."
+  },
+  "removed_face": "jan6-shot-a closed-eye woman. Different person from the galaxy-eye woman.",
+  "vertical_silent": {
+    "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/v3/jan06-cinematic-v3-vertical.mp4",
+    "duration_s": 9.633,
+    "frames": 289,
+    "inspect": {
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 9.63,
+      "has_audio": false,
+      "video_codec": "h264"
+    }
+  },
+  "feed_silent": {
+    "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/v3/jan06-cinematic-v3-feed.mp4",
+    "duration_s": 9.633,
+    "frames": 289,
+    "inspect": {
+      "width": 1080,
+      "height": 1350,
+      "duration_s": 9.63,
+      "has_audio": false,
+      "video_codec": "h264"
+    }
+  },
+  "vertical_sound": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/v3/jan06-cinematic-v3-vertical-sound.mp4",
+  "feed_sound": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/v3/jan06-cinematic-v3-feed-sound.mp4",
+  "atmosphere": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/v3/jan06-cinematic-v3-atmosphere.wav",
+  "thumbs": {
+    "v3-open": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan6/jan06-cinematic-v3-open.jpg",
+    "v3-galaxy": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan6/jan06-cinematic-v3-galaxy.jpg",
+    "v3-cards": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan6/jan06-cinematic-v3-cards.jpg",
+    "v3-type": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan6/jan06-cinematic-v3-type.jpg",
+    "v3-loop": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan6/jan06-cinematic-v3-loop.jpg",
+    "v3-feed-type": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan6/jan06-cinematic-v3-feed-type.jpg"
+  },
+  "mobile": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan6/jan06-cinematic-v3-type-mobile.jpg",
+  "edit_notes": [
+    "Shot A removed. Cropping cannot turn two women into one.",
+    "Shot B never closes the eye, so the commercial opens on the galaxy-eye woman.",
+    "Cards begin after the pupil face is gone.",
+    "V2 pacing and typography stay. Loop returns to the same woman.",
+    "V2 soundtrack is not used. Silent cuts remain complete."
+  ],
+  "review_urls": {
+    "vertical_silent": {
+      "media_id": 37142,
+      "url": "https://shopsacredground.com/wp-content/uploads/jan06-cinematic-v3-vertical.mp4"
+    },
+    "vertical_sound": {
+      "media_id": 37143,
+      "url": "https://shopsacredground.com/wp-content/uploads/jan06-cinematic-v3-vertical-sound.mp4"
+    },
+    "feed_silent": {
+      "media_id": 37144,
+      "url": "https://shopsacredground.com/wp-content/uploads/jan06-cinematic-v3-feed.mp4"
+    },
+    "feed_sound": {
+      "media_id": 37145,
+      "url": "https://shopsacredground.com/wp-content/uploads/jan06-cinematic-v3-feed-sound.mp4"
+    }
+  },
+  "scheduled": false,
+  "published": false,
+  "built_at": "2026-12-26T14:01:53.996546-06:00"
+}

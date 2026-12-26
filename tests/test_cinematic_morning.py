@@ -27,6 +27,7 @@ from marketing.cinematic.profiles import feed_safe_for_instagram_feed, placement
 from marketing.cinematic.providers import MockVideoProvider, get_provider, reject_shop_url
 from marketing.cinematic.readiness import january_legacy_status, readiness_report
 from marketing.cinematic.render import encode_image_hold, extract_frame, verify_output
+from marketing.cinematic.continuity import jan6_v3_continuity, review_continuity
 from marketing.cinematic.preproduction import preproduction_ready
 from marketing.cinematic.scoring import ScoreError, score_concept
 from marketing.cinematic.typography import readability_ok, title_sequence_frame
@@ -288,6 +289,18 @@ class CinematicMorningEngineTests(unittest.TestCase):
         )
         self.assertFalse(preview["authorized"])
         self.assertEqual(preview["reason"], "further_generation_not_authorized")
+
+    def test_two_january_6_faces_fail_character_continuity(self) -> None:
+        mixed = review_continuity(
+            [
+                {"asset_id": "jan6-shot-a", "character_identity": "jan6-woman-closed-eye"},
+                {"asset_id": "jan6-shot-b", "character_identity": "jan6-galaxy-eye-woman"},
+            ],
+            master_character_id="jan6-galaxy-eye-woman",
+        )
+        self.assertFalse(mixed["ok"])
+        self.assertIn("multiple_character_identities", mixed["failures"])
+        self.assertTrue(jan6_v3_continuity()["ok"])
 
     def test_january_6_galaxy_eye_is_watched_not_a_daily_template(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

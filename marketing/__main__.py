@@ -166,7 +166,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     )
     p_cine.add_argument(
         "cine_cmd",
-        choices=["status", "ffmpeg-check", "readiness", "jan6-animatic", "jan6-v2", "poc-local", "library", "cost"],
+        choices=["status", "ffmpeg-check", "readiness", "jan6-animatic", "jan6-v2", "jan6-v3", "poc-local", "library", "cost"],
     )
     p_cine.add_argument("--days", type=int, default=7)
     p_cine.add_argument("--start", default=None, help="YYYY-MM-DD start for readiness")
@@ -358,6 +358,11 @@ def main(argv: Optional[List[str]] = None) -> int:
             from .cinematic.jan6_v2 import build_v2
 
             _print(build_v2())
+            return 0
+        if args.cine_cmd == "jan6-v3":
+            from .cinematic.jan6_v3 import build_v3
+
+            _print(build_v3())
             return 0
         if args.cine_cmd == "poc-local":
             from .cinematic.poc_local import build_all
