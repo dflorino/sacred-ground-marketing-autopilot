@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from typing import Any, Dict, Mapping
+from typing import Any, Dict, Mapping, Optional
 
 CATEGORIES = [
     "originality",
@@ -22,7 +22,21 @@ class ScoreError(ValueError):
     pass
 
 
-def score_concept(scores: Mapping[str, Any], justifications: Mapping[str, str]) -> Dict[str, Any]:
+PAID_MANDATORY = (
+    "character_continuity",
+    "visual_integrity",
+    "accurate_business_information",
+    "professional_execution",
+)
+
+
+def score_concept(
+    scores: Mapping[str, Any],
+    justifications: Mapping[str, str],
+    *,
+    paid: bool = False,
+    mandatory: Optional[Mapping[str, Any]] = None,
+) -> Dict[str, Any]:
     missing = [c for c in CATEGORIES if c not in scores]
     if missing:
         raise ScoreError(f"missing_scores:{','.join(missing)}")
@@ -37,14 +51,25 @@ def score_concept(scores: Mapping[str, Any], justifications: Mapping[str, str]) 
             raise ScoreError(f"justification_required:{cat}")
         total += value
         detail[cat] = {"score": value, "justification": reason}
-    threshold = 85
+    threshold = 95 if paid else 85
+    failed_mandatory = []
+    if paid:
+        checks = mandatory or {}
+        failed_mandatory = [gate for gate in PAID_MANDATORY if checks.get(gate) is not True]
+    passes = total >= threshold and not failed_mandatory
+    if paid:
+        note = "A 95-point paid cinematic score is an internal screen, not publication approval."
+    else:
+        note = "An 85-point score is an internal screen, not publication approval."
     return {
         "total": total,
         "threshold": threshold,
-        "passes_internal_screen": total >= threshold,
+        "paid": paid,
+        "passes_internal_screen": passes,
+        "failed_mandatory": failed_mandatory,
         "founder_approved": False,
         "publish_authorized": False,
         "technical_validation": None,
         "categories": detail,
-        "note": "An 85-point score is an internal screen, not publication approval.",
+        "note": note,
     }

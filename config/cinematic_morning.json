@@ -25,6 +25,9 @@
   "veo_generate_audio": false,
   "topview_allowed": false,
   "creative_score_threshold": 85,
+  "paid_cinematic_score_threshold": 95,
+  "paid_preproduction_required": true,
+  "paid_standard_note": "Founder Dec 26 2026: paid cinematic campaigns require 95/100 plus mandatory continuity, visual integrity, accurate business information, and professional execution. Unpaid local work may still use 85. Neither score is Founder approval.",
   "publication_time": "09:00",
   "timezone": "America/Chicago",
   "profiles": {

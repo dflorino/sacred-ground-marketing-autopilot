@@ -12,6 +12,8 @@ Do not schedule or publish any experimental version.
 
 The ongoing cinematic production budget is approximately **$10 per month**.
 
+Before any paid image or video generation, also read [`CHECK-THIS-BEFORE-PREMIUM-PAID-PRODUCTION.md`](CHECK-THIS-BEFORE-PREMIUM-PAID-PRODUCTION.md). Paid cinematic campaigns now require **95 / 100**. The **85** screen in this review remains the unpaid local standard.
+
 ---
 
 # SACRED GROUND — CINEMATIC MORNING ENGINE

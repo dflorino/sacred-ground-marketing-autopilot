@@ -11,3 +11,5 @@ Before building any Sacred Ground social media campaign, read [`docs/CHECK-THIS-
 Before building cinematic morning production architecture, read [`docs/CHECK-THIS-BEFORE-BUILDING-CINEMATIC-MORNING-ENGINE.md`](docs/CHECK-THIS-BEFORE-BUILDING-CINEMATIC-MORNING-ENGINE.md).
 
 After the January 6 independent review, also read [`docs/CHECK-THIS-BEFORE-CINEMATIC-MORNING-CREATIVE-REVIEW.md`](docs/CHECK-THIS-BEFORE-CINEMATIC-MORNING-CREATIVE-REVIEW.md).
+
+Before any paid image or video generation, also read [`docs/CHECK-THIS-BEFORE-PREMIUM-PAID-PRODUCTION.md`](docs/CHECK-THIS-BEFORE-PREMIUM-PAID-PRODUCTION.md).

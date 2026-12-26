@@ -14,6 +14,7 @@ from zoneinfo import ZoneInfo
 
 from marketing.paths import CONFIG_DIR, ROOT
 
+from .preproduction import preproduction_ready
 from .profiles import engine_config
 
 CHICAGO = ZoneInfo("America/Chicago")
@@ -47,6 +48,9 @@ def spend_limits() -> Dict[str, Any]:
         "veo_price_per_second_usd": cfg.get("veo_price_per_second_usd"),
         "veo_price_verified": bool(cfg.get("veo_price_verified")),
         "video_model": cfg.get("video_model"),
+        "creative_score_threshold": int(cfg.get("creative_score_threshold") or 85),
+        "paid_cinematic_score_threshold": int(cfg.get("paid_cinematic_score_threshold") or 95),
+        "paid_preproduction_required": bool(cfg.get("paid_preproduction_required", True)),
     }
 
 
@@ -273,6 +277,10 @@ def preview_billable_request(
     elif max_attempts and attempts >= max_attempts:
         authorized = False
         reason = "max_generation_attempts_exceeded"
+    packet = preproduction_ready(campaign)
+    if authorized and limits.get("paid_preproduction_required", True) and not packet.get("ready"):
+        authorized = False
+        reason = packet.get("reason") or "paid_preproduction_incomplete"
     return {
         "campaign": campaign,
         "shot": shot,
@@ -294,6 +302,7 @@ def preview_billable_request(
         "authorized": authorized,
         "reason": reason,
         "founder_spend_approved": bool(camp.get("founder_spend_approved")),
+        "paid_preproduction": packet,
     }
 
 

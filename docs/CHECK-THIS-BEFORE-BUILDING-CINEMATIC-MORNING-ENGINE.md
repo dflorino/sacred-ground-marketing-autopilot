@@ -10,6 +10,8 @@ Paid generation, new subscriptions, extra spend, production deployment, and auto
 
 After the January 6 independent review, also read [`CHECK-THIS-BEFORE-CINEMATIC-MORNING-CREATIVE-REVIEW.md`](CHECK-THIS-BEFORE-CINEMATIC-MORNING-CREATIVE-REVIEW.md). The ongoing cinematic production budget is approximately **$10 per month**. The January 6 **$8** figure was a one-campaign experimental cap.
 
+Before any paid image or video generation, also read [`CHECK-THIS-BEFORE-PREMIUM-PAID-PRODUCTION.md`](CHECK-THIS-BEFORE-PREMIUM-PAID-PRODUCTION.md). Paid cinematic campaigns require **95 / 100**.
+
 ---
 
 # SACRED GROUND

@@ -8,6 +8,8 @@ Do not build a morning campaign from the older flyer, idea-bank, or look-folder 
 
 After the January 6 independent review, also read [`CHECK-THIS-BEFORE-CINEMATIC-MORNING-CREATIVE-REVIEW.md`](CHECK-THIS-BEFORE-CINEMATIC-MORNING-CREATIVE-REVIEW.md).
 
+Before any paid image or video generation, also read [`CHECK-THIS-BEFORE-PREMIUM-PAID-PRODUCTION.md`](CHECK-THIS-BEFORE-PREMIUM-PAID-PRODUCTION.md). Paid cinematic campaigns require **95 / 100**.
+
 ---
 
 # SACRED GROUND

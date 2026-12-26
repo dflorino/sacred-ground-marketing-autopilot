@@ -55,7 +55,7 @@ January 6 itself gets **no additional paid generation**. The v2 recut is local.
 - Most mornings carried by local animation, interactive play, and library recomposition.
 - A growing library so later months need fewer new generations.
 
-Extraordinary does not have to mean expensive. Boring does not become acceptable because it is cheap. Internal score 85 is a screen, not Founder approval, and not a publish key.
+Extraordinary does not have to mean expensive. Boring does not become acceptable because it is cheap. Unpaid local work uses an internal score of 85. Paid cinematic campaigns use 95, plus mandatory continuity, visual integrity, accurate business information, and professional execution. Neither score is Founder approval or a publish key.
 
 ## Evaluation only: $25 month
 

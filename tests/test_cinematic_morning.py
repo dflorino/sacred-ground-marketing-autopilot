@@ -27,6 +27,7 @@ from marketing.cinematic.profiles import feed_safe_for_instagram_feed, placement
 from marketing.cinematic.providers import MockVideoProvider, get_provider, reject_shop_url
 from marketing.cinematic.readiness import january_legacy_status, readiness_report
 from marketing.cinematic.render import encode_image_hold, extract_frame, verify_output
+from marketing.cinematic.preproduction import preproduction_ready
 from marketing.cinematic.scoring import ScoreError, score_concept
 from marketing.cinematic.typography import readability_ok, title_sequence_frame
 from marketing.cinematic.validate import classify_resolution, inspect_image
@@ -149,6 +150,29 @@ class CinematicMorningEngineTests(unittest.TestCase):
         self.assertTrue(result["passes_internal_screen"])
         self.assertFalse(result["founder_approved"])
         self.assertFalse(result["publish_authorized"])
+        paid = score_concept(scores, just, paid=True)
+        self.assertEqual(paid["threshold"], 95)
+        self.assertFalse(paid["passes_internal_screen"])
+        high = {k: 10 for k in scores}
+        high_just = {k: "Specific reason for this score." for k in high}
+        blocked = score_concept(high, high_just, paid=True)
+        self.assertEqual(blocked["total"], 100)
+        self.assertFalse(blocked["passes_internal_screen"])
+        self.assertIn("character_continuity", blocked["failed_mandatory"])
+        ready = score_concept(
+            high,
+            high_just,
+            paid=True,
+            mandatory={
+                "character_continuity": True,
+                "visual_integrity": True,
+                "accurate_business_information": True,
+                "professional_execution": True,
+            },
+        )
+        self.assertTrue(ready["passes_internal_screen"])
+        self.assertFalse(ready["founder_approved"])
+        self.assertFalse(ready["publish_authorized"])
 
     def test_manifest_existence_is_not_approval(self) -> None:
         manifest = empty_manifest("2027-01-06")
@@ -230,6 +254,40 @@ class CinematicMorningEngineTests(unittest.TestCase):
         rejected_hits = search_library(query="dimensional-tarot", include_rejected=True)
         rejected_found = {item.get("asset_id") for item in rejected_hits}
         self.assertIn("jan6-shot-c-rejected", rejected_found)
+
+    def test_paid_generation_requires_finished_preproduction_packet(self) -> None:
+        packet = preproduction_ready("2027-01-06")
+        self.assertFalse(packet["ready"])
+        self.assertEqual(packet["reason"], "paid_preproduction_incomplete")
+        finished = preproduction_ready(
+            "2027-01-06",
+            {
+                "creative_concept": "One visual event.",
+                "storyboard": "Open, reveal, hold.",
+                "character_references": "Locked face.",
+                "visual_continuity": "Same woman throughout.",
+                "motion_instructions": "Slow push, then hold.",
+                "typography_treatment": "Type emerges from the picture.",
+                "sound_direction": "Original restrained effects.",
+                "character_continuity": True,
+                "visual_integrity": True,
+                "accurate_business_information": True,
+                "professional_execution": True,
+                "paid_creative_score": 95,
+            },
+        )
+        self.assertTrue(finished["ready"])
+        preview = preview_billable_request(
+            campaign="2027-01-06",
+            shot="X",
+            provider="veo",
+            model="google/veo-3.1",
+            duration_s=4,
+            resolution="1080p",
+            estimated_cost_usd=0.8,
+        )
+        self.assertFalse(preview["authorized"])
+        self.assertEqual(preview["reason"], "further_generation_not_authorized")
 
     def test_january_6_galaxy_eye_is_watched_not_a_daily_template(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
