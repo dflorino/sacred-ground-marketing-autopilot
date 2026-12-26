@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Monthly — Sacred Ground reference (January 2027)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --m-bg: #140d28;
+  --m-card: #221640;
+  --m-card2: #2a1c4b;
+  --m-ink: #ede6ff;
+  --m-mute: #dcd5f5;
+  --m-gold: #ffc63f;
+  --m-gold2: #ffd77a;
+  --m-line: rgba(255, 198, 63, 0.28);
+  --m-max: 896px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: linear-gradient(180deg, #2a1c4b 0%, #1a1133 18%, #140d28 42%, #1a1133 78%, #2a1c4b 100%);
+  color: var(--m-ink);
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 14.4px;
+  min-height: 100vh;
+}
+h1, h2, h3, .sgm-h, .sgm-mast h1, .sgm-card h3, .sgm-event h3 {
+  font-family: Poppins, sans-serif;
+}
+a { color: var(--m-gold); }
+.sgm-note {
+  text-align: center;
+  font-size: 10.4px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--m-gold2);
+  padding: 6.4px 12.8px;
+  background: #0e0920;
+}
+.sgm-wrap { max-width: var(--m-max); margin: 0 auto; padding: 0 17.6px; }
+.sgm-hero { padding: 22.4px 0 6.4px; scroll-margin-top: 51.2px; }
+.sgm-hero img { width: 100%; height: auto; display: block; border-radius: 14.4px; border: 1px solid var(--m-line); }
+.sgm-mast { text-align: center; padding: 22.4px 9.6px 6.4px; }
+.sgm-kicker {
+  display: block;
+  font-size: 11.2px;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--m-gold);
+  margin-bottom: 6.4px;
+}
+.sgm-mast h1 {
+  font-weight: 400;
+  font-size: clamp(32px, 4.8vw, 54.4px);
+  color: var(--m-gold);
+  line-height: 1.02;
+}
+.sgm-mast h1 em { font-style: italic; color: var(--m-gold2); }
+.sgm-vol {
+  margin-top: 9.6px;
+  font-size: 12px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--m-ink);
+}
+.sgm-section { padding: 27.2px 0; scroll-margin-top: 57.6px; }
+.sgm-h {
+  font-weight: 400;
+  font-size: clamp(22.4px, 3.2vw, 32px);
+  line-height: 1.15;
+  margin: 0 0 12.8px;
+  color: var(--m-ink);
+}
+.sgm-h em { font-style: italic; color: var(--m-gold); font-weight: 400; }
+.sgm-p, .sgm-card p, .sgm-letter p { font-size: 16.8px; line-height: 1.75; color: var(--m-ink); margin: 0 0 0.9em; }
+.sgm-card {
+  background: var(--m-card);
+  border: 1px solid var(--m-line);
+  border-radius: 14.4px;
+  padding: 20.8px 20.8px 17.6px;
+  scroll-margin-top: 57.6px;
+}
+.sgm-welcome { text-align: center; }
+.sgm-welcome p { max-width: 544px; margin-left: auto; margin-right: auto; }
+.sgm-gold { color: var(--m-gold); }
+.sgm-emph {
+  color: var(--m-gold2);
+  font-style: italic;
+  text-align: center;
+  font-size: 20.8px;
+  line-height: 1.45;
+  margin: 6.4px 0 14.4px;
+}
+.sgm-btn {
+  display: inline-block;
+  margin-top: 6.4px;
+  padding: 8px 14.4px;
+  border-radius: 799.2px;
+  background: var(--m-gold);
+  color: #1a1133;
+  text-decoration: none;
+  font-size: 12.8px;
+  letter-spacing: 0.08em;
+  font-weight: 600;
+}
+.sgm-btn--ghost {
+  background: transparent;
+  color: var(--m-gold);
+  border: 1px solid var(--m-gold);
+}
+.sgm-two, .sgm-three {
+  display: grid;
+  gap: 14.4px;
+}
+.sgm-two { grid-template-columns: 1fr 1fr; }
+.sgm-three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.sgm-card h3 { font-size: 22.4px; font-weight: 500; color: var(--m-gold); margin-bottom: 8px; }
+.sgm-meta {
+  color: var(--m-gold2);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 6.4px;
+}
+.sgm-card img.sgm-main, .sgm-photo {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 9.6px;
+  border: 1px solid var(--m-line);
+  margin: 4.8px 0 11.2px;
+}
+#spotlight .sgm-two { align-items: stretch; }
+#spotlight .sgm-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+#spotlight .sgm-h { min-height: 3.45em; }
+#spotlight .sgm-pic {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  margin: 4.8px 0 11.2px;
+  overflow: hidden;
+}
+#spotlight .sgm-pic .sgm-main {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  object-fit: contain;
+  object-position: center;
+}
+.sgm-gifts { align-items: stretch; }
+.sgm-gifts:has(.sgm-more[open]) { align-items: start; }
+.sgm-gifts .sgm-card {
+  display: flex;
+  flex-direction: column;
+  padding: 16px 17.6px 12.8px;
+  height: 100%;
+}
+.sgm-gift-pic {
+  width: 100%;
+  height: 176px;
+  margin: 3.2px auto 9.6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sgm-egift, .sgm-giftbox {
+  height: 176px;
+  width: auto;
+  max-width: 100%;
+  display: block;
+  object-fit: contain;
+  border-radius: 9.6px;
+  border: 1px solid var(--m-line);
+}
+.sgm-gift-foot { margin-top: auto; padding-top: 6.4px; }
+.sgm-gifts .sgm-btn { margin-top: 3.2px; }
+.sgm-price { color: var(--m-gold2); font-size: 19.2px; }
+.sgm-note-line { font-size: 12.8px; font-style: italic; color: var(--m-mute); }
+.sgm-note-line a { color: inherit; }
+.sgm-letter {
+  display: grid;
+  grid-template-columns: 176px minmax(0, 1fr);
+  gap: 19.2px;
+  align-items: start;
+}
+.sgm-portrait {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 11.2px;
+  border: 1px solid var(--m-line);
+}
+.sgm-sig {
+  display: block;
+  margin-top: 6.4px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--m-gold);
+  font-size: 11.2px;
+}
+.sgm-split {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 17.6px;
+  align-items: start;
+}
+.sgm-split img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 11.2px;
+  border: 1px solid var(--m-line);
+}
+.sgm-galactic {
+  display: grid;
+  grid-template-columns: 224px minmax(0, 1fr);
+  gap: 17.6px;
+  align-items: center;
+}
+.sgm-galactic img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 11.2px;
+  border: 1px solid var(--m-line);
+}
+.sgm-events { display: grid; gap: 12.8px; }
+.sgm-event {
+  display: grid;
+  grid-template-columns: 134.4px 96px minmax(0, 1fr);
+  gap: 14.4px;
+  align-items: center;
+  background: var(--m-card);
+  border: 1px solid var(--m-line);
+  border-radius: 14.4px;
+  padding: 17.6px 19.2px;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+}
+.sgm-event.no-thumb { grid-template-columns: 134.4px minmax(0, 1fr); }
+.sgm-event img {
+  width: 96px;
+  height: auto;
+  display: block;
+  border-radius: 9.6px;
+  border: 1px solid var(--m-line);
+}
+.sgm-when {
+  color: var(--m-gold);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+.sgm-event h3 { font-size: 22.4px; font-weight: 500; color: var(--m-gold2); margin-bottom: 4.8px; }
+.sgm-event p { font-size: 16.8px; line-height: 1.55; margin: 0; }
+.sgm-free { display: block; margin-top: 4.8px; font-size: 14.4px; font-weight: 700; color: #111111; }
+.sgm-book {
+  display: inline-block;
+  margin-top: 6.4px;
+  font-size: 14.4px;
+  font-weight: 700;
+  color: #111111;
+  text-decoration: underline;
+  text-underline-offset: 2.4px;
+}
+.sgm-more { margin-top: 3.2px; }
+.sgm-more > summary {
+  list-style: none;
+  cursor: pointer;
+  display: inline-block;
+  color: var(--m-gold);
+  font-weight: 600;
+  font-size: 14.4px;
+  letter-spacing: 0.06em;
+  padding: 6.4px 0 1.6px;
+}
+.sgm-more > summary::-webkit-details-marker { display: none; }
+.sgm-more > summary::after { content: " ›"; }
+.sgm-more .sgm-more__close { display: none; }
+.sgm-more[open] .sgm-more__open { display: none; }
+.sgm-more[open] .sgm-more__close { display: inline; }
+.sgm-more[open] > summary::after { content: " ‹"; }
+.sgm-more[open] { display: flex; flex-direction: column; align-items: flex-start; }
+.sgm-more[open] > :not(summary) { order: 1; width: 100%; }
+.sgm-more[open] > summary { order: 2; }
+.sgm-close { text-align: center; padding-bottom: 38.4px; }
+.sgm-close .sgm-card { max-width: 512px; margin: 9.6px auto 0; }
+@media (max-width: 820px) {
+  .sgm-two, .sgm-three, .sgm-letter, .sgm-split, .sgm-galactic, .sgm-event, .sgm-event.no-thumb { grid-template-columns: 1fr; }
+  .sgm-event img { width: 128px; height: auto; }
+  .sgm-portrait { max-width: 176px; }
+  .sgm-gift-pic, .sgm-egift, .sgm-giftbox { height: 144px; }
+}
+.sgm-card, .sgm-event {
+  background: #f5edd9;
+  border-color: rgba(140, 104, 36, 0.42);
+  color: #111111;
+  box-shadow: 0 11.2px 27.2px rgba(8, 4, 22, 0.28);
+}
+.sgm-card .sgm-h,
+.sgm-card p,
+.sgm-card .sgm-p,
+.sgm-letter p,
+.sgm-event p,
+.sgm-card h3,
+.sgm-event h3 {
+  color: #111111;
+}
+.sgm-card .sgm-h em {
+  color: #111111;
+}
+.sgm-card .sgm-kicker,
+.sgm-card .sgm-meta,
+.sgm-event .sgm-when,
+.sgm-card .sgm-sig,
+.sgm-card .sgm-price,
+.sgm-event .sgm-price {
+  color: #111111;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+.sgm-card .sgm-meta,
+.sgm-event .sgm-when {
+  font-size: 12.8px;
+}
+.sgm-card .sgm-emph {
+  color: #111111;
+  font-weight: 600;
+}
+.sgm-card .sgm-note-line,
+.sgm-event .sgm-note-line,
+.sgm-free,
+.sgm-book {
+  color: #111111;
+}
+.sgm-card .sgm-more > summary {
+  color: #111111;
+  font-weight: 700;
+}
+.sgm-card .sgm-btn--ghost {
+  color: #111111;
+  border-color: #111111;
+}
+.sgm-card img,
+.sgm-event img,
+.sgm-portrait,
+.sgm-egift,
+.sgm-giftbox {
+  border-color: rgba(168, 124, 36, 0.28);
+}
+a.sgm-event:hover,
+a.sgm-event:focus-visible {
+  background: #efe4c8;
+  border-color: #8a6410;
+  box-shadow: 0 14.4px 32px rgba(8, 4, 22, 0.38);
+  transform: translateY(-2.4px);
+  outline: none;
+}
+a.sgm-event:hover .sgm-book,
+a.sgm-event:focus-visible .sgm-book {
+  text-decoration-thickness: 1.6px;
+}
+</style>
+</head>
+<body>
+<header class="sgm-hero">
+  <div class="sgm-wrap">
+    <img src="https://shopsacredground.com/wp-content/uploads/Earth_and_Ether_January_2027_Hero.jpg" alt="Earth &amp; Ether — January 2027, Beginning Again">
+    <div class="sgm-mast">
+      <span class="sgm-kicker">Sacred Ground</span>
+      <h1>The <em>Monthly</em></h1>
+      <p class="sgm-vol">January 2027 · Beginning Again</p>
+    </div>
+  </div>
+</header>
+
+<section class="sgm-section" id="welcome">
+  <div class="sgm-wrap">
+    <article class="sgm-card sgm-welcome">
+      <span class="sgm-kicker">Welcome</span>
+      <h2 class="sgm-h">Come As <em>You Are</em></h2>
+      <p>Welcome to the first Monthly of the new year. The holidays have quieted, the light is beginning to return, and the shop has settled into its softer winter rhythm.</p>
+      <p>This month is about beginning again — gently. Inside you'll find a note from Deneene, new classes and arrivals, a simple practice for the season, and a calendar full of ways to gather.</p>
+      <p class="sgm-emph">Come as you are.<br>That has always been enough.</p>
+    </article>
+  </div>
+</section>
+
+<section class="sgm-section" id="letter">
+  <div class="sgm-wrap">
+    <article class="sgm-card">
+      <span class="sgm-kicker">Deneene's Corner · From the Heart of Deneene</span>
+      <h2 class="sgm-h">Make <em>Room</em></h2>
+      <div class="sgm-letter">
+        <img class="sgm-portrait" src="https://shopsacredground.com/wp-content/uploads/b2a9f4c7-8681-4b06-a98e-4cbc7b7b9115.png" alt="Deneene">
+        <div>
+          <p>There is something about the quiet that follows the holidays that I have come to appreciate. Suddenly, there is a little space, and yet, almost immediately, we are encouraged to fill it.</p>
+          <p>New goals. New resolutions. A new and improved version of ourselves.</p>
+          <details class="sgm-more">
+            <summary><span class="sgm-more__open">Read more</span><span class="sgm-more__close">Close</span></summary>
+            <p>But what if we allowed that space to remain empty long enough to hear what our souls have been trying to tell us?</p>
+            <p>To me, a resolution often comes from a place of believing there is something about ourselves that needs to be fixed. An intention comes from a place of believing there is something within us waiting to unfold.</p>
+            <p>There is a beautiful difference between the two.</p>
+            <p>Perhaps instead of asking what we need to change, we might ask ourselves:</p>
+            <p class="sgm-emph">What am I willing to make room for?<br>And what am I ready to release?</p>
+            <p>Karen's Burning Bowl ceremony on January 2nd offers us an opportunity to honor what we have carried and consciously choose what we will leave behind.</p>
+            <p>After all, we must exhale before we can take another breath.</p>
+            <p>Nature reminds us that although winter has just begun, the light is already returning. Beneath the frozen ground, life is preparing for a season we cannot yet see.</p>
+            <p>Perhaps January is not asking us to bloom. Perhaps it is simply asking us to trust what is happening beneath the soil.</p>
+            <p>As Sacred Ground completes five years and enters its sixth, I find myself reflecting on the laughter, the tears, the unexpected connections and the countless moments of synchronicity.</p>
+            <p>Some of you came looking for a crystal. Some came looking for answers. Others simply felt drawn through our doors.</p>
+            <p>Somewhere along the way, we became a community.</p>
+            <p>Beginning again is not something reserved for January. Every morning that I unlock the door to Sacred Ground, I am beginning again.</p>
+            <p>And there is a certain magic in that.</p>
+            <p>Perhaps the most beautiful beginning of all is finding your way back to the essence of who you have always been.</p>
+            <p class="sgm-emph">The light is already returning.<br>And perhaps, in more ways than we realize, so are we.</p>
+            <p>With love, light and infinite gratitude,</p>
+            <span class="sgm-sig">Deneene</span>
+            <p class="sgm-note-line">Sacred Ground · The Sacred Essence Manifested as Living Light</p>
+          </details>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="sgm-section" id="new">
+  <div class="sgm-wrap">
+    <span class="sgm-kicker">New · What's Happening</span>
+    <h2 class="sgm-h">New At <em>Sacred Ground</em></h2>
+    <div class="sgm-three">
+      <article class="sgm-card">
+        <p class="sgm-meta">Saturday, January 9 · 1:00 PM</p>
+        <h3>Bend the Spoon, Bend the Mind — with Lita</h3>
+        <p>An afternoon of mind over matter — yes, actual spoon bending. Come see what focus and intention can really do.</p>
+      </article>
+      <article class="sgm-card">
+        <p class="sgm-meta">A New Series — Beginning This Winter</p>
+        <h3>New: Telekinesis &amp; Energy Classes</h3>
+        <p>We are thrilled to begin a whole new series on harnessing your own energy to move the physical world — spinning paper flags and other remarkable feats that show you what cultivated focus can do. Not a parlor trick; a skill you build.</p>
+      </article>
+      <article class="sgm-card">
+        <p class="sgm-meta">Handmade · Small Batch</p>
+        <h3>New from Karen</h3>
+        <p>A brand-new line made just for little ones, plus blends crafted for headache relief and sore, aching muscles — alongside Karen's beloved sugar scrubs, chakra sprays, and sage &amp; Palo Santo sprays.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sgm-section" id="spotlight">
+  <div class="sgm-wrap">
+    <div class="sgm-two">
+      <article class="sgm-card">
+        <span class="sgm-kicker">Free Community Meetup</span>
+        <h2 class="sgm-h">Unlocking the <em>Gene Keys</em></h2>
+        <div class="sgm-pic"><img class="sgm-main" src="https://shopsacredground.com/wp-content/uploads/Gene_Keys_Unlocking.jpg" alt="Unlocking the Gene Keys"></div>
+        <p class="sgm-meta">With Kristie · Wednesday, January 27 · 7:00 PM · Free</p>
+        <p>Welcome Kristie, who guides a reflective exploration of the Gene Keys — a gentle way to look at your patterns, relationships and natural strengths with more curiosity and compassion. Bring your curiosity; everyone is welcome. Free. No appointment needed — just come.</p>
+      </article>
+      <article class="sgm-card">
+        <span class="sgm-kicker">Practitioner Spotlight</span>
+        <h2 class="sgm-h">Integrated Energy Healing with <em>Mary Hoyer</em></h2>
+        <div class="sgm-pic"><img class="sgm-main" src="https://shopsacredground.com/wp-content/uploads/Screenshot-2026-12-22-at-6.53.29-PM.jpg" alt="Reiki with Mary Hoyer"></div>
+        <p class="sgm-meta">Reiki · Cranial Sacral · Intuitive Guidance</p>
+        <p>Mary offers deeply restorative sessions that weave together Reiki, cranial sacral work and intuitive guidance — gentle, grounding energy for whatever you're carrying into the new year. Settle onto the table and let yourself be tended to.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sgm-section" id="galactic">
+  <div class="sgm-wrap">
+    <article class="sgm-card">
+      <div class="sgm-galactic">
+        <img src="https://shopsacredground.com/wp-content/uploads/Galactic-Adventures-January-2027-still.jpg" alt="Galactic Adventures — latest reel">
+        <div>
+          <span class="sgm-kicker">Watch · Library Series</span>
+          <h2 class="sgm-h">Galactic <em>Adventures</em></h2>
+          <p>Our ongoing library series continues — a cosmic journey of wonder and discovery you can follow from the very beginning. Settle in and watch them in order.</p>
+          <a class="sgm-btn sgm-btn--ghost" href="https://shopsacredground.com/library-adventures/">Find the Full Series in Our Library →</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="sgm-section" id="gifts">
+  <div class="sgm-wrap">
+    <span class="sgm-kicker">Give the Gift of Sacred Ground</span>
+    <h2 class="sgm-h">Give a Little <em>Sacred Ground Magic</em></h2>
+    <div class="sgm-two sgm-gifts">
+      <article class="sgm-card">
+        <h3>eGift Cards</h3>
+        <div class="sgm-gift-pic">
+          <img class="sgm-egift" src="https://shopsacredground.com/wp-content/uploads/Screenshot_2026-11-21_at_12.21.36_PM-0b6a7a82-3421-42bc-9d58-4a5e364fabc8.jpg" alt="Sacred Ground eGift Card">
+        </div>
+        <p>Send a little magic to someone you love by email or text in just a few minutes. Let them choose what calls to them: a crystal they keep coming back to, a gemstone bracelet they'll wear every day, or a candle that makes home feel a little cozier.</p>
+        <p>Lovely for a birthday, a thank-you, a new home, a fresh start — or no reason at all. Good for any occasion, and for none.</p>
+        <div class="sgm-gift-foot">
+          <a class="sgm-btn" href="https://app.squareup.com/gift/MLBKM48QNDXYJ/order">Send an eGift →</a>
+        </div>
+      </article>
+      <article class="sgm-card">
+        <h3>The Gift Box — <span class="sgm-price">$44</span></h3>
+        <div class="sgm-gift-pic">
+          <img class="sgm-giftbox" src="https://shopsacredground.com/wp-content/uploads/82fcbf48-1858-48f0-abb9-61aad51ff53d-2f2ff2a7-e873-4480-a7c3-d8249e0d9265.jpg" alt="The Sacred Ground Gift Box — crystals, candles, sage, palo santo, and a gemstone bracelet">
+        </div>
+        <p>Every occasion carries an energy. Every gift can carry an intention.</p>
+        <p>Give someone a little Sacred Ground to unwrap. Whether celebrating a birthday, anniversary, new home, new job, graduation, or fresh start, offering comfort during a time of grief or transition, clearing the energy of a space, or simply letting someone know they are loved, we will create a gift box with your intention in mind.</p>
+        <details class="sgm-more">
+          <summary><span class="sgm-more__open">Read more</span><span class="sgm-more__close">Close</span></summary>
+          <p>Each box is thoughtfully curated and may include hand-selected crystals, tumbled stones, candles, sage, palo santo, gemstone jewelry, crystal angels, polished hearts, and other meaningful treasures from Sacred Ground.</p>
+          <p>No two boxes are necessarily alike. Each is individually assembled with love, purpose, and intention.</p>
+          <p>Sometimes the most meaningful gifts are the ones that speak to the soul.</p>
+          <p class="sgm-note-line">Contents may vary based on intention and availability. Substitutions will always be of equal or greater value.</p>
+        </details>
+        <div class="sgm-gift-foot">
+          <p class="sgm-price">$44 | Free Shipping</p>
+          <a class="sgm-btn" href="https://shopsacredground.com/product/holiday-box-66/">Shop the Gift Box →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sgm-section" id="practice">
+  <div class="sgm-wrap">
+    <article class="sgm-card">
+      <span class="sgm-kicker">Practice This Month</span>
+      <h2 class="sgm-h">One Honest <em>Beginning</em></h2>
+      <p>Beginnings don't have to be grand. This month, try the smallest version.</p>
+      <p>Find a quiet morning. Light a candle. Write down one thing you're ready to set down — a worry, a habit, a story you've outgrown. Then write one thing you want to make room for.</p>
+      <p>That's it.</p>
+      <p>If you'd like to make it a ceremony, bring the first slip to Karen's Burning Bowl on January 2nd and let the flame carry it. Keep the second where you'll see it, and return to it when February comes to notice what's already taking root.</p>
+    </article>
+  </div>
+</section>
+
+<section class="sgm-section" id="library">
+  <div class="sgm-wrap">
+    <article class="sgm-card">
+      <span class="sgm-kicker">From the Library</span>
+      <h2 class="sgm-h">The Book of <em>Awakening</em></h2>
+      <p class="sgm-meta">Mark Nepo</p>
+      <p>A single short reading for every day of the year, beginning right where you are. Nepo writes the way January feels — unhurried, honest, quietly hopeful. It asks nothing of you but a few minutes and a little willingness to pay attention.</p>
+      <p>A gentle companion for anyone easing into a new year rather than charging at it.</p>
+      <p class="sgm-note-line">On the shelf, or ask us to set one aside.</p>
+    </article>
+  </div>
+</section>
+
+<section class="sgm-section" id="calendar">
+  <div class="sgm-wrap">
+    <span class="sgm-kicker">January · This Month's Gatherings</span>
+    <h2 class="sgm-h">Community <em>Calendar</em></h2>
+    <p class="sgm-p">A few of the moments we're most looking forward to this month. Hover a gathering to see it is clickable. Bookable events open the booking page. Free events need no appointment — just come.</p>
+    <div class="sgm-events">
+      <a class="sgm-event" href="https://shopsacredground.com/karen-burning-bowl/">
+        <div class="sgm-when">Saturday<br>January 2 · 2:00 PM</div>
+        <img src="https://shopsacredground.com/wp-content/uploads/Screenshot_2026-10-04_at_7.48.16_PM-d560b58c-1647-4ca1-b103-fee86c5808e7.jpg" alt="">
+        <div><h3>Burning Bowl Ceremony — with Karen</h3><p>Release what the old year is done carrying, and begin the new one lighter.</p><span class="sgm-book">Click here to book your spot →</span></div>
+      </a>
+      <a class="sgm-event" href="https://shopsacredground.com/event/meditation-free-community-event/">
+        <div class="sgm-when">Every Tuesday<br>7:00 PM · Free</div>
+        <img src="https://shopsacredground.com/wp-content/uploads/ai_generated_Close-up-intimate-view-of-a-sm_1762732993.jpg" alt="">
+        <div><h3>Meditation — Free Community Event</h3><p>Our weekly sit. Come for one, come for all. (Jan 5, 12, 19, 26)</p><span class="sgm-free">Free · No appointment needed — just come.</span></div>
+      </a>
+      <a class="sgm-event" href="https://shopsacredground.com/lita-bend-the-spoon/">
+        <div class="sgm-when">Saturday<br>January 9 · 1:00 PM</div>
+        <img src="https://shopsacredground.com/wp-content/uploads/d4c60db9-c707-418a-a7e2-f8c82e92ef24.jpg" alt="">
+        <div><h3>Bend the Spoon, Bend the Mind — with Lita</h3><p>An afternoon of mind over matter.</p><span class="sgm-book">Click here to book your spot →</span></div>
+      </a>
+      <a class="sgm-event" href="https://shopsacredground.com/book/andre-sound-healing/">
+        <div class="sgm-when">Saturday<br>January 9 · 7:00 PM · $55</div>
+        <img src="https://shopsacredground.com/wp-content/uploads/ai_generated_A-reclining-human-silhouette-p_1766409041.jpg" alt="">
+        <div><h3>Sonic Fusion: Sound Bath — with Andre</h3><p>Let waves of sound wash the week away.</p><span class="sgm-book">Click here to book your spot →</span></div>
+      </a>
+      <a class="sgm-event" href="https://shopsacredground.com/book/spirit-101/">
+        <div class="sgm-when">Thursdays<br>January 14 &amp; 28 · 7:00 PM</div>
+        <img src="https://shopsacredground.com/wp-content/uploads/Spirit-101_-Spiritual-Connection-Workshop.jpg" alt="">
+        <div><h3>Spirit 101: Foundations for Spiritual Connection — with Eve</h3><p>A welcoming place to begin, whatever your experience.</p><span class="sgm-book">Click here to book your spot →</span></div>
+      </a>
+      <a class="sgm-event" href="https://shopsacredground.com/karen-creations/">
+        <div class="sgm-when">Friday<br>January 15 · 7:00 PM</div>
+        <img src="https://shopsacredground.com/wp-content/uploads/d42573b8-b256-4564-995a-e9c284b50526.jpg" alt="">
+        <div><h3>Crafting with Intentions — with Karen</h3><p>Our monthly creative and spiritual gathering.</p><span class="sgm-book">Click here to book your spot →</span></div>
+      </a>
+      <a class="sgm-event" href="https://shopsacredground.com/book/cheryl-new-year/">
+        <div class="sgm-when">Saturday<br>January 16 · 1:00 PM</div>
+        <img src="https://shopsacredground.com/wp-content/uploads/New-Year-Workshop-2027.jpg" alt="">
+        <div><h3>New Year Empowerment: A Vision for 2027 — with Cheryl K</h3><p>Picture the year ahead on purpose, and name what you want to call in.</p><span class="sgm-book">Click here to book your spot →</span></div>
+      </a>
+      <a class="sgm-event" href="https://shopsacredground.com/event/reiki-share-free-community-event/">
+        <div class="sgm-when">Sunday<br>January 17 · 3:00 PM · Free</div>
+        <img src="https://shopsacredground.com/wp-content/uploads/ai_generated_mystical-reiki-share-with-a-gl_1767925832.jpg" alt="">
+        <div><h3>Reiki Share — Free Community Event</h3><p>Give and receive gentle energy in circle.</p><span class="sgm-free">Free · No appointment needed — just come.</span></div>
+      </a>
+      <a class="sgm-event no-thumb" href="https://shopsacredground.com/event/sacred-stillness-a-womens-circle-for-meditation-reflection-connection-love-donations/">
+        <div class="sgm-when">Saturday<br>January 23 · 7:00 PM · Free</div>
+        <div><h3>Sacred Stillness: A Women's Circle — with Tina</h3><p>Meditation, reflection and connection among women.</p><span class="sgm-free">Free · No appointment needed — just come.</span></div>
+      </a>
+      <a class="sgm-event no-thumb" href="https://shopsacredground.com/book/selenite-wand/">
+        <div class="sgm-when">Sunday<br>January 24 · 3:00 PM</div>
+        <div><h3>Selenite Wand Workshop: Create, Cleanse, Clear</h3><p>Make your own wand and learn to clear your space.</p><span class="sgm-book">Click here to book your spot →</span></div>
+      </a>
+      <a class="sgm-event" href="https://shopsacredground.com/event/unlocking-the-gene-keys-a-free-meetup-with-kristie/">
+        <div class="sgm-when">Wednesday<br>January 27 · 7:00 PM · Free</div>
+        <img src="https://shopsacredground.com/wp-content/uploads/Gene_Keys_Unlocking.jpg" alt="">
+        <div><h3>Unlocking the Gene Keys — with Kristie</h3><p>A reflective look at your patterns and strengths.</p><span class="sgm-free">Free · No appointment needed — just come.</span></div>
+      </a>
+      <a class="sgm-event no-thumb" href="https://shopsacredground.com/book/circle-of-light/">
+        <div class="sgm-when">Friday<br>January 29 · 7:00 PM</div>
+        <div><h3>Circle of Light: An Evening with Saint Germaine</h3><p>The Violet Flame of transformation and spiritual freedom.</p><span class="sgm-book">Click here to book your spot →</span></div>
+      </a>
+    </div>
+    <p class="sgm-note-line" style="text-align:center;margin-top:14.4px;">Also this month: <a href="https://shopsacredground.com/sherry/">Tai Chi Gung with Sherry</a> (Thursdays, 12 PM) · <a href="https://shopsacredground.com/book/renee/">Reiki with Renee</a> by love donation · a <a href="https://shopsacredground.com/event/free-community-educational-night/">Free Community Educational Night</a> on Jan 20 — free, no appointment needed · and daily readings with our practitioners.</p>
+  </div>
+</section>
+
+<section class="sgm-section sgm-close" id="archive">
+  <div class="sgm-wrap">
+    <span class="sgm-kicker">The Archive</span>
+    <h2 class="sgm-h">Past <em>Issues</em></h2>
+    <p class="sgm-p">Every issue is preserved in the archive — a living record of the Sacred Ground story.</p>
+    <a href="https://shopsacredground.com/newsletters/" style="text-decoration:none;color:inherit;">
+      <article class="sgm-card">
+        <span class="sgm-kicker">The Full Archive</span>
+        <p>Browse every past issue, from the inaugural June 2026 edition onward.</p>
+        <span class="sgm-btn sgm-btn--ghost">Visit the Archive →</span>
+      </article>
+    </a>
+  </div>
+</section>
+<script>
+document.querySelectorAll(".sgm-more").forEach(function (box) {
+  box.addEventListener("toggle", function () {
+    if (!box.open) {
+      var card = box.closest("article") || box.closest("section");
+      if (card) card.scrollIntoView({ block: "start", behavior: "smooth" });
+    }
+  });
+});
+</script>
+</body>
+</html>

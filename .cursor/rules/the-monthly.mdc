@@ -1,0 +1,36 @@
+---
+description: The Monthly rebuild lock — beige cards, booking links, 80% size as the new 100%
+alwaysApply: true
+---
+
+# The Monthly (HARD — Founder Dec 26, 2026)
+
+Before building, rebuilding, or publishing The Monthly, read:
+
+`docs/building-the-monthly.md`
+
+GitHub: `dflorino/sacredground-maintenance` → `docs/BUILDING-THE-MONTHLY.md`
+
+Claude’s HTML is the words and pictures. Jr rebuilds it in the locked architecture. Reference: `data/composites/monthly-sandbox/monthly-reference.html`. Keep that `<style>` block verbatim.
+
+## Locked look
+
+- Beige cards `#f5edd9`, black type, no jump menu
+- 80% of the old size is the new 100%. Wrap `896px`. Do not use browser zoom as the fix
+- Bookable calendar cards go to the real Fluent booking page and say `Click here to book your spot →`
+- Free events go to the calendar page and say `Free · No appointment needed — just come`
+- Whole card is clickable, with hover
+- Welcome and letter headings are not the hero line repeated
+
+## Do this
+
+1. Sandbox first. She reviews in Chrome at 100%.
+2. Look up every calendar URL. A guessed slug is not a link.
+3. Live page **22780** `/earth-ether/` only after she says go.
+4. Keep slug `earth-ether` and the Kadence meta. Strip any sandbox banner.
+
+## Do not
+
+- Invent a new Monthly look
+- Guess `/event/...` from the title
+- Publish from chat memory
