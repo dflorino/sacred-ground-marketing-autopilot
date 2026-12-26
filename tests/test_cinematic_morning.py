@@ -3,12 +3,21 @@ from __future__ import annotations
 import os
 import tempfile
 import unittest
-from datetime import date
+from datetime import date, datetime
+from zoneinfo import ZoneInfo
 
 from PIL import Image
 
 from marketing.cinematic.audio import audio_status
-from marketing.cinematic.cost import SpendBlocked, authorize_billable_request, spend_limits
+from marketing.cinematic.cost import (
+    SpendBlocked,
+    authorize_billable_request,
+    monthly_spent_usd,
+    preview_billable_request,
+    remaining_monthly_usd,
+    spend_limits,
+)
+from marketing.cinematic.library import rejected_ids, search_library
 from marketing.cinematic.engine import STAGES, engine_status
 from marketing.cinematic.ffmpeg_runtime import discover_ffmpeg, probe
 from marketing.cinematic.jan6 import inspect_source
@@ -34,6 +43,9 @@ class CinematicMorningEngineTests(unittest.TestCase):
         self.assertEqual(len(STAGES), 24)
         status = engine_status()
         self.assertEqual(status["spend"]["billable_generation_authorized_usd"], 0)
+        self.assertEqual(status["spend"]["max_monthly_expenditure_usd"], 10)
+        self.assertEqual(status["spend"]["max_daily_expenditure_usd"], 0)
+        self.assertFalse(status["spend"]["topview_allowed"])
         self.assertFalse(status["publishes"])
         self.assertTrue(status["legacy_flyer_engine_preserved"])
 
@@ -92,6 +104,9 @@ class CinematicMorningEngineTests(unittest.TestCase):
         kling = get_provider("kling")
         with self.assertRaises(SpendBlocked):
             kling.submit({"campaign": "jan6", "shot": "A", "duration": 10})
+        veo = get_provider("veo")
+        with self.assertRaises(SpendBlocked):
+            veo.submit({"campaign": "jan6", "shot": "A", "duration": 4})
 
     def test_mock_provider_and_shop_url_guard(self) -> None:
         mock = MockVideoProvider().submit({"shot": "A"})
@@ -171,6 +186,64 @@ class CinematicMorningEngineTests(unittest.TestCase):
         self.assertTrue(report["fail_closed_9am_preserved"])
         self.assertIn("2027-01-02", report["missing_approved_assets"])
         self.assertNotIn("2027-01-01", report["missing_approved_assets"])
+
+    def test_monthly_cap_tracks_december_expense_not_january_publish_date(self) -> None:
+        limits = spend_limits()
+        self.assertEqual(limits["max_monthly_expenditure_usd"], 10)
+        self.assertEqual(limits["max_daily_expenditure_usd"], 0)
+        self.assertEqual(limits["january_6_experimental_cap_usd"], 8)
+        self.assertFalse(limits["carry_unused_monthly_funds"])
+        self.assertTrue(limits["expense_month_follows_incurred_date"])
+        when = datetime(2026, 12, 26, 13, 0, tzinfo=ZoneInfo("America/Chicago"))
+        if os.path.isfile(os.path.join("data", "cinematic", "spend-ledger.json")):
+            self.assertAlmostEqual(monthly_spent_usd(when), 4.96, places=2)
+            self.assertAlmostEqual(remaining_monthly_usd(when), 5.04, places=2)
+        blocked = preview_billable_request(
+            campaign="2027-01-06",
+            shot="X",
+            provider="veo",
+            model="google/veo-3.1",
+            duration_s=4,
+            resolution="1080p",
+            estimated_cost_usd=0.8,
+        )
+        self.assertFalse(blocked["authorized"])
+        self.assertEqual(blocked["reason"], "further_generation_not_authorized")
+        over = preview_billable_request(
+            campaign="jan6",
+            shot="A",
+            provider="veo",
+            model="google/veo-3.1",
+            duration_s=4,
+            resolution="1080p",
+            estimated_cost_usd=6.0,
+        )
+        self.assertFalse(over["authorized"])
+
+    def test_library_search_does_not_promote_rejected_shots(self) -> None:
+        rejected = rejected_ids()
+        self.assertIn("jan6-shot-c-rejected", rejected)
+        hits = search_library(query="dimensional-tarot")
+        ids = {item.get("asset_id") for item in hits}
+        self.assertIn("jan6-shot-c-lastframe", ids)
+        self.assertNotIn("jan6-shot-c-rejected", ids)
+        rejected_hits = search_library(query="dimensional-tarot", include_rejected=True)
+        rejected_found = {item.get("asset_id") for item in rejected_hits}
+        self.assertIn("jan6-shot-c-rejected", rejected_found)
+
+    def test_january_6_galaxy_eye_is_watched_not_a_daily_template(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            db = os.path.join(tmp, "memory.sqlite")
+            init_memory(db)
+            hit = find_repetition(
+                title="Another galaxy in an eye",
+                visual_mechanism="galaxy",
+                environment="human eye close-up",
+                tokens="galaxy iris glowing eyes",
+                db_path=db,
+            )
+            self.assertTrue(hit["watch"])
+            self.assertTrue(hit["recycle_allowed"])
 
 
 if __name__ == "__main__":

@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "label": "EXPERIMENTAL V2 RECUT \u2014 NOT FOR PUBLISH",
+  "paid_generation": false,
+  "original_cut_preserved": true,
+  "original_vertical": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/jan06-cinematic-vertical.mp4",
+  "original_feed": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/jan06-cinematic-feed.mp4",
+  "vertical": {
+    "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/v2/jan06-cinematic-v2-vertical.mp4",
+    "duration_s": 10.567,
+    "frames": 317,
+    "inspect": {
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 10.57,
+      "has_audio": false,
+      "video_codec": "h264"
+    }
+  },
+  "feed": {
+    "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/v2/jan06-cinematic-v2-feed.mp4",
+    "duration_s": 10.567,
+    "frames": 317,
+    "inspect": {
+      "width": 1080,
+      "height": 1350,
+      "duration_s": 10.57,
+      "has_audio": false,
+      "video_codec": "h264"
+    }
+  },
+  "sound_optional": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/v2/jan06-cinematic-v2-vertical-sound.mp4",
+  "sfx": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/v2/jan06-cinematic-v2-sfx.wav",
+  "thumbs": {
+    "v2-open": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan6/jan06-cinematic-v2-open.jpg",
+    "v2-galaxy": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan6/jan06-cinematic-v2-galaxy.jpg",
+    "v2-cards": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan6/jan06-cinematic-v2-cards.jpg",
+    "v2-type": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan6/jan06-cinematic-v2-type.jpg",
+    "v2-loop": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan6/jan06-cinematic-v2-loop.jpg",
+    "v2-feed-type": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan6/jan06-cinematic-v2-feed-type.jpg"
+  },
+  "mobile": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan6/jan06-cinematic-v2-type-mobile.jpg",
+  "edit_notes": [
+    "Opening held briefly, then punch-in to the galaxy eye.",
+    "Shot B wide opening skipped to reduce character-framing jump.",
+    "Type stays on the living card world. No cosmic flyer plate.",
+    "Ending irises back toward the opening eye.",
+    "Silent cut remains complete. Optional original SFX is separate."
+  ],
+  "built_at": "2026-12-26T13:41:34.053361-06:00"
+}

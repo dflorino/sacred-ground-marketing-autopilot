@@ -1,0 +1,82 @@
+{
+  "ok": true,
+  "label": "EXPERIMENTAL CINEMATIC TEST \u2014 NOT FOR PUBLISH",
+  "publishable": false,
+  "founder_approved": false,
+  "silent": true,
+  "practitioner": "Tina",
+  "hours": "12:00-17:00 America/Chicago",
+  "calendar_id": 34868,
+  "outputs": {
+    "vertical": {
+      "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/jan06-cinematic-vertical.mp4",
+      "inspect": {
+        "width": 1080,
+        "height": 1920,
+        "duration_s": 16.9,
+        "fps": null,
+        "video_codec": "h264",
+        "has_audio": false
+      },
+      "open_thumb": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan6/jan06-cinematic-vertical-open.jpg",
+      "type_thumb": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan6/jan06-cinematic-vertical-type.jpg"
+    },
+    "feed": {
+      "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/jan06-cinematic-feed.mp4",
+      "inspect": {
+        "width": 1080,
+        "height": 1350,
+        "duration_s": 16.9,
+        "fps": null,
+        "video_codec": "h264",
+        "has_audio": false
+      },
+      "open_thumb": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan6/jan06-cinematic-feed-open.jpg",
+      "type_thumb": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan6/jan06-cinematic-feed-type.jpg"
+    }
+  },
+  "mobile_preview": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan6/jan06-cinematic-type-mobile.jpg",
+  "paid_shots": {
+    "A": {
+      "path": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/shots/shot-a.mp4",
+      "exists": true,
+      "bytes": 2816082,
+      "duration_s": 4.0,
+      "video_codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": 0.5625,
+      "has_audio": false,
+      "instagram_feed_safe": false,
+      "ok": true
+    },
+    "B": {
+      "path": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/shots/shot-b.mp4",
+      "exists": true,
+      "bytes": 5891431,
+      "duration_s": 4.0,
+      "video_codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": 0.5625,
+      "has_audio": false,
+      "instagram_feed_safe": false,
+      "ok": true
+    },
+    "C": {
+      "path": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/shots/shot-c-lastframe.mp4",
+      "exists": true,
+      "bytes": 12967671,
+      "duration_s": 4.0,
+      "video_codec": "h264",
+      "width": 1080,
+      "height": 1920,
+      "aspect_ratio": 0.5625,
+      "has_audio": false,
+      "instagram_feed_safe": false,
+      "ok": true
+    }
+  },
+  "built_at": "2026-12-26T13:28:22.488484-06:00",
+  "manifest": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/config/cinematic_campaigns/2027-01-06.json"
+}

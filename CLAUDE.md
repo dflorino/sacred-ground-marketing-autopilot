@@ -10,4 +10,4 @@ Before building any Sacred Ground social media campaign, read [`docs/CHECK-THIS-
 
 Before building cinematic morning production architecture, read [`docs/CHECK-THIS-BEFORE-BUILDING-CINEMATIC-MORNING-ENGINE.md`](docs/CHECK-THIS-BEFORE-BUILDING-CINEMATIC-MORNING-ENGINE.md).
 
-Before building or publishing The Monthly, read [`docs/building-the-monthly.md`](docs/building-the-monthly.md).
+After the January 6 independent review, also read [`docs/CHECK-THIS-BEFORE-CINEMATIC-MORNING-CREATIVE-REVIEW.md`](docs/CHECK-THIS-BEFORE-CINEMATIC-MORNING-CREATIVE-REVIEW.md).

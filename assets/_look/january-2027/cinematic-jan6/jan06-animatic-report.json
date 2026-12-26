@@ -1,0 +1,58 @@
+{
+  "ok": true,
+  "label": "ANIMATIC \u2014 timing and architecture preview, not a finished commercial",
+  "publishable": false,
+  "source_inspection": {
+    "source": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/mornings/proof/jan06-future-blinked-first-frame-916.jpg",
+    "inspection": {
+      "ok": true,
+      "path": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/mornings/proof/jan06-future-blinked-first-frame-916.jpg",
+      "width": 768,
+      "height": 1376,
+      "aspect_ratio": 0.5581,
+      "native_1080x1920": false,
+      "upscaled": false,
+      "sharpness_edge_mean": 7.673,
+      "luma_extrema": [
+        0,
+        254
+      ],
+      "instagram_feed_safe": false,
+      "meets_vertical_master": false,
+      "flag_for_replacement": true
+    },
+    "resolution": {
+      "native_width": 768,
+      "native_height": 1376,
+      "exported_width": 1080,
+      "exported_height": 1920,
+      "upscaled": true,
+      "represent_as_native_1080p": false,
+      "flag_for_replacement": true
+    },
+    "suitable_for_final_opening_shot": false,
+    "usable_for_experimental_animatic": true,
+    "deficiencies": [
+      "Native size is not 1080x1920.",
+      "Runes read as gold marks sitting on the skin rather than light under a translucent surface.",
+      "Opening frame is a still. Runes do not yet move toward the eyelid.",
+      "Upscaling this still would not make it native 1080p source."
+    ],
+    "flag_for_replacement": true
+  },
+  "outputs": {
+    "vertical": {
+      "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/jan06-animatic-vertical.mp4",
+      "thumb": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/jan06-animatic-vertical-thumb.jpg",
+      "type_thumb": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/jan06-animatic-vertical-type.jpg"
+    },
+    "feed": {
+      "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/jan06-animatic-feed.mp4",
+      "thumb": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/jan06-animatic-feed-thumb.jpg",
+      "type_thumb": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/jan06-animatic-feed-type.jpg"
+    }
+  },
+  "mobile_preview": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/jan06-type-mobile-preview.jpg",
+  "manifest": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/config/cinematic_campaigns/2027-01-06.json",
+  "paid_generation": false
+}

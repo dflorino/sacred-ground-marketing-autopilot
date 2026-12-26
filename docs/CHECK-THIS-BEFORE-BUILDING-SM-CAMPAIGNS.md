@@ -6,6 +6,8 @@ Read this entire document before proposing, generating, compositing, animating, 
 
 Do not build a morning campaign from the older flyer, idea-bank, or look-folder habits until this direction has been checked.
 
+After the January 6 independent review, also read [`CHECK-THIS-BEFORE-CINEMATIC-MORNING-CREATIVE-REVIEW.md`](CHECK-THIS-BEFORE-CINEMATIC-MORNING-CREATIVE-REVIEW.md).
+
 ---
 
 # SACRED GROUND

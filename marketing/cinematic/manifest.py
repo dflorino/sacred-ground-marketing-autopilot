@@ -72,6 +72,11 @@ def save_manifest(manifest: Dict[str, Any]) -> str:
     os.makedirs(MANIFEST_DIR, exist_ok=True)
     day = manifest["campaign_date"]
     path = os.path.join(MANIFEST_DIR, f"{day}.json")
+    existing = load_manifest(day) or {}
+    # Keep Founder spend authorization and other campaign locks across rebuilds.
+    for key in ("spend", "family", "storyboard", "generation_prompts", "source_inspection"):
+        if key not in manifest and key in existing:
+            manifest[key] = existing[key]
     # Recompute eligibility every save. Never infer approval from existence.
     manifest["publishing"] = publishing_eligible(manifest)
     manifest["publishing_eligible"] = bool(manifest["publishing"]["eligible"])

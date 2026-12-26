@@ -166,7 +166,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     )
     p_cine.add_argument(
         "cine_cmd",
-        choices=["status", "ffmpeg-check", "readiness", "jan6-animatic", "cost"],
+        choices=["status", "ffmpeg-check", "readiness", "jan6-animatic", "jan6-v2", "poc-local", "library", "cost"],
     )
     p_cine.add_argument("--days", type=int, default=7)
     p_cine.add_argument("--start", default=None, help="YYYY-MM-DD start for readiness")
@@ -353,6 +353,22 @@ def main(argv: Optional[List[str]] = None) -> int:
             return 0
         if args.cine_cmd == "jan6-animatic":
             _print(build_animatic())
+            return 0
+        if args.cine_cmd == "jan6-v2":
+            from .cinematic.jan6_v2 import build_v2
+
+            _print(build_v2())
+            return 0
+        if args.cine_cmd == "poc-local":
+            from .cinematic.poc_local import build_all
+
+            _print(build_all())
+            return 0
+        if args.cine_cmd == "library":
+            from .cinematic.catalog_jan6 import build_jan6_library
+
+            library = build_jan6_library()
+            _print({"ok": True, "asset_count": len(library.get("assets") or [])})
             return 0
         if args.cine_cmd == "cost":
             _print({"limits": spend_limits(), "scenarios": monthly_cost_scenarios()})

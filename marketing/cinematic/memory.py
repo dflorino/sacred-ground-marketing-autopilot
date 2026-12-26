@@ -66,6 +66,49 @@ REJECTED_SEEDS = [
     },
 ]
 
+WATCH_SEEDS = [
+    {
+        "concept_id": "watch-glowing-eyes",
+        "title": "Glowing human eyes",
+        "family": "watch-repetition",
+        "category": "cinematic-template",
+        "visual_mechanism": "glowing-eyes",
+        "environment": "human eye close-up",
+        "rejection_reason": "January 6 used a galaxy eye. Do not make glowing eyes the daily morning template.",
+        "tokens": "glowing eyes iris galaxy pupil mystical eye",
+    },
+    {
+        "concept_id": "watch-galaxies",
+        "title": "Galaxies as the default wonder",
+        "family": "watch-repetition",
+        "category": "cinematic-template",
+        "visual_mechanism": "galaxy",
+        "environment": "cosmic galaxy",
+        "rejection_reason": "January 6 review: galaxies must not become a repetitive morning habit.",
+        "tokens": "galaxy universe cosmic nebula stars iris",
+    },
+    {
+        "concept_id": "watch-floating-tarot",
+        "title": "Floating tarot cards",
+        "family": "watch-repetition",
+        "category": "cinematic-template",
+        "visual_mechanism": "floating-tarot",
+        "environment": "cosmic tarot field",
+        "rejection_reason": "January 6 review: floating tarot cards must not become the daily template.",
+        "tokens": "floating tarot cards dimensional cards cosmic tarot",
+    },
+    {
+        "concept_id": "watch-gold-cosmic-type",
+        "title": "Gold text on cosmic imagery",
+        "family": "watch-repetition",
+        "category": "cinematic-template",
+        "visual_mechanism": "gold-cosmic-type",
+        "environment": "cosmic background with centered gold type",
+        "rejection_reason": "January 6 review: closing gold type on a cosmic plate felt like a flyer.",
+        "tokens": "gold text cosmic background centered flyer type",
+    },
+]
+
 
 def _connect(db_path: str) -> sqlite3.Connection:
     os.makedirs(os.path.dirname(db_path), exist_ok=True)
@@ -113,13 +156,15 @@ def init_memory(db_path: str = DEFAULT_DB) -> str:
         """
     )
     now = datetime.now(timezone.utc).isoformat()
-    for seed in REJECTED_SEEDS:
+    for seed, status in [(item, "rejected") for item in REJECTED_SEEDS] + [
+        (item, "watch") for item in WATCH_SEEDS
+    ]:
         conn.execute(
             """
             INSERT OR IGNORE INTO concepts (
                 concept_id, family, category, environment, visual_mechanism,
                 rejection_status, rejection_reason, title, tokens, approval_status, updated_at
-            ) VALUES (?, ?, ?, ?, ?, 'rejected', ?, ?, ?, 'not_approved', ?)
+            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 'not_approved', ?)
             """,
             (
                 seed["concept_id"],
@@ -127,6 +172,7 @@ def init_memory(db_path: str = DEFAULT_DB) -> str:
                 seed["category"],
                 seed["environment"],
                 seed["visual_mechanism"],
+                status,
                 seed["rejection_reason"],
                 seed["title"],
                 seed["tokens"],
@@ -213,31 +259,41 @@ def find_repetition(
     rows = conn.execute(
         "SELECT * FROM concepts WHERE rejection_status = 'rejected'"
     ).fetchall()
+    watch_rows = conn.execute(
+        "SELECT * FROM concepts WHERE rejection_status = 'watch'"
+    ).fetchall()
     conn.close()
     query = " ".join([title, visual_mechanism, environment, tokens])
-    hits = []
-    for row in rows:
-        mechanism_hit = (visual_mechanism or "").strip().lower() == str(row["visual_mechanism"] or "").strip().lower()
-        score = similarity(query, " ".join([
-            str(row["title"] or ""),
-            str(row["visual_mechanism"] or ""),
-            str(row["environment"] or ""),
-            str(row["tokens"] or ""),
-        ]))
-        if mechanism_hit or score >= threshold:
-            hits.append(
-                {
-                    "concept_id": row["concept_id"],
-                    "title": row["title"],
-                    "visual_mechanism": row["visual_mechanism"],
-                    "rejection_reason": row["rejection_reason"],
-                    "similarity": round(score, 3),
-                    "mechanism_match": mechanism_hit,
-                }
-            )
+
+    def _collect(source_rows: Iterable[sqlite3.Row]) -> List[Dict[str, Any]]:
+        found = []
+        for row in source_rows:
+            mechanism_hit = (visual_mechanism or "").strip().lower() == str(row["visual_mechanism"] or "").strip().lower()
+            score = similarity(query, " ".join([
+                str(row["title"] or ""),
+                str(row["visual_mechanism"] or ""),
+                str(row["environment"] or ""),
+                str(row["tokens"] or ""),
+            ]))
+            if mechanism_hit or score >= threshold:
+                found.append(
+                    {
+                        "concept_id": row["concept_id"],
+                        "title": row["title"],
+                        "visual_mechanism": row["visual_mechanism"],
+                        "rejection_reason": row["rejection_reason"],
+                        "similarity": round(score, 3),
+                        "mechanism_match": mechanism_hit,
+                    }
+                )
+        return found
+
+    hits = _collect(rows)
+    watch = _collect(watch_rows)
     return {
         "repetitive": bool(hits),
         "hits": hits,
+        "watch": watch,
         "recycle_allowed": False if hits else True,
     }
 

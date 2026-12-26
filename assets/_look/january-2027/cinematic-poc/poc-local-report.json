@@ -1,0 +1,23 @@
+{
+  "ok": true,
+  "label": "LOCAL PROOF OF CONCEPT \u2014 NOT FOR PUBLISH",
+  "paid_generation": false,
+  "choose_card": {
+    "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-poc/poc-choose-card-vertical.mp4",
+    "thumb": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-poc/poc-choose-card-vertical.jpg",
+    "concept": "Choose a card before the reveal"
+  },
+  "fourth_wall": {
+    "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-poc/poc-fourth-wall-feed.mp4",
+    "thumb": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-poc/poc-fourth-wall-feed.jpg",
+    "concept": "A tarot card breaks the feed frame"
+  },
+  "notice_first": {
+    "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-poc/poc-notice-first-vertical.mp4",
+    "thumb": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-poc/poc-notice-first-vertical.jpg",
+    "mobile": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-poc/poc-notice-first-vertical-mobile.jpg",
+    "concept": "What did you notice first?"
+  },
+  "built_at": "2026-12-26T13:42:56.821034-06:00",
+  "note": "These reuse January 6 components to prove local methods. They are not daily templates."
+}

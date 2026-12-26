@@ -8,6 +8,8 @@ This does not replace [`CHECK-THIS-BEFORE-BUILDING-SM-CAMPAIGNS.md`](CHECK-THIS-
 
 Paid generation, new subscriptions, extra spend, production deployment, and automatic publishing stay unauthorized until separately approved.
 
+After the January 6 independent review, also read [`CHECK-THIS-BEFORE-CINEMATIC-MORNING-CREATIVE-REVIEW.md`](CHECK-THIS-BEFORE-CINEMATIC-MORNING-CREATIVE-REVIEW.md). The ongoing cinematic production budget is approximately **$10 per month**. The January 6 **$8** figure was a one-campaign experimental cap.
+
 ---
 
 # SACRED GROUND

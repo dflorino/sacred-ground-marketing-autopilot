@@ -51,3 +51,12 @@ assets/_week_show/oct_ideas/_hub-robert-sandbox/
 data/cinematic/
 assets/_look/january-2027/cinematic-jan6/frames-*/
 assets/_look/january-2027/cinematic-jan6/*.mp4
+assets/_look/january-2027/cinematic-jan6/shots/*.mp4
+assets/_look/january-2027/cinematic-jan6/v2/*.mp4
+assets/_look/january-2027/cinematic-jan6/v2/*.wav
+assets/_look/january-2027/cinematic-jan6/v2/frames-*/
+assets/_look/january-2027/cinematic-jan6/v2/src-*/
+assets/_look/january-2027/cinematic-poc/*.mp4
+
+# Observatory sandbox card faces. Tarot art stays out of git.
+data/composites/sgobs-2.0.110/sg-observatory/assets/tarot-cards/
