@@ -8,7 +8,7 @@ This does not replace [`CHECK-THIS-BEFORE-BUILDING-SM-CAMPAIGNS.md`](CHECK-THIS-
 
 Paid generation, new subscriptions, extra spend, production deployment, and automatic publishing stay unauthorized until separately approved.
 
-After the January 6 independent review, also read [`CHECK-THIS-BEFORE-CINEMATIC-MORNING-CREATIVE-REVIEW.md`](CHECK-THIS-BEFORE-CINEMATIC-MORNING-CREATIVE-REVIEW.md). The ongoing cinematic production budget is approximately **$10 per month**. The January 6 **$8** figure was a one-campaign experimental cap.
+After the January 6 independent review, also read [`CHECK-THIS-BEFORE-CINEMATIC-MORNING-CREATIVE-REVIEW.md`](CHECK-THIS-BEFORE-CINEMATIC-MORNING-CREATIVE-REVIEW.md). The ongoing cinematic production budget is locked at **$50 per month** (Founder December 26, 2026, 3:58 PM CT). Spend less whenever the same quality can be achieved economically. Billable generation remains **$0** until a named campaign is separately approved. The January 6 **$8** figure was a one-campaign experimental cap. The earlier **$10** figure is retired. January 2027 is the first full evaluation month. After a named campaign and its budget are approved, in-scope production steps do not need a second authorization. Publication still requires Founder approval.
 
 Before any paid image or video generation, also read [`CHECK-THIS-BEFORE-PREMIUM-PAID-PRODUCTION.md`](CHECK-THIS-BEFORE-PREMIUM-PAID-PRODUCTION.md). Paid cinematic campaigns require **95 / 100**.
 

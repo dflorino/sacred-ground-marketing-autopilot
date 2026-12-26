@@ -6,7 +6,7 @@ Read this before revising January 6, accepting cinematic shots, or designing com
 
 This sits with [`CHECK-THIS-BEFORE-CINEMATIC-MORNING-CREATIVE-REVIEW.md`](CHECK-THIS-BEFORE-CINEMATIC-MORNING-CREATIVE-REVIEW.md) and [`CHECK-THIS-BEFORE-PREMIUM-PAID-PRODUCTION.md`](CHECK-THIS-BEFORE-PREMIUM-PAID-PRODUCTION.md).
 
-No additional paid generation is authorized for January 6.
+Founder December 26, 2026, 3:06 PM CT authorized one simplified silent January 6 remake: blink, galaxy, camera into the pupil, same galaxy-eye woman only. That remake is v4. Previous versions stay. Further January 6 generation is closed again. This is not publish approval.
 
 Nothing experimental is to be scheduled or published.
 
@@ -150,9 +150,9 @@ Using the existing January 6 assets:
 7. Provide direct, accessible MP4 URLs so the commercial can be independently reviewed.
 8. Document character continuity and sound design as permanent creative quality-control requirements.
 
-Maintain the $10 monthly spending lock.
+Maintain the $50 monthly spending lock.
 
-No additional paid generation is authorized for January 6.
+Founder December 26, 2026, 3:06 PM CT authorized one simplified silent January 6 remake. Previous versions stay. This is not publish approval.
 
 Nothing experimental is to be scheduled or published.
 
@@ -209,3 +209,39 @@ January 6 review copies are silent.
 The v2 soundtrack and the v3 atmosphere are rejected. Keep the files. Do not offer them as the next version. Do not make another January 6 soundtrack unless the Founder authorizes it.
 
 Silence is the commercial.
+
+---
+
+# JANUARY 6 V4 — FOUNDER DECEMBER 26, 2026, 3:06 PM CT
+
+One simplified silent remake was authorized and made. Previous versions stay. This is not approval, not scheduled, and not published.
+
+Same galaxy-eye woman. Closed eye, blink, galaxy iris, camera into the pupil. Ivory type in post. Silent.
+
+The paid take is 6.04 seconds at 1080p because a 9-second 1080p Grok Imagine 1.5 take would have exceeded the $1.60 per-video lock. The review cut holds the last frame so the type can be read. Review duration is 8.63 seconds.
+
+Cost: closed-eye still $0.09. Video $1.51. Campaign spend $6.56. Further January 6 generation is closed again.
+
+Review copies:
+
+- Vertical silent: `https://shopsacredground.com/wp-content/uploads/jan06-cinematic-v4-vertical.mp4`
+- Feed silent: `https://shopsacredground.com/wp-content/uploads/jan06-cinematic-v4-feed.mp4`
+
+Press Play. Do not treat these URLs as approval.
+
+---
+
+# JANUARY 6 V4.1 — LOCAL REVISION AFTER FOUNDER NOTES, DECEMBER 26, 2026
+
+The Founder liked v4 and asked for three local changes: type off the crowded bright-star top with more room between lines, the earlier tarot cards without sacrificing the stronger eye sequence, and a final galaxy that returns to this same woman’s iris so the cut can loop.
+
+V4.1 is that local recut. No new paid generation. Silent. V4 stays. This is not approval, not scheduled, and not published.
+
+The v4 eye sequence stays intact. Cards enter only after the earlier pupil face is gone. Type sits on the darker card starfield. The last galaxy opens back into this same woman’s iris.
+
+Review copies:
+
+- Vertical silent: `https://shopsacredground.com/wp-content/uploads/jan06-cinematic-v41-vertical.mp4`
+- Feed silent: `https://shopsacredground.com/wp-content/uploads/jan06-cinematic-v41-feed.mp4`
+
+Press Play. Do not treat these URLs as approval.

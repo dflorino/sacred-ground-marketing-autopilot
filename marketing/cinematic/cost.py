@@ -228,11 +228,15 @@ def preview_billable_request(
     engine_auth = float(limits["billable_generation_authorized_usd"] or 0)
     monthly_cap = float(limits["max_monthly_expenditure_usd"] or 0)
     camp_auth = float(camp.get("authorized_usd") or 0)
-    authorized_total = camp_auth if camp.get("founder_spend_approved") else engine_auth
-    if monthly_cap > 0:
-        authorized_total = min(authorized_total, monthly_cap) if authorized_total > 0 else 0
-        if camp.get("founder_spend_approved"):
-            authorized_total = monthly_cap
+    campaign_cap = float(limits.get("max_cost_per_campaign_usd") or 0)
+    if camp.get("founder_spend_approved"):
+        authorized_total = camp_auth
+        if campaign_cap > 0:
+            authorized_total = min(authorized_total, campaign_cap) if authorized_total > 0 else campaign_cap
+    else:
+        authorized_total = engine_auth
+    if monthly_cap > 0 and authorized_total > 0:
+        authorized_total = min(authorized_total, monthly_cap)
     spent = campaign_spent_usd if campaign_spent_usd else campaign_spent_from_ledger(campaign)
     month_spent = monthly_spent_usd()
     remaining_campaign = authorized_total - spent

@@ -45,7 +45,7 @@ class CinematicMorningEngineTests(unittest.TestCase):
         self.assertEqual(len(STAGES), 24)
         status = engine_status()
         self.assertEqual(status["spend"]["billable_generation_authorized_usd"], 0)
-        self.assertEqual(status["spend"]["max_monthly_expenditure_usd"], 10)
+        self.assertEqual(status["spend"]["max_monthly_expenditure_usd"], 50)
         self.assertEqual(status["spend"]["max_daily_expenditure_usd"], 0)
         self.assertFalse(status["spend"]["topview_allowed"])
         self.assertFalse(status["publishes"])
@@ -214,15 +214,24 @@ class CinematicMorningEngineTests(unittest.TestCase):
 
     def test_monthly_cap_tracks_december_expense_not_january_publish_date(self) -> None:
         limits = spend_limits()
-        self.assertEqual(limits["max_monthly_expenditure_usd"], 10)
+        self.assertEqual(limits["max_monthly_expenditure_usd"], 50)
+        self.assertEqual(limits["max_cost_per_campaign_usd"], 10)
+        from marketing.cinematic.profiles import engine_config
+        cfg = engine_config()
+        self.assertEqual(cfg.get("first_full_evaluation_month"), "2027-01")
+        self.assertTrue(cfg.get("campaign_approval_covers_in_scope_steps"))
+        self.assertTrue(cfg.get("publication_requires_founder_approval"))
         self.assertEqual(limits["max_daily_expenditure_usd"], 0)
         self.assertEqual(limits["january_6_experimental_cap_usd"], 8)
         self.assertFalse(limits["carry_unused_monthly_funds"])
         self.assertTrue(limits["expense_month_follows_incurred_date"])
         when = datetime(2026, 12, 26, 13, 0, tzinfo=ZoneInfo("America/Chicago"))
+        january = datetime(2027, 1, 6, 9, 0, tzinfo=ZoneInfo("America/Chicago"))
         if os.path.isfile(os.path.join("data", "cinematic", "spend-ledger.json")):
-            self.assertAlmostEqual(monthly_spent_usd(when), 4.96, places=2)
-            self.assertAlmostEqual(remaining_monthly_usd(when), 5.04, places=2)
+            self.assertAlmostEqual(monthly_spent_usd(when), 6.56, places=2)
+            self.assertAlmostEqual(remaining_monthly_usd(when), 43.44, places=2)
+            self.assertAlmostEqual(monthly_spent_usd(january), 0.0, places=2)
+            self.assertAlmostEqual(remaining_monthly_usd(january), 50.0, places=2)
         blocked = preview_billable_request(
             campaign="2027-01-06",
             shot="X",
@@ -234,6 +243,8 @@ class CinematicMorningEngineTests(unittest.TestCase):
         )
         self.assertFalse(blocked["authorized"])
         self.assertEqual(blocked["reason"], "further_generation_not_authorized")
+        self.assertLessEqual(blocked["authorized_total_usd"], 10)
+        self.assertEqual(blocked["monthly_cap_usd"], 50)
         over = preview_billable_request(
             campaign="jan6",
             shot="A",
@@ -258,8 +269,10 @@ class CinematicMorningEngineTests(unittest.TestCase):
 
     def test_paid_generation_requires_finished_preproduction_packet(self) -> None:
         packet = preproduction_ready("2027-01-06")
-        self.assertFalse(packet["ready"])
-        self.assertEqual(packet["reason"], "paid_preproduction_incomplete")
+        self.assertTrue(packet["ready"])
+        incomplete = preproduction_ready("2027-01-06", {})
+        self.assertFalse(incomplete["ready"])
+        self.assertEqual(incomplete["reason"], "paid_preproduction_incomplete")
         finished = preproduction_ready(
             "2027-01-06",
             {

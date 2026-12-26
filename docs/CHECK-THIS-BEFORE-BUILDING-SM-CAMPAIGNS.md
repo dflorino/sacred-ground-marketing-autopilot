@@ -12,6 +12,8 @@ Before any paid image or video generation, also read [`CHECK-THIS-BEFORE-PREMIUM
 
 Before accepting cinematic shots or designing commercial sound, also read [`CHECK-THIS-BEFORE-JANUARY-6-CONTINUITY-AND-SOUND.md`](CHECK-THIS-BEFORE-JANUARY-6-CONTINUITY-AND-SOUND.md).
 
+The cinematic morning monthly ceiling is **$50**. The earlier $10 figure is retired. January 2027 is the first full evaluation month. Read [`CHECK-THIS-BEFORE-CINEMATIC-MORNING-MONTHLY-EXPECTATIONS.md`](CHECK-THIS-BEFORE-CINEMATIC-MORNING-MONTHLY-EXPECTATIONS.md) and [`JANUARY-2027-CINEMATIC-MORNING-SLATE.md`](JANUARY-2027-CINEMATIC-MORNING-SLATE.md).
+
 ---
 
 # SACRED GROUND

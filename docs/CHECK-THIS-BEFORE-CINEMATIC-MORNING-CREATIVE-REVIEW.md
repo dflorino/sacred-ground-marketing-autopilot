@@ -10,7 +10,11 @@ Do not request additional paid image or video generation for the January 6 campa
 
 Do not schedule or publish any experimental version.
 
-The ongoing cinematic production budget is approximately **$10 per month**.
+**Current monthly lock — December 26, 2026, 3:58 PM CT:** Founder locked cinematic morning production at **$50 per month**. This replaces the earlier $10 lock. Spend less whenever the same creative quality can be achieved economically. $50 is a ceiling, not a target. Billable generation remains $0 until a named campaign is separately approved. Do not spend remaining funds because they are available.
+
+**Monthly expectations — December 26, 2026, 4:01 PM CT:** 30 original cinematic mornings, genuine motion, consistent characters, sophisticated sound when it beats silence, no repeated concepts, vertical and feed versions, reusable library, and a 30-day performance and expenditure review. Read [`CHECK-THIS-BEFORE-CINEMATIC-MORNING-MONTHLY-EXPECTATIONS.md`](CHECK-THIS-BEFORE-CINEMATIC-MORNING-MONTHLY-EXPECTATIONS.md).
+
+The original review below still records the earlier **$10** assignment. That $10 figure is historical. The live ceiling is $50.
 
 Before any paid image or video generation, also read [`CHECK-THIS-BEFORE-PREMIUM-PAID-PRODUCTION.md`](CHECK-THIS-BEFORE-PREMIUM-PAID-PRODUCTION.md). Paid cinematic campaigns now require **95 / 100**. The **85** screen in this review remains the unpaid local standard.
 
@@ -154,7 +158,7 @@ It was not a daily allowance.
 
 It was not a recurring monthly budget.
 
-The ongoing cinematic production budget is approximately $10 per month.
+**Historical, superseded:** The ongoing cinematic production budget was approximately $10 per month. The live ceiling is **$50**.
 
 The actual January 6 production expenditure was approximately:
 
@@ -172,7 +176,7 @@ The remaining December budget is available within the established authorization 
 
 There is no requirement to exhaust the monthly budget.
 
-A $10 monthly budget across approximately 30 morning campaigns represents an average incremental generation allowance of approximately $0.33 per campaign.
+**Historical, superseded:** A $10 monthly budget across approximately 30 morning campaigns represented an average incremental generation allowance of approximately $0.33 per campaign. That $10 math is no longer the live lock.
 
 This means we cannot build the daily production system around five paid cinematic generation jobs per morning.
 
@@ -485,7 +489,9 @@ The creative director needs to understand both imagination and financial respons
 
 ## 9. DEVELOP A REALISTIC $10 MONTHLY PRODUCTION PLAN
 
-The primary assignment is to support approximately 30 morning campaigns per month within an incremental production budget of approximately $10.
+**Historical assignment, superseded December 26, 2026, 3:58 PM CT.** The live operating plan is [`CINEMATIC-MORNING-50-DOLLAR-MONTHLY-PLAN.md`](CINEMATIC-MORNING-50-DOLLAR-MONTHLY-PLAN.md).
+
+The primary assignment was to support approximately 30 morning campaigns per month within an incremental production budget of approximately $10.
 
 Prepare an operational production plan using a combination of:
 
@@ -540,7 +546,7 @@ Those alternative figures are for evaluation only. They are not authorized budge
 
 ## 10. IMPLEMENT HARD FINANCIAL CONTROLS
 
-Maintain the established monthly spending lock of approximately $10.
+**Historical, superseded:** Maintain the established monthly spending lock of approximately $10. The live monthly ceiling is **$50**.
 
 The January 6 experimental $8 cap must not become a recurring production allowance.
 
@@ -677,7 +683,7 @@ Fourth, establish a reusable production asset library.
 
 Fifth, continue developing advanced local animation and compositing capabilities.
 
-Sixth, prepare the realistic $10 monthly morning production plan.
+Sixth, prepare the realistic $10 monthly morning production plan. **Historical. The live plan is the $50 ceiling.**
 
 Seventh, develop several proof-of-concept campaigns that demonstrate how sophisticated creative experiences can be produced without additional paid video generation.
 
@@ -721,8 +727,8 @@ The objective remains unchanged:
 
 I want people to open their social media in the morning wondering what the hell Sacred Ground is going to do today.
 
-The budget is approximately $10 per month.
+**Historical close, superseded:** The budget was approximately $10 per month. The live ceiling is **$50**. $50 is a ceiling, not a spending target.
 
-Now figure out how to make extraordinary things happen within it.
+Now figure out how to make extraordinary things happen within the live lock.
 
 My biggest recommendation is that we start thinking like filmmakers rather than AI customers. A great creative idea, combined with intelligent editing and reusable visual assets, could ultimately be far more valuable than repeatedly paying Veo to create everything from scratch.

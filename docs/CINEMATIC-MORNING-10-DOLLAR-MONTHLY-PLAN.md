@@ -1,7 +1,8 @@
 # Cinematic morning $10 monthly production plan
 
-**Founder lock:** about **$10 per month** incremental cinematic production.  
-**Not authorized:** $25 or $50. Those figures below are evaluation only.  
+**Status:** historical. The live monthly lock is now **$50**. See [`CINEMATIC-MORNING-50-DOLLAR-MONTHLY-PLAN.md`](CINEMATIC-MORNING-50-DOLLAR-MONTHLY-PLAN.md).  
+**Original Founder lock:** about **$10 per month** incremental cinematic production.  
+**Original note:** $25 or $50 were evaluation only at the time of this plan. $50 is now the locked ceiling.  
 **January 6 actual December spend:** $4.96  
 **December remaining:** about $5.04. Remaining is not permission to spend.
 
@@ -88,15 +89,15 @@ Even at $50, local craft and the library remain the daily engine. Paying for eve
 | Kind | Treatment |
 |---|---|
 | Existing Autopilot, WordPress, OpenRouter account | Fixed operating tools. Not a cinematic generation allowance. |
-| New paid still | Incremental. Counts against the $10 month on the incurred date. |
-| New paid video | Incremental. Counts against the $10 month on the incurred date. |
+| New paid still | Incremental. Historically counted against the $10 month. Live ceiling is $50. |
+| New paid video | Incremental. Historically counted against the $10 month. Live ceiling is $50. |
 | Failed or rejected billed job | Incremental. Counts. |
 | Local recut, type, sound synthesis | No incremental API charge. |
 | TopView | Forbidden for mornings. |
 
 ## Hard controls
 
-- Monthly lock: $10.
+- Monthly lock: $10. **Historical. Superseded. Live ceiling is $50.**
 - Daily lock: none. The $8 figure was January 6 only.
 - Engine-wide billable authorization remains $0 unless a named campaign is separately approved.
 - January 6 further paid generation is closed.
