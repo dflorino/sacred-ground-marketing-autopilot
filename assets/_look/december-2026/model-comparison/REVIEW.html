@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Cinematic model comparison — December 26, 2026</title>
+  <style>
+    body { font-family: "Avenir Next", Helvetica, sans-serif; background: #120e0c; color: #f5ecd6; margin: 24px; }
+    h1, h2 { font-weight: 600; }
+    p { max-width: 920px; line-height: 1.45; }
+    .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 16px 0 32px; }
+    figure { margin: 0; background: #1c1714; padding: 10px; }
+    video { width: 100%; height: auto; background: #000; }
+    figcaption { font-size: 13px; margin-top: 8px; }
+    a { color: #eebf2a; }
+  </style>
+</head>
+<body>
+  <h1>Nine comparison takes</h1>
+  <p>Press Play on each video. Nothing autoplays. Experimental. Not for publish. Actual comparison spend $8.22 of the approved $8.25.</p>
+
+  <h2>CMP-A HUMAN — reflection moves independently</h2>
+  <div class="grid">
+    <figure>
+      <video controls preload="none" poster="frames/cmp-a-x-ai-grok-imagine-video-1.5-t58.jpg" src="videos/cmp-a-x-ai-grok-imagine-video-1.5.mp4"></video>
+      <figcaption>Grok Imagine 1.5 · $1.51 · 1088×1920<br><a href="videos/cmp-a-x-ai-grok-imagine-video-1.5.mp4">Open file</a></figcaption>
+    </figure>
+    <figure>
+      <video controls preload="none" poster="frames/cmp-a-x-ai-grok-imagine-video-1.5-lite-t58.jpg" src="videos/cmp-a-x-ai-grok-imagine-video-1.5-lite.mp4"></video>
+      <figcaption>Grok Imagine 1.5 Lite · $0.85 · 1072×1904<br><a href="videos/cmp-a-x-ai-grok-imagine-video-1.5-lite.mp4">Open file</a></figcaption>
+    </figure>
+    <figure>
+      <video controls preload="none" poster="frames/cmp-a-google-veo-3.1-lite-t58.jpg" src="videos/cmp-a-google-veo-3.1-lite.mp4"></video>
+      <figcaption>Veo 3.1 Lite · $0.30 · 1080×1920<br><a href="videos/cmp-a-google-veo-3.1-lite.mp4">Open file</a></figcaption>
+    </figure>
+  </div>
+
+  <h2>CMP-B OBJECT — selenite wand becomes a crystalline bird</h2>
+  <div class="grid">
+    <figure>
+      <video controls preload="none" poster="frames/cmp-b-x-ai-grok-imagine-video-1.5-t58.jpg" src="videos/cmp-b-x-ai-grok-imagine-video-1.5.mp4"></video>
+      <figcaption>Grok Imagine 1.5 · $1.51 · 1088×1920<br><a href="videos/cmp-b-x-ai-grok-imagine-video-1.5.mp4">Open file</a></figcaption>
+    </figure>
+    <figure>
+      <video controls preload="none" poster="frames/cmp-b-x-ai-grok-imagine-video-1.5-lite-t58.jpg" src="videos/cmp-b-x-ai-grok-imagine-video-1.5-lite.mp4"></video>
+      <figcaption>Grok Imagine 1.5 Lite · $0.85 · 1072×1904<br><a href="videos/cmp-b-x-ai-grok-imagine-video-1.5-lite.mp4">Open file</a></figcaption>
+    </figure>
+    <figure>
+      <video controls preload="none" poster="frames/cmp-b-google-veo-3.1-lite-t58.jpg" src="videos/cmp-b-google-veo-3.1-lite.mp4"></video>
+      <figcaption>Veo 3.1 Lite · $0.30 · 1080×1920<br><a href="videos/cmp-b-google-veo-3.1-lite.mp4">Open file</a></figcaption>
+    </figure>
+  </div>
+
+  <h2>CMP-C ENVIRONMENT — frost landscape comes alive</h2>
+  <div class="grid">
+    <figure>
+      <video controls preload="none" poster="frames/cmp-c-x-ai-grok-imagine-video-1.5-t58.jpg" src="videos/cmp-c-x-ai-grok-imagine-video-1.5.mp4"></video>
+      <figcaption>Grok Imagine 1.5 · $1.51 · 1088×1920<br><a href="videos/cmp-c-x-ai-grok-imagine-video-1.5.mp4">Open file</a></figcaption>
+    </figure>
+    <figure>
+      <video controls preload="none" poster="frames/cmp-c-x-ai-grok-imagine-video-1.5-lite-t58.jpg" src="videos/cmp-c-x-ai-grok-imagine-video-1.5-lite.mp4"></video>
+      <figcaption>Grok Imagine 1.5 Lite · $0.85 · 1072×1904<br><a href="videos/cmp-c-x-ai-grok-imagine-video-1.5-lite.mp4">Open file</a></figcaption>
+    </figure>
+    <figure>
+      <video controls preload="none" poster="frames/cmp-c-google-veo-3.1-lite-t58.jpg" src="videos/cmp-c-google-veo-3.1-lite.mp4"></video>
+      <figcaption>Veo 3.1 Lite · $0.30 · 1080×1920<br><a href="videos/cmp-c-google-veo-3.1-lite.mp4">Open file</a></figcaption>
+    </figure>
+  </div>
+  <script>
+    document.querySelectorAll("video").forEach(function (v) { v.pause(); v.autoplay = false; });
+  </script>
+</body>
+</html>

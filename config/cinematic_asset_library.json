@@ -912,6 +912,231 @@
       "local_path": "config/brand/sacred-ground-logo-circle-transparent.png",
       "media_kind": "brand",
       "original_source": "Sacred Ground brand asset"
+    },
+    {
+      "asset_id": "cmp-a-still",
+      "generation_provider": "openrouter",
+      "generation_model": "x-ai/grok-imagine-image-2.0",
+      "local_path": "assets/_look/december-2026/model-comparison/stills/cmp-a-still.png",
+      "media_kind": "still",
+      "resolution": "1584x2816",
+      "actual_generation_cost_usd": 0.08,
+      "approval_status": "experimental",
+      "associated_campaigns": [
+        "cinematic-model-comparison-2026-12"
+      ],
+      "character_identity": "cmp-a-woman",
+      "visual_mechanism": "independent-reflection",
+      "file_exists": true,
+      "notes": "CMP-A shared first-frame still. Comparison only. Not for publish.",
+      "reuse_requires_search_before_paid_generation": true
+    },
+    {
+      "asset_id": "cmp-b-still",
+      "generation_provider": "openrouter",
+      "generation_model": "x-ai/grok-imagine-image-2.0",
+      "local_path": "assets/_look/december-2026/model-comparison/stills/cmp-b-still.png",
+      "media_kind": "still",
+      "resolution": "1584x2816",
+      "actual_generation_cost_usd": 0.08,
+      "approval_status": "experimental",
+      "associated_campaigns": [
+        "cinematic-model-comparison-2026-12"
+      ],
+      "character_identity": null,
+      "visual_mechanism": "selenite-wand",
+      "file_exists": true,
+      "notes": "CMP-B shared first-frame still. Comparison only. Not for publish.",
+      "reuse_requires_search_before_paid_generation": true
+    },
+    {
+      "asset_id": "cmp-c-still",
+      "generation_provider": "openrouter",
+      "generation_model": "x-ai/grok-imagine-image-2.0",
+      "local_path": "assets/_look/december-2026/model-comparison/stills/cmp-c-still.png",
+      "media_kind": "still",
+      "resolution": "1584x2816",
+      "actual_generation_cost_usd": 0.08,
+      "approval_status": "experimental",
+      "associated_campaigns": [
+        "cinematic-model-comparison-2026-12"
+      ],
+      "character_identity": null,
+      "visual_mechanism": "frost-window",
+      "file_exists": true,
+      "notes": "CMP-C shared first-frame still. Comparison only. Not for publish.",
+      "reuse_requires_search_before_paid_generation": true
+    },
+    {
+      "asset_id": "cmp-a-grok-1.5",
+      "generation_provider": "openrouter",
+      "generation_model": "x-ai/grok-imagine-video-1.5",
+      "local_path": "assets/_look/december-2026/model-comparison/videos/cmp-a-x-ai-grok-imagine-video-1.5.mp4",
+      "media_kind": "video",
+      "resolution": "1088x1920",
+      "duration": 6.04,
+      "actual_generation_cost_usd": 1.51,
+      "approval_status": "experimental",
+      "associated_campaigns": [
+        "cinematic-model-comparison-2026-12"
+      ],
+      "visual_mechanism": "independent-reflection",
+      "file_exists": true,
+      "comparison_note": "usable_library",
+      "notes": "CMP-A comparison take. Silent. Not for publish. Preserve.",
+      "reuse_requires_search_before_paid_generation": true
+    },
+    {
+      "asset_id": "cmp-a-grok-1.5-lite",
+      "generation_provider": "openrouter",
+      "generation_model": "x-ai/grok-imagine-video-1.5-lite",
+      "local_path": "assets/_look/december-2026/model-comparison/videos/cmp-a-x-ai-grok-imagine-video-1.5-lite.mp4",
+      "media_kind": "video",
+      "resolution": "1072x1904",
+      "duration": 6.04,
+      "actual_generation_cost_usd": 0.85,
+      "approval_status": "experimental",
+      "associated_campaigns": [
+        "cinematic-model-comparison-2026-12"
+      ],
+      "visual_mechanism": "independent-reflection",
+      "file_exists": true,
+      "comparison_note": "creative_fail_prompt",
+      "notes": "CMP-A comparison take. Silent. Not for publish. Preserve.",
+      "reuse_requires_search_before_paid_generation": true
+    },
+    {
+      "asset_id": "cmp-a-veo-lite",
+      "generation_provider": "openrouter",
+      "generation_model": "google/veo-3.1-lite",
+      "local_path": "assets/_look/december-2026/model-comparison/videos/cmp-a-google-veo-3.1-lite.mp4",
+      "media_kind": "video",
+      "resolution": "1080x1920",
+      "duration": 6.0,
+      "actual_generation_cost_usd": 0.3,
+      "approval_status": "experimental",
+      "associated_campaigns": [
+        "cinematic-model-comparison-2026-12"
+      ],
+      "visual_mechanism": "independent-reflection",
+      "file_exists": true,
+      "comparison_note": "creative_fail_continuity",
+      "notes": "CMP-A comparison take. Silent. Not for publish. Preserve.",
+      "reuse_requires_search_before_paid_generation": true
+    },
+    {
+      "asset_id": "cmp-b-grok-1.5",
+      "generation_provider": "openrouter",
+      "generation_model": "x-ai/grok-imagine-video-1.5",
+      "local_path": "assets/_look/december-2026/model-comparison/videos/cmp-b-x-ai-grok-imagine-video-1.5.mp4",
+      "media_kind": "video",
+      "resolution": "1088x1920",
+      "duration": 6.04,
+      "actual_generation_cost_usd": 1.51,
+      "approval_status": "experimental",
+      "associated_campaigns": [
+        "cinematic-model-comparison-2026-12"
+      ],
+      "visual_mechanism": "crystal-bird",
+      "file_exists": true,
+      "comparison_note": "usable_library",
+      "notes": "CMP-B comparison take. Silent. Not for publish. Preserve.",
+      "reuse_requires_search_before_paid_generation": true
+    },
+    {
+      "asset_id": "cmp-b-grok-1.5-lite",
+      "generation_provider": "openrouter",
+      "generation_model": "x-ai/grok-imagine-video-1.5-lite",
+      "local_path": "assets/_look/december-2026/model-comparison/videos/cmp-b-x-ai-grok-imagine-video-1.5-lite.mp4",
+      "media_kind": "video",
+      "resolution": "1072x1904",
+      "duration": 6.04,
+      "actual_generation_cost_usd": 0.85,
+      "approval_status": "experimental",
+      "associated_campaigns": [
+        "cinematic-model-comparison-2026-12"
+      ],
+      "visual_mechanism": "crystal-bird",
+      "file_exists": true,
+      "comparison_note": "usable_partial",
+      "notes": "CMP-B comparison take. Silent. Not for publish. Preserve.",
+      "reuse_requires_search_before_paid_generation": true
+    },
+    {
+      "asset_id": "cmp-b-veo-lite",
+      "generation_provider": "openrouter",
+      "generation_model": "google/veo-3.1-lite",
+      "local_path": "assets/_look/december-2026/model-comparison/videos/cmp-b-google-veo-3.1-lite.mp4",
+      "media_kind": "video",
+      "resolution": "1080x1920",
+      "duration": 6.0,
+      "actual_generation_cost_usd": 0.3,
+      "approval_status": "experimental",
+      "associated_campaigns": [
+        "cinematic-model-comparison-2026-12"
+      ],
+      "visual_mechanism": "crystal-bird",
+      "file_exists": true,
+      "comparison_note": "creative_fail_form",
+      "notes": "CMP-B comparison take. Silent. Not for publish. Preserve.",
+      "reuse_requires_search_before_paid_generation": true
+    },
+    {
+      "asset_id": "cmp-c-grok-1.5",
+      "generation_provider": "openrouter",
+      "generation_model": "x-ai/grok-imagine-video-1.5",
+      "local_path": "assets/_look/december-2026/model-comparison/videos/cmp-c-x-ai-grok-imagine-video-1.5.mp4",
+      "media_kind": "video",
+      "resolution": "1088x1920",
+      "duration": 6.04,
+      "actual_generation_cost_usd": 1.51,
+      "approval_status": "experimental",
+      "associated_campaigns": [
+        "cinematic-model-comparison-2026-12"
+      ],
+      "visual_mechanism": "frost-landscape",
+      "file_exists": true,
+      "comparison_note": "usable_library",
+      "notes": "CMP-C comparison take. Silent. Not for publish. Preserve.",
+      "reuse_requires_search_before_paid_generation": true
+    },
+    {
+      "asset_id": "cmp-c-grok-1.5-lite",
+      "generation_provider": "openrouter",
+      "generation_model": "x-ai/grok-imagine-video-1.5-lite",
+      "local_path": "assets/_look/december-2026/model-comparison/videos/cmp-c-x-ai-grok-imagine-video-1.5-lite.mp4",
+      "media_kind": "video",
+      "resolution": "1072x1904",
+      "duration": 6.04,
+      "actual_generation_cost_usd": 0.85,
+      "approval_status": "experimental",
+      "associated_campaigns": [
+        "cinematic-model-comparison-2026-12"
+      ],
+      "visual_mechanism": "frost-landscape",
+      "file_exists": true,
+      "comparison_note": "usable_partial",
+      "notes": "CMP-C comparison take. Silent. Not for publish. Preserve.",
+      "reuse_requires_search_before_paid_generation": true
+    },
+    {
+      "asset_id": "cmp-c-veo-lite",
+      "generation_provider": "openrouter",
+      "generation_model": "google/veo-3.1-lite",
+      "local_path": "assets/_look/december-2026/model-comparison/videos/cmp-c-google-veo-3.1-lite.mp4",
+      "media_kind": "video",
+      "resolution": "1080x1920",
+      "duration": 6.0,
+      "actual_generation_cost_usd": 0.3,
+      "approval_status": "experimental",
+      "associated_campaigns": [
+        "cinematic-model-comparison-2026-12"
+      ],
+      "visual_mechanism": "frost-landscape",
+      "file_exists": true,
+      "comparison_note": "usable_partial",
+      "notes": "CMP-C comparison take. Silent. Not for publish. Preserve.",
+      "reuse_requires_search_before_paid_generation": true
     }
   ]
 }

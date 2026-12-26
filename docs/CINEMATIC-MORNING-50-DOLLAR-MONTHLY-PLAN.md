@@ -136,7 +136,7 @@ Proposed, not locked:
 
 This 30-campaign proposal leaves $14.65 under the $50 ceiling. January 2027 has 31 days. The extra day is assigned after the comparison: local finish, or the cheapest model that cleared that concept. February 2027 has 28 days. The ceiling does not rise or fall with the day count. The mix does.
 
-The comparison itself is a named spend. Primary matrix $8.25. Maximum combined $16.50 including one retry per failed take. Not authorized until the Founder approves those tests.
+The comparison itself is a named spend. Founder December 26, 2026, 4:46 PM CT approved the initial matrix at **$8.25**, including three planning stills. Actual comparison spend is **$8.22**. The retry allowance is not approved. Results: [`CINEMATIC-MODEL-COMPARISON-RESULTS.md`](CINEMATIC-MODEL-COMPARISON-RESULTS.md).
 
 ## Earlier locked $50 mix, superseded as the operating proposal
 
@@ -206,7 +206,7 @@ A cheap morning that nobody finishes is not a saving. An expensive morning that 
 The $50 ceiling is locked. These are still closed:
 
 1. Billable generation for any named morning, until that campaign and its budget are approved.
-2. The named three-model comparison: CMP-A HUMAN, CMP-B OBJECT, CMP-C AIR, maximum combined $16.50.
+2. Paid retries of the three-model comparison. The initial $8.25 matrix is approved.
 3. Reading the Grok weekly Usage pool and testing a subscription export path.
 4. Schedule or publish of any experimental cinematic morning.
 5. Further January 6 generation.

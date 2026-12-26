@@ -20,6 +20,7 @@ from marketing.paths import ROOT
 from .cost import (
     SpendBlocked,
     authorize_billable_request,
+    finalize_job,
     preview_billable_request,
     record_spend,
 )
@@ -408,6 +409,15 @@ class OpenRouterVideoProvider:
                 if not dest:
                     raise ValueError("output_path_required")
                 download_video(str(urls[0]), dest, key)
+                usage = status.get("usage") or {}
+                actual = usage.get("cost")
+                if actual is None:
+                    actual = status.get("cost")
+                finalize_job(
+                    job_id,
+                    status="completed",
+                    actual_cost_usd=float(actual) if actual is not None else estimated,
+                )
                 return {
                     "ok": True,
                     "provider": self.name,
@@ -417,9 +427,19 @@ class OpenRouterVideoProvider:
                     "preview": preview,
                     "output_path": dest,
                     "estimated_cost_usd": estimated,
+                    "actual_cost_usd": float(actual) if actual is not None else estimated,
+                    "usage": usage,
                 }
             if state in ("failed", "cancelled", "expired"):
+                usage = status.get("usage") or {}
+                actual = usage.get("cost")
+                finalize_job(
+                    job_id,
+                    status="failed_billed" if actual else "failed",
+                    actual_cost_usd=float(actual) if actual is not None else estimated,
+                )
                 raise RuntimeError(f"video_{state}:{status.get('error') or job_id}")
+        finalize_job(job_id, status="failed", actual_cost_usd=estimated)
         raise TimeoutError(f"video_timeout:{job_id}")
 
 

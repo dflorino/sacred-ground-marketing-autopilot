@@ -209,6 +209,30 @@ def record_spend(
     return camp
 
 
+def finalize_job(
+    job_id: str,
+    *,
+    status: str,
+    actual_cost_usd: Optional[float] = None,
+) -> Dict[str, Any]:
+    ledger = load_ledger()
+    for job in ledger.get("jobs") or []:
+        if str(job.get("job_id") or "") != str(job_id):
+            continue
+        old = _job_billed_usd(job) if job.get("status") in BILLED_STATUSES else 0.0
+        if actual_cost_usd is not None:
+            job["actual_cost_usd"] = float(actual_cost_usd)
+        job["status"] = status
+        new = _job_billed_usd(job) if status in BILLED_STATUSES else 0.0
+        camp = ledger.setdefault("campaigns", {}).setdefault(
+            job.get("campaign") or "", {"spent_usd": 0.0, "attempts": 0}
+        )
+        camp["spent_usd"] = round(float(camp.get("spent_usd") or 0) + (new - old), 4)
+        save_ledger(ledger)
+        return job
+    raise KeyError(f"unknown_job:{job_id}")
+
+
 def preview_billable_request(
     *,
     campaign: str,

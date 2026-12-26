@@ -25,7 +25,7 @@
   "exclusive_video_model": null,
   "model_aware_selection": true,
   "model_comparison_required_before_permanent_allocation": true,
-  "max_cost_per_comparison_usd": 16.5,
+  "max_cost_per_comparison_usd": 8.25,
   "veo_price_per_second_usd": 0.2,
   "veo_price_verified": true,
   "veo_resolution": "1080p",

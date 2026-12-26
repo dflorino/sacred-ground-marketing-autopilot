@@ -234,7 +234,8 @@ class CinematicMorningEngineTests(unittest.TestCase):
         status = comparison_status()
         self.assertIsNone(status["exclusive_video_model"])
         self.assertFalse(status["permanent_allocation_locked"])
-        self.assertFalse(status["comparison_authorized"])
+        self.assertTrue(status["comparison_authorized"])
+        self.assertEqual(status["comparison_max_combined_usd"], 8.25)
         self.assertEqual(month_day_count(2027, 1), 31)
         self.assertEqual(month_day_count(2027, 2), 28)
         rec = recommend_model("human_character_continuity")
@@ -245,11 +246,11 @@ class CinematicMorningEngineTests(unittest.TestCase):
         self.assertGreaterEqual(cost["revision_reserve_usd"], 10.0)
         camp = campaign_authorization("cinematic-model-comparison-2026-12")
         self.assertEqual(camp["kind"], "model_comparison")
-        self.assertFalse(camp["founder_spend_approved"])
-        self.assertEqual(camp["authorized_usd"], 0)
+        self.assertTrue(camp["founder_spend_approved"])
+        self.assertEqual(camp["authorized_usd"], 8.25)
         packet = preproduction_ready("cinematic-model-comparison-2026-12")
         self.assertTrue(packet["ready"])
-        blocked = preview_billable_request(
+        preview = preview_billable_request(
             campaign="cinematic-model-comparison-2026-12",
             shot="CMP-A",
             provider="grok_imagine_1_5",
@@ -258,7 +259,18 @@ class CinematicMorningEngineTests(unittest.TestCase):
             resolution="1080p",
             estimated_cost_usd=1.51,
         )
-        self.assertFalse(blocked["authorized"])
+        self.assertFalse(preview["authorized"])
+        self.assertLessEqual(preview["authorized_total_usd"], 8.25)
+        over = preview_billable_request(
+            campaign="cinematic-model-comparison-2026-12",
+            shot="CMP-A-retry",
+            provider="grok_imagine_1_5",
+            model="x-ai/grok-imagine-video-1.5",
+            duration_s=6,
+            resolution="1080p",
+            estimated_cost_usd=8.26,
+        )
+        self.assertFalse(over["authorized"])
         grok = get_provider("x-ai/grok-imagine-video-1.5")
         lite = get_provider("grok_lite")
         veo_lite = get_provider("veo_lite")
@@ -271,7 +283,7 @@ class CinematicMorningEngineTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             lite.build_payload({"duration": 6, "last_frame_path": "missing.jpg", "prompt": "x"})
         with self.assertRaises(SpendBlocked):
-            grok.submit({"campaign": "cinematic-model-comparison-2026-12", "shot": "CMP-A", "duration": 6})
+            grok.submit({"campaign": "jan6", "shot": "CMP-A", "duration": 6})
         self.assertEqual(limits["max_daily_expenditure_usd"], 0)
         self.assertEqual(limits["january_6_experimental_cap_usd"], 8)
         self.assertFalse(limits["carry_unused_monthly_funds"])
@@ -279,8 +291,8 @@ class CinematicMorningEngineTests(unittest.TestCase):
         when = datetime(2026, 12, 26, 13, 0, tzinfo=ZoneInfo("America/Chicago"))
         january = datetime(2027, 1, 6, 9, 0, tzinfo=ZoneInfo("America/Chicago"))
         if os.path.isfile(os.path.join("data", "cinematic", "spend-ledger.json")):
-            self.assertAlmostEqual(monthly_spent_usd(when), 6.56, places=2)
-            self.assertAlmostEqual(remaining_monthly_usd(when), 43.44, places=2)
+            self.assertAlmostEqual(monthly_spent_usd(when), 14.78, places=2)
+            self.assertAlmostEqual(remaining_monthly_usd(when), 35.22, places=2)
             self.assertAlmostEqual(monthly_spent_usd(january), 0.0, places=2)
             self.assertAlmostEqual(remaining_monthly_usd(january), 50.0, places=2)
         blocked = preview_billable_request(

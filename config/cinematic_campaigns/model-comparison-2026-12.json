@@ -1,36 +1,56 @@
 {
   "campaign_id": "cinematic-model-comparison-2026-12",
   "kind": "model_comparison",
-  "status": "awaiting_founder_approval",
+  "status": "initial_matrix_complete",
   "experimental": true,
   "founder_approved": false,
   "spend": {
-    "founder_spend_approved": false,
+    "founder_spend_approved": true,
     "further_generation_authorized": false,
-    "authorized_usd": 0,
+    "authorized_usd": 8.25,
+    "spent_usd_actual": 8.22,
     "primary_matrix_usd": 8.25,
-    "max_combined_usd": 16.5,
+    "max_combined_usd": 8.25,
+    "retry_allowance_usd": 0,
     "max_cost_per_video_usd": 1.6,
     "max_cost_per_shot_usd": 1.6,
-    "max_generation_attempts": 0,
-    "max_concurrent_billable_jobs": 0,
+    "max_cost_per_image_usd": 0.25,
+    "max_generation_attempts": 12,
+    "max_concurrent_billable_jobs": 1,
     "resolution": "1080p",
     "duration_s": 6,
     "generate_audio": false,
-    "note": "Named tests CMP-A HUMAN, CMP-B OBJECT, CMP-C AIR. No generation until Founder approves these tests and the $16.50 maximum combined cost."
+    "note": "Founder Dec 26 2026 4:46pm CT approved the initial three-model comparison matrix at $8.25 including three planning stills. Actual spend $8.22. Retry allowance is not approved. Further generation is closed. Not publish approval. December expense."
   },
-  "tests": ["CMP-A HUMAN", "CMP-B OBJECT", "CMP-C AIR"],
+  "tests": ["CMP-A HUMAN", "CMP-B OBJECT", "CMP-C ENVIRONMENT"],
   "models": [
     "x-ai/grok-imagine-video-1.5",
     "x-ai/grok-imagine-video-1.5-lite",
     "google/veo-3.1-lite"
   ],
+  "briefs": {
+    "CMP-A": {
+      "name": "HUMAN",
+      "still_prompt": "Vertical 9:16 cinematic photograph. A sophisticated adult woman stands in a dim jewel-lit interior beside a tall antique mirror. She faces camera, calm, photographic skin, dark hair, charcoal silk blouse, one small gold earring. In the mirror her reflection is clearly visible and is the exact same woman: identical face, clothing, and lighting. The reflection looks toward her. No second person in the room. No text, no letters, no logo, no extra jewelry.",
+      "motion_prompt": "The woman remains physically still. Her reflection in the mirror moves independently: the reflection turns her head, lifts a hand, and looks in a different direction, while remaining the identical woman with completely consistent facial features, clothing, and lighting. One continuous shot. No cuts. No morphing into a different person. Silent. No text."
+    },
+    "CMP-B": {
+      "name": "OBJECT",
+      "still_prompt": "Vertical 9:16 macro cinematic photograph. A single selenite wand rests on dark walnut, catching cool window light. Translucent fibrous crystal, photographic detail, jewel highlights. No hands, no bird yet, no text, no letters, no logo.",
+      "motion_prompt": "The selenite wand transforms into a beautifully formed crystalline bird made of the same selenite light. The bird takes flight, wings catching jewel color, then rises through the frame. One continuous physically impossible transformation. No hands. Silent. No text."
+    },
+    "CMP-C": {
+      "name": "ENVIRONMENT",
+      "still_prompt": "Vertical 9:16 photograph of a tall old window at winter dusk. Clear glass, dark wood frame, faint first frost at the corners. Quiet dark interior. No storefront, no shop sign, no letters, no people, no logo.",
+      "motion_prompt": "Frost spreads across the window, forming an intricate miniature winter landscape: tiny trees, a frozen path, distant hills, all made of frost. Then the frost landscape comes alive: snow drifts, tiny lights appear in the trees, the path gleams. One continuous shot. Silent. No text. No invented storefront."
+    }
+  },
   "preproduction": {
-    "creative_concept": "Controlled three-model comparison. Same still, same motion, three technologies. Not a publishable morning.",
-    "storyboard": "CMP-A HUMAN: one woman looks to camera, blinks once, holds. CMP-B OBJECT: selenite wand lifts, turns once, settles. CMP-C AIR: winter air and frost move across glass at door 160. Each brief is 6 seconds, silent, 9:16.",
-    "character_references": "CMP-A uses one locked master still of one woman. No January 6 galaxy-eye woman. No second face. CMP-B and CMP-C have no person.",
-    "visual_continuity": "Each brief keeps one shared first frame across all three models. CMP-A identity may not change. CMP-C storefront, if used, is media 21718 only.",
-    "motion_instructions": "Same motion prompt per brief. First-frame image-to-video for all three models. No cuts. Silent. Models must not invent Sacred Ground lettering.",
+    "creative_concept": "Controlled three-model comparison of cinematic storytelling, impossible transformation, photographic realism, character continuity, and creative sophistication. Not a publishable morning.",
+    "storyboard": "CMP-A HUMAN: a sophisticated woman's reflection moves independently while remaining the same woman. CMP-B OBJECT: a selenite wand transforms into a crystalline bird that takes flight. CMP-C ENVIRONMENT: frost spreads across a window, forms a miniature winter landscape, then comes alive. Each brief is 6 seconds, silent, 9:16. Same still and same motion prompt across all three models.",
+    "character_references": "CMP-A uses one locked master still of one sophisticated woman and her matching reflection. No January 6 galaxy-eye woman. No second person. CMP-B and CMP-C have no person.",
+    "visual_continuity": "Each brief keeps one shared first frame across all three models. CMP-A identity may not change. CMP-C does not show the storefront.",
+    "motion_instructions": "Same motion prompt per brief. First-frame image-to-video for all three models. No cuts. Silent. Models must not invent Sacred Ground lettering. No automatic retries.",
     "typography_treatment": "No on-model lettering. Comparison copies stay untitled. Type is not part of this test.",
     "sound_direction": "Silent. No music, dialogue, or effects.",
     "character_continuity": true,
@@ -38,6 +58,6 @@
     "accurate_business_information": true,
     "professional_execution": true,
     "paid_creative_score": 95,
-    "paid_creative_score_note": "Internal screen of the comparison design. Not Founder approval and not permission to generate."
+    "paid_creative_score_note": "Internal screen of the comparison design. Not Founder approval of the takes and not permission to publish."
   }
 }

@@ -1,14 +1,18 @@
-# Cinematic model comparison request
+# Cinematic model comparison
 
-**Status:** awaiting Founder approval. No generation submitted.  
-**Spend so far:** $0.  
-**Date:** December 26, 2026.
+**Status:** nine initial takes complete. Retry allowance not approved. Further generation closed.  
+**Approved maximum:** **$8.25**, including three planning stills.  
+**Actual spend:** **$8.22**.  
+**Date:** December 26, 2026, 4:46 PM CT.  
+Results: [`CINEMATIC-MODEL-COMPARISON-RESULTS.md`](CINEMATIC-MODEL-COMPARISON-RESULTS.md).
 
-Approve the named tests and the maximum combined cost before any still or video is generated.
+Founder: approve the $8.25 initial comparison, not the $16.50 maximum. See the nine results before spending money on retries. A failed generation is valuable information about a model's capabilities.
 
-## What will be compared
+Nothing is to be scheduled or published.
 
-Three models, three briefs, one shared still per brief.
+## What is compared
+
+Three models, three ambitious briefs, one shared still per brief.
 
 | Model | ID | Planning 6s 1080p |
 |---|---|---|
@@ -26,68 +30,43 @@ Common requirements:
 - same motion prompt
 - no January 6 remake
 - no tarot Death
-- storefront only as media 21718 if the store appears
+- no automatic retries
 - local type after the takes; models must not invent Sacred Ground lettering
 
-Grok Lite accepts a first frame only. The comparison therefore uses first-frame image-to-video for all three models.
+Grok Lite accepts a first frame only. The comparison uses first-frame image-to-video for all three models.
 
 ## Named tests
 
 ### CMP-A HUMAN
 
-Photographic realism and character continuity.
-
-One woman, same face, photographic light. She looks toward camera, blinks once, and holds. No galaxy. No second face. Shared master still locked before any video.
-
-This is the human-subject test. It is not January 6 and not a publishable morning.
+A sophisticated woman's reflection moves independently of her physical body while maintaining completely consistent facial features, clothing and lighting.
 
 ### CMP-B OBJECT
 
-Object animation and impossible-object motion.
+A selenite wand transforms into a beautifully formed crystalline bird that takes flight.
 
-A selenite wand on dark wood lifts, turns once, and settles. No hands. No Death card. Shared still.
+### CMP-C ENVIRONMENT
 
-This is the crystal / object test.
+Frost spreads across a window, forming an intricate miniature winter landscape that subsequently comes alive.
 
-### CMP-C AIR
-
-Environmental and atmospheric movement.
-
-Winter air and frost move across glass at door 160. The locked storefront stays media 21718. No invented facade. Shared still or the locked storefront photograph if it can serve as the first frame without a new paid still.
-
-This is the atmosphere test.
+These tests evaluate cinematic storytelling, physically impossible transformations, photographic realism, character continuity and creative sophistication. They may also yield reusable cinematic assets.
 
 ## Cost
 
-Planning still: $0.09.  
-CMP-C may use the locked storefront and skip a still.
-
 | Item | Planning cost |
 |---|---|
-| 3 stills, CMP-A / CMP-B / optional CMP-C | $0.27 |
-| CMP-A × 3 models | $1.51 + $0.85 + $0.30 = $2.66 |
+| 3 stills | $0.27 |
+| CMP-A × 3 models | $2.66 |
 | CMP-B × 3 models | $2.66 |
 | CMP-C × 3 models | $2.66 |
-| **Primary matrix** | **$8.25** |
+| **Approved maximum** | **$8.25** |
 
-Maximum combined cost, including one retry for each failed video and up to 3 replacement stills: **$16.50**.
-
-No automatic retry. A rejected take still counts. Tests produced in December are December expenses. December cinematic spend is already $6.56. Remaining December room is $43.44. Remaining is not permission to spend.
-
-$16.50 fits under the $50 December ceiling. It is still unauthorized until you approve these named tests and this maximum.
+The earlier $16.50 retry maximum is not approved. A failed take still counts. Tests produced in December are December expenses. Unused monthly funds do not roll over.
 
 ## After the takes exist
 
-You will see all nine videos side by side, with the actual billed cost of each generation.
+Present the nine videos side by side, with direct video files, individual generation costs, and honest creative assessments.
 
-Each take will be judged on visual quality, character consistency, motion accuracy, resolution, cinematic sophistication, and prompt adherence.
+Preserve usable footage in the cinematic asset library.
 
-The least expensive model that clears the standard for that brief becomes the candidate for that class of morning. Permanent 15 / 10 / 5 allocation waits for those results.
-
-## Approval needed
-
-1. CMP-A HUMAN, CMP-B OBJECT, CMP-C AIR
-2. Maximum combined cost **$16.50**, primary matrix **$8.25**
-3. December expense month if generated now
-
-Until that yes: no stills, no videos, no retries.
+Where a generation fails, explain the failure before recommending another paid attempt.

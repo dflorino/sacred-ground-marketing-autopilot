@@ -46,7 +46,10 @@ Evaluate:
 
 The named tests and maximum combined cost must be approved before any comparison generation.
 
-Comparison packet: [`CINEMATIC-MODEL-COMPARISON-REQUEST.md`](CINEMATIC-MODEL-COMPARISON-REQUEST.md).
+Founder December 26, 2026, 4:46 PM CT approved the initial matrix at **$8.25**, including three planning stills. The retry allowance is not approved. The nine takes exist. Actual comparison spend is **$8.22**. Permanent allocation stays unlocked until the Founder judges the moving pictures.
+
+Comparison packet: [`CINEMATIC-MODEL-COMPARISON-REQUEST.md`](CINEMATIC-MODEL-COMPARISON-REQUEST.md).  
+Results: [`CINEMATIC-MODEL-COMPARISON-RESULTS.md`](CINEMATIC-MODEL-COMPARISON-RESULTS.md).
 
 ## Proposed monthly allocation, not locked
 
@@ -67,15 +70,15 @@ Maintain the strict **$50** monthly ceiling, including stills, video generation,
 
 | Model | 6s 1080p planning cost | Quality status |
 |---|---|---|
-| `x-ai/grok-imagine-video-1.5` | $1.51 observed; $0.25/s + $0.01 image | Used for January 6 v4. Native 1080p. |
-| `x-ai/grok-imagine-video-1.5-lite` | $0.85 list; $0.14/s + $0.01 image | Untested. Catalog says 1080p is 720p upscaled. |
-| `google/veo-3.1-lite` | $0.30 list silent; $0.05/s | Untested. Native 1080×1920 listed. SynthID. |
+| `x-ai/grok-imagine-video-1.5` | $1.51 observed; $0.25/s + $0.01 image | Comparison takes billed $1.51. Actual files 1088×1920. |
+| `x-ai/grok-imagine-video-1.5-lite` | $0.85 list; $0.14/s + $0.01 image | Comparison takes billed $0.85. Actual files 1072×1904. |
+| `google/veo-3.1-lite` | $0.30 list silent; $0.05/s | Comparison takes billed $0.30. Actual files 1080×1920. |
 
 A list price is not a production allocation.
 
 ## Still closed
 
-- Comparison generation, until the named tests and maximum combined cost are approved
+- Paid retries of the comparison, until separately approved
 - Permanent 15 / 10 / 5 allocation
 - Billable generation for a named morning, until that campaign and budget are approved
 - Publication without Founder approval
