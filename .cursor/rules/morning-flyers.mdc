@@ -5,6 +5,8 @@ alwaysApply: true
 
 # Morning flyers (today + tomorrow @ 9am CT)
 
+**Check first:** `docs/CHECK-THIS-BEFORE-BUILDING-SM-CAMPAIGNS.md` (Founder Dec 26, 2026). That is the current morning creative standard. Do not build a morning campaign until that document has been read.
+
 When a morning plate shows the store, use media **21718** only (`storefront-lock.mdc`).
 
 Date-keyed finished flyers in `config/morning_flyers.json` are the **main** morning look.

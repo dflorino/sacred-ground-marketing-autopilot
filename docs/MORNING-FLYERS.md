@@ -1,5 +1,7 @@
 # Morning flyers (readable equal schedule — vary the art)
 
+**Check first:** [`CHECK-THIS-BEFORE-BUILDING-SM-CAMPAIGNS.md`](CHECK-THIS-BEFORE-BUILDING-SM-CAMPAIGNS.md) (Founder Dec 26, 2026). Read that document before building a morning campaign.
+
 Date-keyed finished flyers power the morning Autopilot post (9:00 AM CT → **today’s full day**, then **tomorrow**). Prefer today’s date-key flyer when today has events. Config: `config/morning_flyers.json`.
 
 ## Hard creative ban — generic mystic AI template (Founder Aug 14, 2026 ~1:35pm CT)

@@ -5,3 +5,5 @@ The binding development rules for this repository live in AGENTS.md (source of t
 @AGENTS.md
 
 Also read every file in `.cursor/rules/` — they are project rules and apply to all agents, not only Cursor.
+
+Before building any Sacred Ground social media campaign, read [`docs/CHECK-THIS-BEFORE-BUILDING-SM-CAMPAIGNS.md`](docs/CHECK-THIS-BEFORE-BUILDING-SM-CAMPAIGNS.md).
