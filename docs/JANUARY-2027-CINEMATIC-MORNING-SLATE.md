@@ -14,6 +14,8 @@ After a campaign and its budget are approved, production steps inside that scope
 
 Animated flyers, Ken Burns zooms, and cheap filler motion are not the method.
 
+Grok Imagine Video 1.5 is not the exclusive model. January model assignment waits for the approved three-model comparison. The max costs below remain campaign ceilings, not a lock to one video model.
+
 ## Proposed January maximums
 
 | Kind | Days | Max each | Max total |

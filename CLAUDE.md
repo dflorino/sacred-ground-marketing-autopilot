@@ -16,4 +16,6 @@ Before any paid image or video generation, also read [`docs/CHECK-THIS-BEFORE-PR
 
 Before accepting cinematic shots or designing commercial sound, also read [`docs/CHECK-THIS-BEFORE-JANUARY-6-CONTINUITY-AND-SOUND.md`](docs/CHECK-THIS-BEFORE-JANUARY-6-CONTINUITY-AND-SOUND.md).
 
+Before choosing a cinematic morning video model, also read [`docs/CHECK-THIS-BEFORE-CINEMATIC-MODEL-SELECTION.md`](docs/CHECK-THIS-BEFORE-CINEMATIC-MODEL-SELECTION.md). Grok Imagine Video 1.5 is not the exclusive model.
+
 The cinematic morning monthly ceiling is locked at **$50**. $50 is a ceiling, not a spending target. The earlier $10 monthly figure is retired. January 2027 is the first full cinematic production and performance evaluation month. The operating plan is [`docs/CINEMATIC-MORNING-50-DOLLAR-MONTHLY-PLAN.md`](docs/CINEMATIC-MORNING-50-DOLLAR-MONTHLY-PLAN.md). The monthly expectations are [`docs/CHECK-THIS-BEFORE-CINEMATIC-MORNING-MONTHLY-EXPECTATIONS.md`](docs/CHECK-THIS-BEFORE-CINEMATIC-MORNING-MONTHLY-EXPECTATIONS.md). The January slate is [`docs/JANUARY-2027-CINEMATIC-MORNING-SLATE.md`](docs/JANUARY-2027-CINEMATIC-MORNING-SLATE.md).

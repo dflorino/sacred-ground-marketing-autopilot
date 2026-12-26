@@ -36,7 +36,8 @@ Google’s Gemini API page on this date says Veo 3.1 Preview was shut down there
 | `heygen/heygen-video-1` | $0.075/s at 1080p | 5s | $0.375 | $0.75 | Yes | Yes | First frame only | Untested for cinematic character work. |
 | `runway/gen-4.5` | $0.12/s at 720p | 2s | $0.60 | $1.20 | Yes, 720×1280 | 720p only | First frame only | Not native 1080. |
 | `runway/aleph-2` | $0.28/s, $0.56 minimum | edit model | n/a | n/a | Yes | edit | Yes | Edit tool, not a cheap generator. |
-| `x-ai/grok-imagine-video-1.5` | $0.25/s at 1080p | 1s | $1.25 | $2.50 | Yes | Yes | Yes | More expensive than Veo 3.1 silent. |
+| `x-ai/grok-imagine-video-1.5` | $0.25/s at 1080p | 1s | $1.25 | $2.50 | Yes | Yes | Yes | More expensive than Veo 3.1 silent. Not the exclusive morning model. |
+| `x-ai/grok-imagine-video-1.5-lite` | $0.14/s at listed 1080p + $0.01 image | 1s | $0.71 | $1.41 | Yes | Catalog says 720p upscaled | First frame only | Untested. Do not adopt from price alone. |
 | `bytedance/seedance-2.6-flash` | $4.20 / M 1080p tokens | 4s | ~$1.02 at 1080×1920 | ~$2.04 | Yes | Yes | Yes | Token math, not cheaper than Veo Lite. |
 | `bytedance/seedance-2.5` | $11.70 / M 1080p tokens | 4s | ~$2.84 | ~$5.69 | Yes | Yes | Yes | Too expensive for a $10 month. |
 | `tbc/mischief-2` | $0.02/s at 768p | 5s | $0.10 | $0.20 | Yes | 768p | Yes | Listed cheap. Quality unknown. Do not adopt from price alone. |

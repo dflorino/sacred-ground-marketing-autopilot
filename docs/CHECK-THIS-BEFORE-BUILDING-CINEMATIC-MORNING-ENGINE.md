@@ -14,6 +14,8 @@ Before any paid image or video generation, also read [`CHECK-THIS-BEFORE-PREMIUM
 
 Before accepting cinematic shots or designing commercial sound, also read [`CHECK-THIS-BEFORE-JANUARY-6-CONTINUITY-AND-SOUND.md`](CHECK-THIS-BEFORE-JANUARY-6-CONTINUITY-AND-SOUND.md).
 
+Before choosing a cinematic morning video model, also read [`CHECK-THIS-BEFORE-CINEMATIC-MODEL-SELECTION.md`](CHECK-THIS-BEFORE-CINEMATIC-MODEL-SELECTION.md). Grok Imagine Video 1.5 is not the exclusive model.
+
 ---
 
 # SACRED GROUND

@@ -12,14 +12,14 @@ from datetime import datetime
 from typing import Any, Dict, Optional
 from zoneinfo import ZoneInfo
 
-from marketing.paths import CONFIG_DIR, ROOT
+from marketing.paths import ROOT
 
+from .campaign_files import campaign_json_path, load_campaign
 from .preproduction import preproduction_ready
 from .profiles import engine_config
 
 CHICAGO = ZoneInfo("America/Chicago")
 LEDGER_PATH = os.path.join(ROOT, "data", "cinematic", "spend-ledger.json")
-CAMPAIGN_DIR = os.path.join(CONFIG_DIR, "cinematic_campaigns")
 
 
 class SpendBlocked(RuntimeError):
@@ -34,6 +34,7 @@ def spend_limits() -> Dict[str, Any]:
         "max_cost_per_video_usd": float(cfg.get("max_cost_per_video_usd") or 0),
         "max_cost_per_shot_usd": float(cfg.get("max_cost_per_shot_usd") or 0),
         "max_cost_per_campaign_usd": float(cfg.get("max_cost_per_campaign_usd") or 0),
+        "max_cost_per_comparison_usd": float(cfg.get("max_cost_per_comparison_usd") or 0),
         "max_daily_expenditure_usd": float(cfg.get("max_daily_expenditure_usd") or 0),
         "max_monthly_expenditure_usd": float(cfg.get("max_monthly_expenditure_usd") or 0),
         "january_6_experimental_cap_usd": float(cfg.get("january_6_experimental_cap_usd") or 0),
@@ -48,6 +49,8 @@ def spend_limits() -> Dict[str, Any]:
         "veo_price_per_second_usd": cfg.get("veo_price_per_second_usd"),
         "veo_price_verified": bool(cfg.get("veo_price_verified")),
         "video_model": cfg.get("video_model"),
+        "exclusive_video_model": cfg.get("exclusive_video_model"),
+        "model_aware_selection": bool(cfg.get("model_aware_selection")),
         "creative_score_threshold": int(cfg.get("creative_score_threshold") or 85),
         "paid_cinematic_score_threshold": int(cfg.get("paid_cinematic_score_threshold") or 95),
         "paid_preproduction_required": bool(cfg.get("paid_preproduction_required", True)),
@@ -55,19 +58,13 @@ def spend_limits() -> Dict[str, Any]:
 
 
 def _campaign_file(campaign: str) -> Optional[str]:
-    if not campaign:
-        return None
-    date = campaign.replace("cinematic-morning-", "")
-    path = os.path.join(CAMPAIGN_DIR, f"{date}.json")
-    if os.path.isfile(path):
-        return path
-    return None
+    return campaign_json_path(campaign)
 
 
 def campaign_authorization(campaign: str) -> Dict[str, Any]:
-    path = _campaign_file(campaign)
     empty = {
         "campaign": campaign,
+        "kind": None,
         "authorized_usd": 0.0,
         "max_cost_per_video_usd": 0.0,
         "max_cost_per_shot_usd": 0.0,
@@ -75,13 +72,13 @@ def campaign_authorization(campaign: str) -> Dict[str, Any]:
         "max_concurrent_billable_jobs": 0,
         "founder_spend_approved": False,
     }
-    if not path:
+    data = load_campaign(campaign)
+    if not data:
         return empty
-    with open(path, encoding="utf-8") as fh:
-        data = json.load(fh)
     spend = data.get("spend") or {}
     return {
         "campaign": data.get("campaign_id") or campaign,
+        "kind": data.get("kind"),
         "authorized_usd": float(spend.get("authorized_usd") or 0),
         "max_cost_per_video_usd": float(spend.get("max_cost_per_video_usd") or 0),
         "max_cost_per_shot_usd": float(spend.get("max_cost_per_shot_usd") or 0),
@@ -229,9 +226,13 @@ def preview_billable_request(
     monthly_cap = float(limits["max_monthly_expenditure_usd"] or 0)
     camp_auth = float(camp.get("authorized_usd") or 0)
     campaign_cap = float(limits.get("max_cost_per_campaign_usd") or 0)
+    comparison_cap = float(limits.get("max_cost_per_comparison_usd") or 0)
     if camp.get("founder_spend_approved"):
         authorized_total = camp_auth
-        if campaign_cap > 0:
+        if camp.get("kind") == "model_comparison":
+            if comparison_cap > 0:
+                authorized_total = min(authorized_total, comparison_cap) if authorized_total > 0 else comparison_cap
+        elif campaign_cap > 0:
             authorized_total = min(authorized_total, campaign_cap) if authorized_total > 0 else campaign_cap
     else:
         authorized_total = engine_auth
@@ -333,7 +334,7 @@ def monthly_cost_scenarios() -> Dict[str, Any]:
         "kling_available": False,
         "veo_price_verified": bool(limits.get("veo_price_verified")),
         "veo_price_per_second_usd": veo,
-        "note": "Kling 3.0 is not in the live OpenRouter video catalog. Veo 3.1 silent 1080p is $0.20/s when verified.",
+        "note": "No exclusive cinematic morning video model. Permanent allocations wait for the approved three-model comparison. Kling 3.0 is not in the live OpenRouter video catalog.",
         "scenarios": [
             {"name": "one_generation_per_morning", "paid_shots_per_morning": 1},
             {"name": "two_generations_per_morning", "paid_shots_per_morning": 2},

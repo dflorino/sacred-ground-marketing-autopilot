@@ -120,9 +120,25 @@ Before any paid request:
 5. Confirm remaining monthly funds after pending jobs.
 6. Stop if Founder spend is not named for that campaign.
 
-## Locked $50 mix
+## Proposed model mix, pending comparison
 
-This is the operating mix. It is not a daily quota. January has 31 mornings; the same standard applies to the extra day, and the ceiling does not rise unless separately approved.
+Founder December 26, 2026, 4:41 PM CT: do not establish Grok Imagine Video 1.5 as the exclusive cinematic morning model. The machine must be model-aware and quality-aware. Permanent allocations wait for a controlled comparison of premium Grok Imagine, Grok Imagine Lite, and Veo 3.1 Lite. Read [`CHECK-THIS-BEFORE-CINEMATIC-MODEL-SELECTION.md`](CHECK-THIS-BEFORE-CINEMATIC-MODEL-SELECTION.md).
+
+Proposed, not locked:
+
+| Lane | Campaigns | Planning unit, 6s + still | Planning cost |
+|---|---|---|---|
+| Premium Grok Imagine 1.5 | 15 | $1.51 + $0.09 | $24.00 |
+| Grok Imagine 1.5 Lite | 10 | $0.85 + $0.09 | $9.40 |
+| Veo 3.1 Lite | 5 | $0.30 + $0.09 | $1.95 |
+| Subtotal | 30 | stills included | $35.35 |
+| Revision reserve | — | rejected takes, extra stills, comparison spill | $14.65 |
+
+This 30-campaign proposal leaves $14.65 under the $50 ceiling. January 2027 has 31 days. The extra day is assigned after the comparison: local finish, or the cheapest model that cleared that concept. February 2027 has 28 days. The ceiling does not rise or fall with the day count. The mix does.
+
+The comparison itself is a named spend. Primary matrix $8.25. Maximum combined $16.50 including one retry per failed take. Not authorized until the Founder approves those tests.
+
+## Earlier locked $50 mix, superseded as the operating proposal
 
 Planning unit costs:
 
@@ -190,7 +206,7 @@ A cheap morning that nobody finishes is not a saving. An expensive morning that 
 The $50 ceiling is locked. These are still closed:
 
 1. Billable generation for any named morning, until that campaign and its budget are approved.
-2. A bounded quality test of Grok Imagine 1.5 Lite and/or Veo Lite.
+2. The named three-model comparison: CMP-A HUMAN, CMP-B OBJECT, CMP-C AIR, maximum combined $16.50.
 3. Reading the Grok weekly Usage pool and testing a subscription export path.
 4. Schedule or publish of any experimental cinematic morning.
 5. Further January 6 generation.

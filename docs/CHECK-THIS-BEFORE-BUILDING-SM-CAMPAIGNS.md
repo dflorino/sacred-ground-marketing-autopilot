@@ -14,6 +14,8 @@ Before accepting cinematic shots or designing commercial sound, also read [`CHEC
 
 The cinematic morning monthly ceiling is **$50**. The earlier $10 figure is retired. January 2027 is the first full evaluation month. Read [`CHECK-THIS-BEFORE-CINEMATIC-MORNING-MONTHLY-EXPECTATIONS.md`](CHECK-THIS-BEFORE-CINEMATIC-MORNING-MONTHLY-EXPECTATIONS.md) and [`JANUARY-2027-CINEMATIC-MORNING-SLATE.md`](JANUARY-2027-CINEMATIC-MORNING-SLATE.md).
 
+Grok Imagine Video 1.5 is not the exclusive cinematic morning model. Read [`CHECK-THIS-BEFORE-CINEMATIC-MODEL-SELECTION.md`](CHECK-THIS-BEFORE-CINEMATIC-MODEL-SELECTION.md) before choosing a video model.
+
 ---
 
 # SACRED GROUND

@@ -3,12 +3,9 @@
 from __future__ import annotations
 
 import json
-import os
 from typing import Any, Dict, List, Optional
 
-from marketing.paths import CONFIG_DIR
-
-CAMPAIGN_DIR = os.path.join(CONFIG_DIR, "cinematic_campaigns")
+from .campaign_files import campaign_json_path
 
 REQUIRED_PACKET = (
     "creative_concept",
@@ -29,13 +26,7 @@ MANDATORY_GATES = (
 
 
 def _campaign_path(campaign: str) -> Optional[str]:
-    if not campaign:
-        return None
-    date = campaign.replace("cinematic-morning-", "")
-    path = os.path.join(CAMPAIGN_DIR, f"{date}.json")
-    if os.path.isfile(path):
-        return path
-    return None
+    return campaign_json_path(campaign)
 
 
 def load_preproduction(campaign: str) -> Dict[str, Any]:

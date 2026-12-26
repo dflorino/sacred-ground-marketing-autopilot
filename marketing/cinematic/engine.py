@@ -8,6 +8,7 @@ from .audio import audio_status
 from .cost import spend_limits
 from .ffmpeg_runtime import discover_ffmpeg
 from .memory import init_memory, list_rejections
+from .models import comparison_status
 from .profiles import engine_config
 
 STAGES: List[str] = [
@@ -48,6 +49,7 @@ def engine_status() -> Dict[str, Any]:
         "stages": STAGES,
         "ffmpeg": ffmpeg,
         "spend": spend_limits(),
+        "models": comparison_status(),
         "audio": audio_status(),
         "rejection_memory_count": len(list_rejections()),
         "publishes": False,

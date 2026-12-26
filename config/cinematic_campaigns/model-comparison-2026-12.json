@@ -1,0 +1,43 @@
+{
+  "campaign_id": "cinematic-model-comparison-2026-12",
+  "kind": "model_comparison",
+  "status": "awaiting_founder_approval",
+  "experimental": true,
+  "founder_approved": false,
+  "spend": {
+    "founder_spend_approved": false,
+    "further_generation_authorized": false,
+    "authorized_usd": 0,
+    "primary_matrix_usd": 8.25,
+    "max_combined_usd": 16.5,
+    "max_cost_per_video_usd": 1.6,
+    "max_cost_per_shot_usd": 1.6,
+    "max_generation_attempts": 0,
+    "max_concurrent_billable_jobs": 0,
+    "resolution": "1080p",
+    "duration_s": 6,
+    "generate_audio": false,
+    "note": "Named tests CMP-A HUMAN, CMP-B OBJECT, CMP-C AIR. No generation until Founder approves these tests and the $16.50 maximum combined cost."
+  },
+  "tests": ["CMP-A HUMAN", "CMP-B OBJECT", "CMP-C AIR"],
+  "models": [
+    "x-ai/grok-imagine-video-1.5",
+    "x-ai/grok-imagine-video-1.5-lite",
+    "google/veo-3.1-lite"
+  ],
+  "preproduction": {
+    "creative_concept": "Controlled three-model comparison. Same still, same motion, three technologies. Not a publishable morning.",
+    "storyboard": "CMP-A HUMAN: one woman looks to camera, blinks once, holds. CMP-B OBJECT: selenite wand lifts, turns once, settles. CMP-C AIR: winter air and frost move across glass at door 160. Each brief is 6 seconds, silent, 9:16.",
+    "character_references": "CMP-A uses one locked master still of one woman. No January 6 galaxy-eye woman. No second face. CMP-B and CMP-C have no person.",
+    "visual_continuity": "Each brief keeps one shared first frame across all three models. CMP-A identity may not change. CMP-C storefront, if used, is media 21718 only.",
+    "motion_instructions": "Same motion prompt per brief. First-frame image-to-video for all three models. No cuts. Silent. Models must not invent Sacred Ground lettering.",
+    "typography_treatment": "No on-model lettering. Comparison copies stay untitled. Type is not part of this test.",
+    "sound_direction": "Silent. No music, dialogue, or effects.",
+    "character_continuity": true,
+    "visual_integrity": true,
+    "accurate_business_information": true,
+    "professional_execution": true,
+    "paid_creative_score": 95,
+    "paid_creative_score_note": "Internal screen of the comparison design. Not Founder approval and not permission to generate."
+  }
+}

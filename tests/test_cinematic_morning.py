@@ -19,11 +19,19 @@ from marketing.cinematic.cost import (
 )
 from marketing.cinematic.library import rejected_ids, search_library
 from marketing.cinematic.engine import STAGES, engine_status
+from marketing.cinematic.models import (
+    comparison_status,
+    month_day_count,
+    proposed_allocation_cost,
+    recommend_model,
+)
 from marketing.cinematic.ffmpeg_runtime import discover_ffmpeg, probe
 from marketing.cinematic.jan6 import inspect_source
 from marketing.cinematic.manifest import empty_manifest, publishing_eligible
 from marketing.cinematic.memory import find_repetition, init_memory
 from marketing.cinematic.profiles import feed_safe_for_instagram_feed, placement_route
+from marketing.cinematic.cost import campaign_authorization
+from marketing.cinematic.preproduction import preproduction_ready
 from marketing.cinematic.providers import MockVideoProvider, get_provider, reject_shop_url
 from marketing.cinematic.readiness import january_legacy_status, readiness_report
 from marketing.cinematic.render import encode_image_hold, extract_frame, verify_output
@@ -221,6 +229,49 @@ class CinematicMorningEngineTests(unittest.TestCase):
         self.assertEqual(cfg.get("first_full_evaluation_month"), "2027-01")
         self.assertTrue(cfg.get("campaign_approval_covers_in_scope_steps"))
         self.assertTrue(cfg.get("publication_requires_founder_approval"))
+        self.assertIsNone(cfg.get("exclusive_video_model"))
+        self.assertTrue(cfg.get("model_aware_selection"))
+        status = comparison_status()
+        self.assertIsNone(status["exclusive_video_model"])
+        self.assertFalse(status["permanent_allocation_locked"])
+        self.assertFalse(status["comparison_authorized"])
+        self.assertEqual(month_day_count(2027, 1), 31)
+        self.assertEqual(month_day_count(2027, 2), 28)
+        rec = recommend_model("human_character_continuity")
+        self.assertFalse(rec["ok"])
+        self.assertEqual(rec["reason"], "comparison_required")
+        cost = proposed_allocation_cost()
+        self.assertTrue(cost["fits_ceiling"])
+        self.assertGreaterEqual(cost["revision_reserve_usd"], 10.0)
+        camp = campaign_authorization("cinematic-model-comparison-2026-12")
+        self.assertEqual(camp["kind"], "model_comparison")
+        self.assertFalse(camp["founder_spend_approved"])
+        self.assertEqual(camp["authorized_usd"], 0)
+        packet = preproduction_ready("cinematic-model-comparison-2026-12")
+        self.assertTrue(packet["ready"])
+        blocked = preview_billable_request(
+            campaign="cinematic-model-comparison-2026-12",
+            shot="CMP-A",
+            provider="grok_imagine_1_5",
+            model="x-ai/grok-imagine-video-1.5",
+            duration_s=6,
+            resolution="1080p",
+            estimated_cost_usd=1.51,
+        )
+        self.assertFalse(blocked["authorized"])
+        grok = get_provider("x-ai/grok-imagine-video-1.5")
+        lite = get_provider("grok_lite")
+        veo_lite = get_provider("veo_lite")
+        self.assertEqual(grok.model, "x-ai/grok-imagine-video-1.5")
+        self.assertEqual(lite.model, "x-ai/grok-imagine-video-1.5-lite")
+        self.assertEqual(veo_lite.model, "google/veo-3.1-lite")
+        self.assertEqual(grok.estimate(6), 1.51)
+        self.assertEqual(lite.estimate(6), 0.85)
+        self.assertEqual(veo_lite.estimate(6, with_image=False), 0.30)
+        with self.assertRaises(ValueError):
+            lite.build_payload({"duration": 6, "last_frame_path": "missing.jpg", "prompt": "x"})
+        with self.assertRaises(SpendBlocked):
+            grok.submit({"campaign": "cinematic-model-comparison-2026-12", "shot": "CMP-A", "duration": 6})
         self.assertEqual(limits["max_daily_expenditure_usd"], 0)
         self.assertEqual(limits["january_6_experimental_cap_usd"], 8)
         self.assertFalse(limits["carry_unused_monthly_funds"])

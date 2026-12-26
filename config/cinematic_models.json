@@ -1,0 +1,69 @@
+{
+  "status": "comparison_required",
+  "exclusive_video_model": null,
+  "permanent_allocation_locked": false,
+  "quality_standard": "extraordinary cinematic morning, whichever technology created it",
+  "selection_rule": "least expensive model that can execute this concept exceptionally well",
+  "comparison_campaign": "cinematic-model-comparison-2026-12",
+  "comparison_authorized": false,
+  "comparison_max_combined_usd": 16.5,
+  "comparison_primary_usd": 8.25,
+  "models": {
+    "grok_imagine_1_5": {
+      "id": "x-ai/grok-imagine-video-1.5",
+      "role": "premium",
+      "intended_for": [
+        "photographic_realism",
+        "human_character_continuity",
+        "complex_transformations",
+        "sophisticated_cinematic_movement"
+      ],
+      "list_1080p_usd_per_second": 0.25,
+      "image_input_usd": 0.01,
+      "six_second_1080p_planning_usd": 1.51,
+      "native_1080p": true,
+      "quality_tested": false,
+      "observed_january_6_usd": 1.51
+    },
+    "grok_imagine_1_5_lite": {
+      "id": "x-ai/grok-imagine-video-1.5-lite",
+      "role": "lite",
+      "intended_for": [
+        "simpler_controlled_motion",
+        "object_animation",
+        "less_complicated_transformations"
+      ],
+      "list_1080p_usd_per_second": 0.14,
+      "image_input_usd": 0.01,
+      "six_second_1080p_planning_usd": 0.85,
+      "native_1080p": false,
+      "catalog_note": "1080p is rendered at 720p and upscaled. Do not adopt from price alone.",
+      "quality_tested": false
+    },
+    "veo_3_1_lite": {
+      "id": "google/veo-3.1-lite",
+      "role": "lite_environmental",
+      "intended_for": [
+        "environmental_movement",
+        "abstract_visual_effects",
+        "surreal_objects",
+        "atmospheric_sequences"
+      ],
+      "list_1080p_silent_usd_per_second": 0.05,
+      "six_second_1080p_silent_planning_usd": 0.3,
+      "native_1080p": true,
+      "synthid": true,
+      "quality_tested": false
+    }
+  },
+  "proposed_monthly_allocation": {
+    "status": "proposal_pending_comparison",
+    "premium_grok_imagine_campaigns": 15,
+    "grok_imagine_lite_campaigns": 10,
+    "veo_3_1_lite_campaigns": 5,
+    "planning_stills": true,
+    "local_editing_and_vfx": true,
+    "revision_reserve": true,
+    "account_for_actual_month_days": true
+  }
+}
