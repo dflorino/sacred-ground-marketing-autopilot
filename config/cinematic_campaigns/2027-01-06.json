@@ -1,0 +1,235 @@
+{
+  "campaign_id": "cinematic-morning-2027-01-06",
+  "campaign_date": "2027-01-06",
+  "publication_time": "09:00",
+  "timezone": "America/Chicago",
+  "status": "experimental",
+  "experimental": true,
+  "founder_approved": false,
+  "founder_approved_at": null,
+  "publishing_eligible": false,
+  "publishing_history": [],
+  "assets": {
+    "source": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/mornings/proof/jan06-future-blinked-first-frame-916.jpg",
+    "vertical_video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/jan06-animatic-vertical.mp4",
+    "feed_video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/jan06-animatic-feed.mp4",
+    "typography": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan6/jan06-animatic-vertical-type.jpg"
+  },
+  "shots": [
+    {
+      "shot_id": "A",
+      "duration_s": 2.5,
+      "opening_frame": null,
+      "closing_frame": null,
+      "visual_description": "",
+      "motion_description": "",
+      "camera_direction": "",
+      "subject_movement": "",
+      "environment_movement": "",
+      "lighting_reference": "",
+      "continuity": "",
+      "negative_prompt": "",
+      "generation_provider": null,
+      "generation_settings": {},
+      "source_resolution": null,
+      "output_resolution": null,
+      "approval_status": "experimental",
+      "generation_cost_usd": 0,
+      "requires_paid_ai": true,
+      "local_completion_possible": false,
+      "name": "THE AWAKENING",
+      "class": "B"
+    },
+    {
+      "shot_id": "B",
+      "duration_s": 2.5,
+      "opening_frame": null,
+      "closing_frame": null,
+      "visual_description": "",
+      "motion_description": "",
+      "camera_direction": "",
+      "subject_movement": "",
+      "environment_movement": "",
+      "lighting_reference": "",
+      "continuity": "",
+      "negative_prompt": "",
+      "generation_provider": null,
+      "generation_settings": {},
+      "source_resolution": null,
+      "output_resolution": null,
+      "approval_status": "experimental",
+      "generation_cost_usd": 0,
+      "requires_paid_ai": true,
+      "local_completion_possible": false,
+      "name": "THE UNIVERSE WITHIN",
+      "class": "B"
+    },
+    {
+      "shot_id": "C",
+      "duration_s": 2.5,
+      "opening_frame": null,
+      "closing_frame": null,
+      "visual_description": "",
+      "motion_description": "",
+      "camera_direction": "",
+      "subject_movement": "",
+      "environment_movement": "",
+      "lighting_reference": "",
+      "continuity": "",
+      "negative_prompt": "",
+      "generation_provider": null,
+      "generation_settings": {},
+      "source_resolution": null,
+      "output_resolution": null,
+      "approval_status": "experimental",
+      "generation_cost_usd": 0,
+      "requires_paid_ai": true,
+      "local_completion_possible": false,
+      "name": "THE TAROT REVEAL",
+      "class": "C"
+    },
+    {
+      "shot_id": "D",
+      "duration_s": 1.5,
+      "opening_frame": null,
+      "closing_frame": null,
+      "visual_description": "",
+      "motion_description": "",
+      "camera_direction": "",
+      "subject_movement": "",
+      "environment_movement": "",
+      "lighting_reference": "",
+      "continuity": "",
+      "negative_prompt": "",
+      "generation_provider": null,
+      "generation_settings": {},
+      "source_resolution": null,
+      "output_resolution": null,
+      "approval_status": "experimental",
+      "generation_cost_usd": 0,
+      "requires_paid_ai": false,
+      "local_completion_possible": true,
+      "name": "THE ENERGY TRANSITION",
+      "class": "A"
+    },
+    {
+      "shot_id": "E",
+      "duration_s": 3.5,
+      "opening_frame": null,
+      "closing_frame": null,
+      "visual_description": "",
+      "motion_description": "",
+      "camera_direction": "",
+      "subject_movement": "",
+      "environment_movement": "",
+      "lighting_reference": "",
+      "continuity": "",
+      "negative_prompt": "",
+      "generation_provider": null,
+      "generation_settings": {},
+      "source_resolution": null,
+      "output_resolution": null,
+      "approval_status": "experimental",
+      "generation_cost_usd": 0,
+      "requires_paid_ai": false,
+      "local_completion_possible": true,
+      "name": "KINETIC TYPOGRAPHY AND PRACTITIONER REVEAL",
+      "class": "A"
+    }
+  ],
+  "revision_history": [],
+  "legacy_flyer_compatible": true,
+  "title": "YOUR FUTURE JUST BLINKED",
+  "family": "interactive-intuition",
+  "practitioner": "Tina",
+  "services": "Tarot · Runes · Reiki",
+  "calendar_ids": [
+    34868
+  ],
+  "verified_hours": "12:00-17:00 America/Chicago",
+  "storyboard": [
+    {
+      "shot": "A",
+      "open": "Closed eye already extraordinary, gold runes visible.",
+      "action": "Runes drift toward the eyelid under the skin."
+    },
+    {
+      "shot": "B",
+      "open": "Eye opens.",
+      "action": "Iris is a rotating universe with a rune ring. Camera approaches the pupil."
+    },
+    {
+      "shot": "C",
+      "open": "Camera enters the pupil.",
+      "action": "Three cards emerge. One turns. The figure inside begins to move."
+    },
+    {
+      "shot": "D",
+      "open": "Figure raises a hand.",
+      "action": "Radiant energy fills the frame and becomes the title transition."
+    },
+    {
+      "shot": "E",
+      "open": "Light field.",
+      "action": "Independent type: YOUR FUTURE JUST BLINKED / Tina / Tarot · Runes · Reiki / Today 12–5 / Sacred Ground. Light returns toward the eye."
+    }
+  ],
+  "generation_prompts": {
+    "A": "Photoreal macro closed eye, runes glowing beneath translucent skin, no lettering, vertical 9:16.",
+    "B": "Same eye opens onto a rotating universe in the iris, rune ring, dimensional pupil, no lettering.",
+    "C": "Camera enters pupil, three tarot cards emerge toward camera, one begins to turn, no Death card, no lettering.",
+    "D": "Radiant energy from the illustrated palm fills the frame as a light transition, no lettering.",
+    "E": "Do not generate type. Composite Helvetica Neue Bold locally."
+  },
+  "source_inspection": {
+    "source": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/mornings/proof/jan06-future-blinked-first-frame-916.jpg",
+    "inspection": {
+      "ok": true,
+      "path": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/mornings/proof/jan06-future-blinked-first-frame-916.jpg",
+      "width": 768,
+      "height": 1376,
+      "aspect_ratio": 0.5581,
+      "native_1080x1920": false,
+      "upscaled": false,
+      "sharpness_edge_mean": 7.673,
+      "luma_extrema": [
+        0,
+        254
+      ],
+      "instagram_feed_safe": false,
+      "meets_vertical_master": false,
+      "flag_for_replacement": true
+    },
+    "resolution": {
+      "native_width": 768,
+      "native_height": 1376,
+      "exported_width": 1080,
+      "exported_height": 1920,
+      "upscaled": true,
+      "represent_as_native_1080p": false,
+      "flag_for_replacement": true
+    },
+    "suitable_for_final_opening_shot": false,
+    "usable_for_experimental_animatic": true,
+    "deficiencies": [
+      "Native size is not 1080x1920.",
+      "Runes read as gold marks sitting on the skin rather than light under a translucent surface.",
+      "Opening frame is a still. Runes do not yet move toward the eyelid.",
+      "Upscaling this still would not make it native 1080p source."
+    ],
+    "flag_for_replacement": true
+  },
+  "audio_status": "silent",
+  "label": "ANIMATIC — timing and architecture preview, not a finished commercial",
+  "built_at": "2026-12-26T12:51:47.661810-06:00",
+  "publishing": {
+    "eligible": false,
+    "reasons": [
+      "experimental_asset",
+      "status_not_approved",
+      "founder_approval_missing",
+      "approved_hashes_missing"
+    ],
+    "note": "Generated, rendered, validated, reviewed, approved and published stay separate."
+  }
+}

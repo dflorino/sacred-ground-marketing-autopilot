@@ -1,0 +1,56 @@
+{
+  "engine": "SACRED GROUND CINEMATIC MORNING ENGINE",
+  "phase": 1,
+  "billable_generation_authorized_usd": 0,
+  "max_cost_per_image_usd": 0,
+  "max_cost_per_video_usd": 0,
+  "max_cost_per_shot_usd": 0,
+  "max_cost_per_campaign_usd": 0,
+  "max_daily_expenditure_usd": 0,
+  "max_monthly_expenditure_usd": 0,
+  "max_generation_attempts": 0,
+  "max_regeneration_attempts": 0,
+  "max_concurrent_billable_jobs": 0,
+  "kling_price_per_second_usd": null,
+  "kling_price_verified": false,
+  "topview_allowed": false,
+  "creative_score_threshold": 85,
+  "publication_time": "09:00",
+  "timezone": "America/Chicago",
+  "profiles": {
+    "vertical": {
+      "id": "vertical",
+      "width": 1080,
+      "height": 1920,
+      "aspect": "9:16",
+      "fps": 30,
+      "format": "mp4",
+      "placements": ["instagram_reels", "facebook_reels", "instagram_stories", "facebook_stories"]
+    },
+    "feed": {
+      "id": "feed",
+      "width": 1080,
+      "height": 1350,
+      "aspect": "4:5",
+      "fps": 30,
+      "format": "mp4",
+      "placements": ["instagram_feed", "facebook_feed"]
+    },
+    "square": {
+      "id": "square",
+      "width": 1080,
+      "height": 1080,
+      "aspect": "1:1",
+      "fps": 30,
+      "format": "mp4",
+      "placements": ["legacy"]
+    }
+  },
+  "instagram_feed_safe_min_ratio": 0.75,
+  "instagram_feed_safe_max_ratio": 1.91,
+  "logo": "config/brand/sacred-ground-logo-circle-transparent.png",
+  "fonts": {
+    "helvetica_neue": "/System/Library/Fonts/HelveticaNeue.ttc",
+    "helvetica_neue_bold_index": 1
+  }
+}

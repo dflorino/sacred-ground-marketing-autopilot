@@ -46,3 +46,8 @@ data/composites/flyer-concepts-v1/**/*.png
 
 # Local Hub sandbox (Robert photos + local key — never live, never git)
 assets/_week_show/oct_ideas/_hub-robert-sandbox/
+
+# Cinematic Morning Engine local runtime and experimental renders
+data/cinematic/
+assets/_look/january-2027/cinematic-jan6/frames-*/
+assets/_look/january-2027/cinematic-jan6/*.mp4

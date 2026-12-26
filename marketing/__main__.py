@@ -160,6 +160,17 @@ def main(argv: Optional[List[str]] = None) -> int:
         help="YYYY-MM-DD start (default today America/Chicago)",
     )
 
+    p_cine = sub.add_parser(
+        "cinematic-morning",
+        help="Cinematic Morning Engine: status, readiness, Jan 6 experimental animatic. Does not publish.",
+    )
+    p_cine.add_argument(
+        "cine_cmd",
+        choices=["status", "ffmpeg-check", "readiness", "jan6-animatic", "cost"],
+    )
+    p_cine.add_argument("--days", type=int, default=7)
+    p_cine.add_argument("--start", default=None, help="YYYY-MM-DD start for readiness")
+
     sub.add_parser("status", help="Show pause/phase/counts")
     sub.add_parser("review", help="Human-readable review queue for Phase 1")
     sub.add_parser("version", help="Print version")
@@ -320,6 +331,33 @@ def main(argv: Optional[List[str]] = None) -> int:
         )
         _print(result)
         return 0 if result.get("ok") else 1
+
+    if args.cmd == "cinematic-morning":
+        from datetime import date as date_cls
+
+        from .cinematic.cost import monthly_cost_scenarios, spend_limits
+        from .cinematic.engine import engine_status
+        from .cinematic.ffmpeg_runtime import discover_ffmpeg
+        from .cinematic.jan6 import build_animatic
+        from .cinematic.readiness import readiness_report
+
+        if args.cine_cmd == "status":
+            _print(engine_status())
+            return 0
+        if args.cine_cmd == "ffmpeg-check":
+            _print(discover_ffmpeg())
+            return 0 if discover_ffmpeg().get("ok") else 1
+        if args.cine_cmd == "readiness":
+            start = date_cls.fromisoformat(args.start) if args.start else None
+            _print(readiness_report(days=args.days, start=start))
+            return 0
+        if args.cine_cmd == "jan6-animatic":
+            _print(build_animatic())
+            return 0
+        if args.cine_cmd == "cost":
+            _print({"limits": spend_limits(), "scenarios": monthly_cost_scenarios()})
+            return 0
+        return 1
 
     if args.cmd == "living-world-layers":
         from . import living_worlds_layers as lwl
