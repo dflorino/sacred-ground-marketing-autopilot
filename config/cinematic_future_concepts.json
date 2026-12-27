@@ -1,0 +1,22 @@
+{
+  "notes": "Concepts the Founder asked to keep for future mornings. Being listed here does not assign a date or authorize generation, spending, or publication.",
+  "creative_identity": "Founder December 27, 2026: imaginative, intelligent, slightly mysterious and entertaining in its own right.",
+  "concepts": [
+    {
+      "id": "lighthouse-keepers-mistake",
+      "title": "The Lighthouse Keeper's Mistake",
+      "saved_on": "2026-12-27",
+      "status": "reserved_for_future_morning",
+      "assigned_date": null,
+      "story": "A lighthouse beam sweeps across an empty sea, and wherever it passes, old sailing ships appear and then vanish. The keeper swings the light inland by accident. For a moment the beam reveals a second town walking through the first, and one of those people turns and looks straight up at him. He slowly turns the light back to the sea."
+    },
+    {
+      "id": "neighbor-upstairs",
+      "title": "The Neighbor Upstairs",
+      "saved_on": "2026-12-27",
+      "status": "reserved_for_future_morning",
+      "assigned_date": null,
+      "story": "A man lies awake while heavy footsteps pace across his ceiling. He climbs into the attic to complain and finds an open night sky, where an enormous figure in slippers is pacing on the clouds. The giant notices him, looks embarrassed and starts tiptoeing. Back in bed, the man finally falls asleep. Above him, the giant lies down too."
+    }
+  ]
+}

@@ -99,9 +99,10 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 ### January 9 — Adie, Lita Bend the Spoon, Robert, Lori, Andre sound bath.
 
 - **Facts:** Adie 11–3. Lita Bend the Spoon 1–2:30. Robert 3–7:30. Lori 4–7. Andre Sonic Fusion 7–8:30.
-- **Concept:** **THE SPOON REMEMBERS IT IS METAL.** A teaspoon on a quiet table slowly bends while the rest of the room stays ordinary. The day’s other names arrive in type after the bend, with equal weight. The spoon is the punch, not a flyer of five faces.
-- **Method:** premium multi-shot. Locked object continuity. Local type.
-- **Max cost:** $6.00.
+- **Concept:** **THE SPOON WOULDN'T BEND.** Concept approved December 27, 2026. A woman tries so hard to bend a teaspoon that she bends the whole town without noticing. The spoon bends only after she gives up. Replaces the unused THE SPOON REMEMBERS IT IS METAL.
+- **Method:** premium multi-shot. One master character reference. Local type.
+- **Max cost:** $6.00. Nothing spent. Production waits for storyboard and budget approval.
+- **Development:** [`JANUARY-9-2027-SPOON-WOULDNT-BEND-PACKET.md`](JANUARY-9-2027-SPOON-WOULDNT-BEND-PACKET.md).
 
 ### January 10 — Janel, 1–5.
 
