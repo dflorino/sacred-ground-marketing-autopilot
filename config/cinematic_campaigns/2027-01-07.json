@@ -1,0 +1,78 @@
+{
+  "campaign_id": "2027-01-07",
+  "campaign_date": "2027-01-07",
+  "kind": "morning",
+  "status": "concept_approved",
+  "content_status": "concept_approved",
+  "concept_approved_at": "2026-12-27T15:19:00-06:00",
+  "storyboard_status": "awaiting_review",
+  "experimental": true,
+  "founder_lock": false,
+  "founder_approved": false,
+  "publish": false,
+  "schedule": false,
+  "publishing_authorized": false,
+  "video_generation_authorized": false,
+  "title": "Rush Hour",
+  "headline": "TAI CHI GUNG",
+  "paid_generation_usd": 0,
+  "audio": "silent",
+  "packet": "docs/JANUARY-7-2027-RUSH-HOUR-PACKET.md",
+  "practitioner_link": "Sherry Gurley, Tai Chi Gung",
+  "spend": {
+    "founder_spend_approved": false,
+    "further_generation_authorized": false,
+    "authorized_usd": 0,
+    "spent_usd_actual": 0,
+    "estimated_usd": 3.41,
+    "reference_stills_estimate_usd": 0.17,
+    "note": "Storyboard awaiting review. No spending authorized."
+  },
+  "live_facts": {
+    "checked_at": "2026-12-27T15:05:00-06:00",
+    "adie": {
+      "tec": 31768,
+      "hours": "12-5",
+      "booking": "/book/adie/",
+      "role": "Tarot"
+    },
+    "sherry": {
+      "tec": 36324,
+      "hours": "12-1",
+      "booking": "https://shopsacredground.com/sherry/",
+      "role": "Tai Chi Gung"
+    },
+    "lori": {
+      "tec": 35880,
+      "hours": "4:30-7",
+      "booking": "/book/lori-medium/",
+      "role": "Mediumship"
+    },
+    "renee": {
+      "tec": 35462,
+      "hours": "5-8",
+      "booking": "https://shopsacredground.com/book/renee/",
+      "role": "Free Reiki"
+    }
+  },
+  "preproduction": {
+    "creative_concept": "A woman practices tai chi in a busy crosswalk. The intersection slows to her pace and stops when she stops. One hurrying man is the last to notice.",
+    "storyboard": "See docs/JANUARY-7-2027-RUSH-HOUR-PACKET.md.",
+    "character_references": "One fictional woman in her fifties and one fictional commuter. Master reference still to be approved before any video.",
+    "visual_continuity": "One intersection, one locked camera, low golden morning sun from camera left.",
+    "motion_instructions": "Slow, believable tai chi. The city decelerates to stillness. No glow, particles, or exaggerated reactions.",
+    "typography_treatment": "TAI CHI GUNG above her head, then four large offerings at the bottom for about 10 seconds.",
+    "sound_direction": "Silent master."
+  },
+  "publishing": {
+    "eligible": false,
+    "reasons": [
+      "experimental_asset",
+      "status_not_approved",
+      "founder_approval_missing",
+      "approved_hashes_missing"
+    ],
+    "note": "Generated, rendered, validated, reviewed, approved and published stay separate."
+  },
+  "publishing_eligible": false
+}

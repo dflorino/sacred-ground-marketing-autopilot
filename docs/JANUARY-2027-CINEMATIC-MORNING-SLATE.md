@@ -86,9 +86,10 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 ### January 7 — Adie, Sherry, Lori, Renee.
 
 - **Facts:** Adie TEC 31768, 12–5. Sherry Tai Chi TEC 36324, 12–1. Lori TEC 35880, 4:30–7. Renee TEC 35462, 5–8, free community appointments. Do not invent a morning Renee hour.
-- **Concept:** open. REALITY HAS OTHER PLANS moved to January 12. Unused FOUR DOORS stays unused.
-- **Method:** undecided.
-- **Max cost:** undecided.
+- **Concept:** **RUSH HOUR.** A woman practices tai chi in a busy crosswalk and the intersection slows to her pace. Linked to Sherry's Tai Chi Gung. REALITY HAS OTHER PLANS moved to January 12.
+- **Method:** premium, three takes from one locked camera.
+- **Max cost:** estimated $3.41. Not authorized.
+- **Development:** [`JANUARY-7-2027-RUSH-HOUR-PACKET.md`](JANUARY-7-2027-RUSH-HOUR-PACKET.md).
 
 ### January 8 — Lori 4–7, Lisa Maria class 7–8:30.
 
