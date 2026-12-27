@@ -1,6 +1,6 @@
 # January 9, 2027 — The Spoon Wouldn't Bend
 
-**Status:** Concept approved by the Founder on December 27, 2026. Storyboard creatively approved the same day at 12:50 PM CT with the refinements below. Four reference stills were approved at 12:52 PM CT with a $0.36 maximum and were generated for $0.35. She reviewed them at 1:02 PM CT and asked for corrections. Two corrected stills were approved at 1:05 PM CT and generated for $0.19. Total spent $0.54. They are awaiting review. No video until she approves the reference stills. The revised $5.60 production estimate is acknowledged and not authorized. Not scheduled. Not published.
+**Status:** Created and awaiting review. Founder approved video production on December 27, 2026 at 1:21 PM CT. Actual production cost $5.29. Not locked. Not scheduled. Not published.
 
 **Facts, live TEC December 27, 2026, America/Chicago:**
 - Tarot with Adie, 11:00 AM–3:00 PM. TEC 31770. `/book/adie/`. On the morning plate Adie is Cards.
@@ -192,3 +192,27 @@ No more stills. The straight lamppost in the opening frame is acceptable because
 Gaze plan: in the first second of the interior take she lowers her eyes and chin to the spoon and holds there. The return take ends on whichever frame the finished film opens on.
 
 Recommended exterior ending frame: the original bending image, because the corrected version lost the lamp heads. This is a recommendation awaiting her decision.
+
+## Review film — December 27, 2026
+
+Watch page: `assets/_look/january-2027/SEE-THESE/cinematic-jan9-spoon/WATCH.html`. Silent, 22.75 seconds, 24 fps. Vertical 1080 × 1920 and feed 1080 × 1350. Takes are in `marketing/cinematic/jan9_spoon_takes.py` and the edit is `marketing/cinematic/jan9_spoon_film.py`.
+
+| Item | Cost |
+|---|---|
+| Reference stills | $0.54 |
+| Diner bends, 6 seconds, 1080p | $1.51 |
+| Town bends, 4 seconds, 1080p | $1.01 |
+| She turns away, 6 seconds, 1080p | $1.51 |
+| Return, 5 seconds, 720p | $0.72 |
+| **Total** | **$5.29** |
+
+Production notes:
+
+- Grok Imagine Video 1.5 rejects a fixed ending frame at 1080p.
+- The town shot was generated from the approved bending image as an unbending and is played in reverse, so it ends on that image.
+- The return was generated at 720p so it could end on the opening frame, then upscaled.
+- The sideways coffee stream and the spoon bend are local composites. The spoon stays straight until she turns away and straightens as she turns back.
+- The release take added a second pendant lamp and left the window bent. The upper background and window were replaced locally with the diner take played backward, so the room straightens as she turns away.
+- The moment she faces away is slowed so the offerings can be read. Type fades out before she turns back.
+- The loop join was checked across three consecutive cycles in both formats.
+- The MP4 files stay on this Mac.

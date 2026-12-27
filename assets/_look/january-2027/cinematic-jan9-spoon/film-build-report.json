@@ -1,0 +1,36 @@
+{
+  "frames": 546,
+  "fps": 24,
+  "marks_s": {
+    "town": 6.041666666666667,
+    "release": 10.416666666666666,
+    "spoon_bend": 13.0,
+    "type_in": 13.916666666666666,
+    "type_out": 19.25,
+    "spoon_straight": 19.75
+  },
+  "outputs": {
+    "vertical": {
+      "path": "assets/_look/january-2027/cinematic-jan9-spoon/jan9-spoon-review-vertical.mp4",
+      "sha256": "acf367543d69b0de778ad8e810aed41340cb0918898d556394725e49b1686372",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 22.75,
+      "has_audio": false,
+      "instagram_feed_safe": false
+    },
+    "feed": {
+      "path": "assets/_look/january-2027/cinematic-jan9-spoon/jan9-spoon-review-feed.mp4",
+      "sha256": "69f452c7cfef451fddfbdf7c22ab82d2e2655ad29e82a28088b9951870e01679",
+      "width": 1080,
+      "height": 1350,
+      "duration_s": 22.75,
+      "has_audio": false,
+      "instagram_feed_safe": true
+    }
+  },
+  "loop_join_mae": {
+    "vertical": 2.009,
+    "feed": 2.239
+  }
+}
