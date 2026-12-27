@@ -2,16 +2,16 @@
   "campaign_id": "2027-01-10",
   "campaign_date": "2027-01-10",
   "kind": "morning",
-  "status": "created",
-  "content_status": "created",
+  "status": "approved",
+  "content_status": "scheduled",
   "concept_approved_at": "2026-12-27T15:45:00-06:00",
   "storyboard_status": "creatively_approved",
-  "experimental": true,
-  "founder_lock": false,
-  "founder_approved": false,
-  "publish": false,
-  "schedule": false,
-  "publishing_authorized": false,
+  "experimental": false,
+  "founder_lock": true,
+  "founder_approved": true,
+  "publish": true,
+  "schedule": true,
+  "publishing_authorized": true,
   "video_generation_authorized": false,
   "title": "The Endless Archive",
   "headline": "AKASHIC RECORDS READING",
@@ -106,16 +106,11 @@
     "paid_creative_score_note": "Internal screen of the storyboard. Not Founder approval of the film or publication."
   },
   "publishing": {
-    "eligible": false,
-    "reasons": [
-      "experimental_asset",
-      "status_not_approved",
-      "founder_approval_missing",
-      "approved_hashes_missing"
-    ],
+    "eligible": true,
+    "reasons": [],
     "note": "Generated, rendered, validated, reviewed, approved and published stay separate."
   },
-  "publishing_eligible": false,
+  "publishing_eligible": true,
   "storyboard_approved_at": "2026-12-27T16:09:29-06:00",
   "video_approved_at": "2026-12-27T16:09:29-06:00",
   "reference_stills": {
@@ -152,7 +147,7 @@
     ]
   },
   "review_film": {
-    "status": "awaiting_review",
+    "status": "approved_and_locked",
     "headline": "AKASHIC RECORDS READING",
     "watch_page": "assets/_look/january-2027/SEE-THESE/cinematic-jan10-archive/WATCH.html",
     "audio": "silent",
@@ -200,5 +195,55 @@
       }
     ],
     "assembly_note": "Three continuous takes with no held frames. t1-rise and t3-return are upscaled from 720p."
+  },
+  "founder_keep": true,
+  "founder_keep_at": "2026-12-27T16:31:00-06:00",
+  "founder_lock_at": "2026-12-27T16:31:00-06:00",
+  "locked_cut": "v1",
+  "loop_closed": true,
+  "loop_note": "Opening and ending match. Vertical seam MAE 1.19, feed 1.33. Type leaves before the loop closes.",
+  "locked_files": {
+    "vertical": "assets/_look/january-2027/cinematic-jan10-archive/jan10-archive-locked-vertical.mp4",
+    "vertical_bytes": 34650856,
+    "vertical_sha256": "de45047f0e12d37f49e4789a6778b61e2eada812d5f81e6792ef01e2508e4299",
+    "feed": "assets/_look/january-2027/cinematic-jan10-archive/jan10-archive-locked-feed.mp4",
+    "feed_bytes": 20957229,
+    "feed_sha256": "d6f81a29563b06cf47ac08dcf5d98f48e89a76ee5d7bcdb566e1ad0253cfd4f9",
+    "duration_s": 18.0,
+    "vertical_size": "1080x1920",
+    "feed_size": "1080x1350"
+  },
+  "founder_approved_at": "2026-12-27T16:31:00-06:00",
+  "publishing_authorized_at": "2026-12-27T16:31:00-06:00",
+  "publishing_authorization_note": "Founder December 27, 2026, 4:31 PM CT: lock and schedule for January 10 at 9 AM.",
+  "publication_time": "09:00",
+  "timezone": "America/Chicago",
+  "approved_asset_hashes": {
+    "vertical": "de45047f0e12d37f49e4789a6778b61e2eada812d5f81e6792ef01e2508e4299",
+    "feed": "d6f81a29563b06cf47ac08dcf5d98f48e89a76ee5d7bcdb566e1ad0253cfd4f9"
+  },
+  "assets": {
+    "vertical_video": "assets/_look/january-2027/cinematic-jan10-archive/jan10-archive-locked-vertical.mp4",
+    "feed_video": "assets/_look/january-2027/cinematic-jan10-archive/jan10-archive-locked-feed.mp4"
+  },
+  "scheduled_media": {
+    "vertical": {
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-10-endless-archive-vertical.mp4",
+      "media_id": 37367,
+      "sha256": "de45047f0e12d37f49e4789a6778b61e2eada812d5f81e6792ef01e2508e4299",
+      "local": "assets/_look/january-2027/cinematic-jan10-archive/jan10-archive-locked-vertical.mp4"
+    },
+    "feed": {
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-10-endless-archive-feed.mp4",
+      "media_id": 37368,
+      "sha256": "d6f81a29563b06cf47ac08dcf5d98f48e89a76ee5d7bcdb566e1ad0253cfd4f9",
+      "local": "assets/_look/january-2027/cinematic-jan10-archive/jan10-archive-locked-feed.mp4"
+    }
+  },
+  "platform_routes": {
+    "facebook": "feed",
+    "instagram": "vertical",
+    "tiktok": "vertical",
+    "threads": "feed"
   }
 }

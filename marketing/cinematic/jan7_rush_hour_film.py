@@ -102,7 +102,7 @@ def timeline(version="v1"):
     ensure_masks(t2)
     plate = t1[FREEZE]
     frames = []
-    v2 = version == "v2"
+    v2 = version in ("v2", "v3")
     # The street decelerates into the freeze.
     n = 60 if v2 else 96
     for k in range(n):
@@ -123,7 +123,7 @@ def timeline(version="v1"):
         frames.append(interp(man[i], man[i + 1], p - i))
     held = man[-1]
     if v2:
-        frames += [held] * 18
+        frames += [held] * (42 if version == "v3" else 18)
         list_in = man_in + 6
         list_out = len(frames) + len(t3) - 16
     else:

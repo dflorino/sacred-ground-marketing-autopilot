@@ -1,0 +1,26 @@
+{
+  "frames": 294,
+  "type_in_s": 3.0833333333333335,
+  "type_out_s": 11.625,
+  "offerings_readable_s": 7.875,
+  "outputs": {
+    "vertical": {
+      "path": "assets/_look/january-2027/cinematic-jan7-rush-hour/jan7-rush-hour-review-v3-vertical.mp4",
+      "sha256": "c5f90232cd3e1961b7d707ab4295cb7ff7eb4ba2113a3075dcb81ea0f29c3249",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 12.25,
+      "has_audio": false,
+      "instagram_feed_safe": false
+    },
+    "feed": {
+      "path": "assets/_look/january-2027/cinematic-jan7-rush-hour/jan7-rush-hour-review-v3-feed.mp4",
+      "sha256": "bb5740717c2474efb254d99e7ddf65be2cc9a3975fdfe382f67bd631c1d1bab7",
+      "width": 1080,
+      "height": 1350,
+      "duration_s": 12.25,
+      "has_audio": false,
+      "instagram_feed_safe": true
+    }
+  }
+}

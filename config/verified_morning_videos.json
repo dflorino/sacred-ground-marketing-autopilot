@@ -102,6 +102,18 @@
       "check_version": 1,
       "frames_checked": 8,
       "banned": false
+    },
+    "de45047f0e12d37f49e4789a6778b61e2eada812d5f81e6792ef01e2508e4299": {
+      "label": "sg-cinematic-morning-2027-01-10-endless-archive-vertical.mp4",
+      "check_version": 1,
+      "frames_checked": 8,
+      "banned": false
+    },
+    "d6f81a29563b06cf47ac08dcf5d98f48e89a76ee5d7bcdb566e1ad0253cfd4f9": {
+      "label": "sg-cinematic-morning-2027-01-10-endless-archive-feed.mp4",
+      "check_version": 1,
+      "frames_checked": 8,
+      "banned": false
     }
   }
 }

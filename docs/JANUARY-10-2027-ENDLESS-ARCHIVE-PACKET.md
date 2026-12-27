@@ -1,6 +1,6 @@
 # January 10, 2027 — The Endless Archive
 
-**Status:** Concept approved by the Founder on December 27, 2026. Film production approved for about $3.41. Created. Silent review film awaiting review. Not locked or scheduled.
+**Status:** Concept approved by the Founder on December 27, 2026. Film production approved for about $3.41. Locked and scheduled for January 10, 2027 at 9:00 AM CT by the Founder on December 27, 2026, 4:31 PM CT.
 
 **Facts, live TEC December 27, 2026, America/Chicago:**
 - Divine Insight Sessions with Janel: Akashic Records or Angel Card Readings, Sunday, 1:00–5:00 PM. TEC 34882. `/book/janel/`
@@ -101,3 +101,7 @@ Watch page: `assets/_look/january-2027/SEE-THESE/cinematic-jan10-archive/WATCH.h
 Total $3.40. Further generation is closed.
 
 The first take was made at 720p so it could end exactly on the archive still and keep the same librarian. The film runs 18 seconds without a still pause. Janel's session is readable for about 6.5 seconds over the continuing action. The return is new forward action and ends on the opening frame.
+
+## Scheduled
+
+WordPress media 37367 (vertical) and 37368 (feed). Wired into `config/morning_flyers.json` for 9:00 AM CT.

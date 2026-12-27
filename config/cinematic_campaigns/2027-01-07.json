@@ -2,12 +2,12 @@
   "campaign_id": "2027-01-07",
   "campaign_date": "2027-01-07",
   "kind": "morning",
-  "status": "created",
-  "content_status": "created",
+  "status": "founder_locked",
+  "content_status": "approved_and_locked",
   "concept_approved_at": "2026-12-27T15:19:00-06:00",
   "storyboard_status": "creatively_approved",
   "experimental": true,
-  "founder_lock": false,
+  "founder_lock": true,
   "founder_approved": false,
   "publish": false,
   "schedule": false,
@@ -226,7 +226,7 @@
     "founder_feedback": "The pauses in the middle are way too long. Never more than 2 seconds."
   },
   "review_film_v2": {
-    "status": "awaiting_review",
+    "status": "superseded",
     "headline": "TAI CHI GUNG",
     "watch_page": "assets/_look/january-2027/SEE-THESE/cinematic-jan7-rush-hour/WATCH-v2.html",
     "audio": "silent",
@@ -256,6 +256,57 @@
       "offerings_readable": 6.875
     },
     "loop_closed": true,
-    "note": "Local recut of the same takes. Pauses are under 2 seconds and the offerings sit over continuing motion."
+    "note": "Local recut of the same takes. Pauses are under 2 seconds and the offerings sit over continuing motion.",
+    "founder_feedback": "Looks better, but 1 second too quick. Add one more second of pause and lock it."
+  },
+  "review_film_v3": {
+    "status": "approved_and_locked",
+    "headline": "TAI CHI GUNG",
+    "watch_page": "assets/_look/january-2027/SEE-THESE/cinematic-jan7-rush-hour/WATCH-v3.html",
+    "audio": "silent",
+    "outputs": {
+      "vertical": {
+        "path": "assets/_look/january-2027/cinematic-jan7-rush-hour/jan7-rush-hour-review-v3-vertical.mp4",
+        "sha256": "c5f90232cd3e1961b7d707ab4295cb7ff7eb4ba2113a3075dcb81ea0f29c3249",
+        "width": 1080,
+        "height": 1920,
+        "duration_s": 12.25,
+        "has_audio": false,
+        "instagram_feed_safe": false
+      },
+      "feed": {
+        "path": "assets/_look/january-2027/cinematic-jan7-rush-hour/jan7-rush-hour-review-v3-feed.mp4",
+        "sha256": "bb5740717c2474efb254d99e7ddf65be2cc9a3975fdfe382f67bd631c1d1bab7",
+        "width": 1080,
+        "height": 1350,
+        "duration_s": 12.25,
+        "has_audio": false,
+        "instagram_feed_safe": true
+      }
+    },
+    "marks_s": {
+      "type_in": 3.0833333333333335,
+      "type_out": 11.625,
+      "offerings_readable": 7.875
+    },
+    "loop_closed": true,
+    "note": "v2 with one more second of pause after the latecomer stops, at the Founder's request."
+  },
+  "founder_keep": true,
+  "founder_keep_at": "2026-12-27T16:31:00-06:00",
+  "founder_lock_at": "2026-12-27T16:31:00-06:00",
+  "locked_cut": "v3",
+  "loop_closed": true,
+  "loop_note": "Opening and ending match. Vertical seam MAE 1.98, feed 2.15. Type leaves before the loop closes.",
+  "locked_files": {
+    "vertical": "assets/_look/january-2027/cinematic-jan7-rush-hour/jan7-rush-hour-locked-vertical.mp4",
+    "vertical_bytes": 18100823,
+    "vertical_sha256": "c5f90232cd3e1961b7d707ab4295cb7ff7eb4ba2113a3075dcb81ea0f29c3249",
+    "feed": "assets/_look/january-2027/cinematic-jan7-rush-hour/jan7-rush-hour-locked-feed.mp4",
+    "feed_bytes": 16517662,
+    "feed_sha256": "bb5740717c2474efb254d99e7ddf65be2cc9a3975fdfe382f67bd631c1d1bab7",
+    "duration_s": 12.25,
+    "vertical_size": "1080x1920",
+    "feed_size": "1080x1350"
   }
 }

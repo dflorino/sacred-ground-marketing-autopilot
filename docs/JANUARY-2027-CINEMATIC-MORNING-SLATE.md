@@ -1,6 +1,6 @@
 # January 2027 cinematic morning slate
 
-**Status:** January 4, 5, 8, 9, 12, 24, and 30 are scheduled. Other mornings are not scheduled.  
+**Status:** January 4, 5, 8, 9, 10, 12, 24, and 30 are scheduled. January 7 is locked and not scheduled. Other mornings are not scheduled.  
 **Month:** January 2027, first full cinematic production and performance evaluation month.  
 **Ceiling:** $50. Ceiling, not a spending target.  
 **Billable generation:** $0 until a named campaign and its budget are approved.  
@@ -88,7 +88,7 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 - **Facts:** Adie TEC 31768, 12–5. Sherry Tai Chi TEC 36324, 12–1. Lori TEC 35880, 4:30–7. Renee TEC 35462, 5–8, free community appointments. Do not invent a morning Renee hour.
 - **Concept:** **RUSH HOUR.** A woman practices tai chi in a busy crosswalk and the intersection slows to her pace. Linked to Sherry's Tai Chi Gung. REALITY HAS OTHER PLANS moved to January 12.
 - **Method:** premium, three takes from one locked camera.
-- **Max cost:** $3.41. Spent $3.41. Silent review film awaiting review.
+- **Max cost:** $3.41. Spent $3.41. v3 locked December 27, 2026, 4:31 PM CT. Not scheduled.
 - **Development:** [`JANUARY-7-2027-RUSH-HOUR-PACKET.md`](JANUARY-7-2027-RUSH-HOUR-PACKET.md).
 
 ### January 8 — Lori 4–7, Lisa Maria class 7–8:30.
@@ -112,7 +112,7 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 - **Facts:** Divine Insight. Akashic Records or Angel Card Readings.
 - **Concept:** **THE ENDLESS ARCHIVE.** A woman opens a ledger and the library shelves rise into an endless archive. A librarian hands down the book meant for her. Linked to Janel's Akashic Records readings. A BOOK THAT OPENS ITSELF TO YOUR PAGE is unused.
 - **Method:** premium, three continuous takes.
-- **Max cost:** $3.41. Spent $3.40. Silent review film awaiting review.
+- **Max cost:** $3.41. Spent $3.40. Locked and scheduled for 9:00 AM CT.
 - **Development:** [`JANUARY-10-2027-ENDLESS-ARCHIVE-PACKET.md`](JANUARY-10-2027-ENDLESS-ARCHIVE-PACKET.md).
 
 ### January 11 — Lisa Maria, 12–5.

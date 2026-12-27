@@ -1,6 +1,6 @@
 # January 7, 2027 — Rush Hour
 
-**Status:** Concept approved by the Founder on December 27, 2026 at 3:19 PM CT. Storyboard approved at 3:40 PM CT. Film production approved for $3.41 total. Created. Silent review film awaiting review. Not locked or scheduled.
+**Status:** Concept approved by the Founder on December 27, 2026 at 3:19 PM CT. Storyboard approved at 3:40 PM CT. Film production approved for $3.41 total. v3 approved and locked December 27, 2026, 4:31 PM CT. Not scheduled.
 
 **Facts, live TEC December 27, 2026, America/Chicago:**
 - Tarot with Adie, 12:00–5:00 PM. TEC 31768. `/book/adie/`
@@ -128,3 +128,9 @@ The film runs about 26 seconds. The offerings are fully readable for 10 seconds.
 The Founder found the pauses in the middle too long. v2 is a local recut of the same takes at no added cost. It runs about 11 seconds, no pause lasts more than 2 seconds, and the offerings stay readable for about 7 seconds over the continuing action. v1 is preserved.
 
 Watch page: `assets/_look/january-2027/SEE-THESE/cinematic-jan7-rush-hour/WATCH-v2.html`.
+
+## Locked film v3 — December 27, 2026, 4:31 PM CT
+
+The Founder asked for one more second of pause on v2 and then to lock it. v3 runs 12.25 seconds. Locked files are `jan7-rush-hour-locked-vertical.mp4` and `jan7-rush-hour-locked-feed.mp4`. Not scheduled.
+
+Watch page: `assets/_look/january-2027/SEE-THESE/cinematic-jan7-rush-hour/WATCH-v3.html`.

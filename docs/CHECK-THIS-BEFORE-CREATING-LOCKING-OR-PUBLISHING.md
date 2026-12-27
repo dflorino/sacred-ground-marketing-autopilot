@@ -32,7 +32,7 @@ A created asset waits for review. Lock it only after the Founder approves that s
 
 A creative lock is not permission to publish. Nothing is scheduled until the Founder separately authorizes publication of that asset on that date.
 
-January 2 through January 31, 2027 mornings stay unscheduled unless the Founder separately authorizes that date. On December 27, 2026 at 1:56 PM CT she authorized the mornings locked so far. January 4, 5, 8, 9, 24, and 30 are scheduled. At 2:53 PM CT she authorized the January 7 film. At 3:05 PM CT she moved it to a day Robert is in, because he is the only one who reads with a regular deck of playing cards. It is scheduled for January 12, and January 7 is open. January 1 fireworks keep their earlier authorization. The hold is enforced by `marketing/publication_holds.py` from `config/publication_holds.json`. A held January morning is released only when its `config/morning_flyers.json` entry is Founder-approved and has `publishing_authorized: true`.
+January 2 through January 31, 2027 mornings stay unscheduled unless the Founder separately authorizes that date. On December 27, 2026 at 1:56 PM CT she authorized the mornings locked so far. January 4, 5, 8, 9, 24, and 30 are scheduled. At 2:53 PM CT she authorized the January 7 film. At 3:05 PM CT she moved it to a day Robert is in, because he is the only one who reads with a regular deck of playing cards. It is scheduled for January 12. At 4:31 PM CT she authorized January 10, which is scheduled, and locked the new January 7 film without scheduling it. January 1 fireworks keep their earlier authorization. The hold is enforced by `marketing/publication_holds.py` from `config/publication_holds.json`. A held January morning is released only when its `config/morning_flyers.json` entry is Founder-approved and has `publishing_authorized: true`.
 
 Automatic AI flyer generation is off for every January 2027 morning. Manual creative work is unaffected.
 
@@ -77,6 +77,8 @@ No locked asset was changed, regenerated, or unlocked. Lock records and file has
 | January 24 | NOT EVERYTHING MADE OF STONE IS MEANT TO STAND STILL. | Seam closed. The crystal bloom at the start of the return flashes on in one frame. |
 | January 30 | THREE READINGS. ONE WINTER WINDOW. | Closed. The return is the same take in reverse. |
 | January 9 | SPOON BENDING CLASS | Closed. Locked December 27, 2026, 1:56 PM CT. |
+| January 7 | TAI CHI GUNG | Closed. v3 locked December 27, 2026, 4:31 PM CT. |
+| January 10 | AKASHIC RECORDS READING | Closed. Locked December 27, 2026, 4:31 PM CT. |
 
 January 8, 24, and 30 hold a still frame while the type is on screen, then play the take backward.
 
