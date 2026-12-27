@@ -30,9 +30,9 @@ Local:
 - `assets/_look/january-2027/cinematic-jan24-bird/jan24-crystalline-bird-vertical.mp4`
 - `assets/_look/january-2027/cinematic-jan24-bird/jan24-crystalline-bird-feed.mp4`
 
-WordPress review copies, unpublished:
-- Vertical media 37181: https://shopsacredground.com/wp-content/uploads/jan24-cinematic-bird-review-vertical.mp4
-- Feed media 37182: https://shopsacredground.com/wp-content/uploads/jan24-cinematic-bird-review-feed.mp4
+WordPress review copies, unpublished. V2 keeps the entire selenite and the entire bird:
+- Vertical media 37184: https://shopsacredground.com/wp-content/uploads/jan24-cinematic-bird-review-v2-vertical.mp4
+- Feed media 37186: https://shopsacredground.com/wp-content/uploads/jan24-cinematic-bird-review-v2-feed.mp4
 
 Press Play. Nothing autoplays.
 

@@ -12,10 +12,10 @@
   "paid_generation_usd": 0,
   "audio": "silent",
   "review_urls": {
-    "vertical": "https://shopsacredground.com/wp-content/uploads/jan24-cinematic-bird-review-vertical.mp4",
-    "feed": "https://shopsacredground.com/wp-content/uploads/jan24-cinematic-bird-review-feed.mp4",
-    "vertical_media_id": 37181,
-    "feed_media_id": 37182
+    "vertical": "https://shopsacredground.com/wp-content/uploads/jan24-cinematic-bird-review-v2-vertical.mp4",
+    "feed": "https://shopsacredground.com/wp-content/uploads/jan24-cinematic-bird-review-v2-feed.mp4",
+    "vertical_media_id": 37184,
+    "feed_media_id": 37186
   },
   "spend": {
     "founder_spend_approved": false,

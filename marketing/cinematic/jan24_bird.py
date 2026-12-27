@@ -47,24 +47,61 @@ def _font(size: int, index: int) -> ImageFont.FreeTypeFont:
     return ImageFont.truetype(AVENIR, size, index=index)
 
 
-def _fit_cover(im: Image.Image, w: int, h: int, *, subject_y: float) -> Image.Image:
+def _paste_logo_in_box(
+    canvas: Image.Image,
+    logo_path: str,
+    box: Tuple[int, int, int, int],
+    *,
+    opacity: float = 0.85,
+) -> Image.Image:
+    pic_x, pic_y, pic_w, pic_h = box
+    out = canvas.convert("RGBA")
+    logo = Image.open(logo_path).convert("RGBA")
+    target_w = max(56, int(pic_w * 0.13))
+    ratio = target_w / logo.width
+    logo = logo.resize((target_w, int(logo.height * ratio)), Image.Resampling.LANCZOS)
+    alpha = logo.split()[-1].point(lambda p: int(p * opacity))
+    logo.putalpha(alpha)
+    x = pic_x + int(pic_w * 0.05)
+    y = pic_y + pic_h - logo.height - int(pic_h * 0.04)
+    out.alpha_composite(logo, (x, y))
+    return out
+
+
+def _fit_vertical(im: Image.Image, w: int, h: int) -> Image.Image:
+    """Keep the full original height. Never crop the selenite or the bird."""
     im = im.convert("RGB")
-    scale = max(w / im.width, h / im.height)
-    nw, nh = int(im.width * scale + 0.5), int(im.height * scale + 0.5)
+    scale = h / im.height
+    nw, nh = int(im.width * scale + 0.5), h
     im = im.resize((nw, nh), Image.Resampling.LANCZOS)
-    arr = np.asarray(im.convert("L"), dtype=np.float32)
-    bright = arr > 175
-    if int(bright.sum()) > 80:
-        ys, xs = np.nonzero(bright)
-        cy = float(ys.mean())
-        cx = float(xs.mean())
-    else:
-        cy, cx = nh * 0.42, nw * 0.50
-    left = int(round(cx - w / 2.0))
-    top = int(round(cy - h * subject_y))
-    left = max(0, min(left, nw - w))
-    top = max(0, min(top, nh - h))
-    return im.crop((left, top, left + w, top + h))
+    if nw == w:
+        return im
+    if nw > w:
+        left = (nw - w) // 2
+        return im.crop((left, 0, left + w, h))
+    canvas = Image.new("RGB", (w, h), im.getpixel((0, 0)))
+    canvas.paste(im, ((w - nw) // 2, 0))
+    return canvas
+
+
+def _edge_fill(im: Image.Image) -> Tuple[int, int, int]:
+    arr = np.asarray(im.convert("RGB"))
+    sample = np.concatenate([arr[:, :8].reshape(-1, 3), arr[:, -8:].reshape(-1, 3)], axis=0)
+    color = np.median(sample, axis=0)
+    return int(color[0]), int(color[1]), int(color[2])
+
+
+def _fit_feed(im: Image.Image, w: int, h: int) -> Tuple[Image.Image, Tuple[int, int, int, int]]:
+    """Fit the entire 9:16 take inside 4:5. The wand and bird stay whole."""
+    im = im.convert("RGB")
+    scale = min(w / im.width, h / im.height)
+    nw, nh = int(im.width * scale + 0.5), int(im.height * scale + 0.5)
+    fitted = im.resize((nw, nh), Image.Resampling.LANCZOS)
+    canvas = Image.new("RGB", (w, h), _edge_fill(fitted))
+    x = (w - nw) // 2
+    y = (h - nh) // 2
+    canvas.paste(fitted, (x, y))
+    return canvas, (x, y, nw, nh)
 
 
 def _text_width(font: ImageFont.FreeTypeFont, text: str) -> int:
@@ -111,18 +148,25 @@ def _appear(t: float, start: float, fade: float = 0.32) -> float:
 def _type_frame(base: Image.Image, t: float, profile_id: str) -> Image.Image:
     spec = profile(profile_id)
     w, h = int(spec["width"]), int(spec["height"])
-    subject_y = 0.28 if profile_id == "feed" else 0.40
-    canvas = _fit_cover(base, w, h, subject_y=subject_y).convert("RGBA")
+    picture_box = (0, 0, w, h)
+    if profile_id == "feed":
+        fitted, picture_box = _fit_feed(base, w, h)
+        canvas = fitted.convert("RGBA")
+    else:
+        canvas = _fit_vertical(base, w, h).convert("RGBA")
     overlay = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-    max_w = int(w * 0.86)
+    pic_x, pic_y, pic_w, pic_h = picture_box
+    max_w = int(pic_w * 0.86)
     if profile_id == "vertical":
         headline_size, fact_size, contact_size = 58, 32, 26
         headline_y, fact_y, contact_y = int(h * 0.66), int(h * 0.84), int(h * 0.935)
         line_gap = 64
     else:
-        headline_size, fact_size, contact_size = 40, 24, 22
-        headline_y, fact_y, contact_y = int(h * 0.68), int(h * 0.845), int(h * 0.935)
-        line_gap = 44
+        headline_size, fact_size, contact_size = 34, 22, 20
+        headline_y = pic_y + int(pic_h * 0.66)
+        fact_y = pic_y + int(pic_h * 0.84)
+        contact_y = pic_y + int(pic_h * 0.935)
+        line_gap = 40
     head_op = _appear(t, HEADLINE_AT)
     for i, line in enumerate(HEADLINE):
         font = _fit_line(line, max_w, headline_size, 8, 32)
@@ -146,7 +190,10 @@ def _type_frame(base: Image.Image, t: float, profile_id: str) -> Image.Image:
     )
     canvas = Image.alpha_composite(canvas, overlay)
     if t >= 0.40:
-        canvas = paste_logo(canvas, LOGO)
+        if profile_id == "feed":
+            canvas = _paste_logo_in_box(canvas, LOGO, picture_box)
+        else:
+            canvas = paste_logo(canvas, LOGO)
     return canvas.convert("RGB")
 
 
