@@ -1,6 +1,6 @@
 # January 7, 2027 — Rush Hour
 
-**Status:** Concept approved by the Founder on December 27, 2026 at 3:19 PM CT. Storyboard awaiting review. Nothing generated or spent. Not scheduled.
+**Status:** Concept approved by the Founder on December 27, 2026 at 3:19 PM CT. Storyboard approved at 3:40 PM CT. Two reference stills made for $0.17 and awaiting review. Video not authorized. Not scheduled.
 
 **Facts, live TEC December 27, 2026, America/Chicago:**
 - Tarot with Adie, 12:00–5:00 PM. TEC 31768. `/book/adie/`
@@ -97,3 +97,14 @@ Estimates use the December 26 prices. Nothing is authorized yet.
 4. The next movement, 5 seconds at 720p, ending on the opening frame. About $0.72.
 
 Estimated total about $3.41. Type, timing, and both formats are finished locally.
+
+## Reference stills — December 27, 2026
+
+Review page: `assets/_look/january-2027/SEE-THESE/cinematic-jan7-rush-hour/REVIEW.html`. Prompts are in `marketing/cinematic/jan7_rush_hour_stills.py`.
+
+| Still | Built from | Cost |
+|---|---|---|
+| The intersection | Text | $0.08 |
+| The woman | The intersection still | $0.09 |
+
+Total $0.17. Further generation is closed.
