@@ -11,23 +11,23 @@
   "schedule": false,
   "title": "The Spoon Wouldn't Bend",
   "headline": null,
-  "paid_generation_usd": 0.35,
+  "paid_generation_usd": 0.54,
   "audio": "silent",
   "packet": "docs/JANUARY-9-2027-SPOON-WOULDNT-BEND-PACKET.md",
   "spend": {
     "founder_spend_approved": true,
     "further_generation_authorized": false,
-    "authorized_usd": 0.36,
-    "spent_usd_actual": 0.35,
+    "authorized_usd": 0.54,
+    "spent_usd_actual": 0.54,
     "estimated_usd": 5.4,
-    "note": "Founder December 27, 2026, 12:52 PM CT approved four reference stills at a maximum total of $0.36. The $5.40 production estimate is acknowledged and not authorized.",
+    "note": "Founder December 27, 2026, 1:05 PM CT approved two corrected reference stills at a maximum additional $0.19. The $5.60 production estimate is acknowledged and not authorized.",
     "reference_stills_estimate_usd": 0.36,
-    "max_cost_per_video_usd": 0.09,
-    "max_cost_per_shot_usd": 0.09,
-    "max_generation_attempts": 4,
+    "max_cost_per_video_usd": 0.1,
+    "max_cost_per_shot_usd": 0.1,
+    "max_generation_attempts": 6,
     "max_concurrent_billable_jobs": 1,
     "image_model": "x-ai/grok-imagine-image-2.0",
-    "scope": "reference_stills_only",
+    "scope": "corrected_reference_stills_only",
     "total_production_budget_authorized": false
   },
   "live_facts": {
@@ -185,7 +185,8 @@
         "reference": "03-town",
         "job_id": "1798397831",
         "actual_cost_usd": 0.09,
-        "disposition": "retain_architecture_correct_street_objects"
+        "disposition": "retain_architecture_correct_street_objects",
+        "backup_preserved": true
       }
     ],
     "known_issues": [
@@ -197,7 +198,7 @@
     "reviewed_at": "2026-12-27T13:02:00-06:00"
   },
   "correction_proposal": {
-    "authorized": false,
+    "authorized": true,
     "stills": [
       {
         "id": "05-woman-v2",
@@ -223,6 +224,53 @@
       "return_4s": 1.02
     },
     "revised_total_usd": 5.6,
-    "includes_spent_usd": 0.35
+    "includes_spent_usd": 0.35,
+    "authorized_at": "2026-12-27T13:05:00-06:00"
+  },
+  "corrected_stills": {
+    "status": "awaiting_review",
+    "founder_approved": false,
+    "review_page": "assets/_look/january-2027/SEE-THESE/cinematic-jan9-spoon/REVIEW-CORRECTED.html",
+    "stills": [
+      {
+        "id": "05-woman-v2",
+        "native": "assets/_look/january-2027/cinematic-jan9-spoon/jan9-05-woman-v2-native.png",
+        "review": "assets/_look/january-2027/SEE-THESE/cinematic-jan9-spoon/jan9-05-woman-v2.jpg",
+        "sha256": "2910e31eff29567d503d498304a232bd84d578779eee711386a97e85e96c3811",
+        "size": [
+          1584,
+          2816
+        ],
+        "model": "x-ai/grok-imagine-image-2.0",
+        "references": [
+          "ref-woman-crop.jpg",
+          "ref-street-crop.jpg"
+        ],
+        "job_id": "1798398384",
+        "actual_cost_usd": 0.1
+      },
+      {
+        "id": "06-bending-town-v2",
+        "native": "assets/_look/january-2027/cinematic-jan9-spoon/jan9-06-bending-town-v2-native.png",
+        "review": "assets/_look/january-2027/SEE-THESE/cinematic-jan9-spoon/jan9-06-bending-town-v2.jpg",
+        "sha256": "b3a3ff9fb5d72f88fc616fc0c2f9c65b6a25b55b86584a14c3be25128cb3acbf",
+        "size": [
+          1584,
+          2816
+        ],
+        "model": "x-ai/grok-imagine-image-2.0",
+        "references": [
+          "jan9-04-bending-town.jpg"
+        ],
+        "job_id": "1798398423",
+        "actual_cost_usd": 0.09
+      }
+    ],
+    "known_issues": [
+      "Her gaze reads as looking ahead past the spoon rather than down at it.",
+      "The lamppost outside her window stays straight.",
+      "In the corrected bending town the lampposts lost their lamp heads and two joined into arches.",
+      "The trees in the corrected bending town stay mostly upright."
+    ]
   }
 }
