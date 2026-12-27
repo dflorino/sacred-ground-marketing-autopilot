@@ -1,6 +1,6 @@
 # January 9, 2027 — The Spoon Wouldn't Bend
 
-**Status:** Concept approved by the Founder on December 27, 2026. Storyboard creatively approved the same day at 12:50 PM CT with the refinements below. Reference stills wait for cost confirmation. No video until she approves the visual direction. Nothing has been generated or spent. Not scheduled. Not published.
+**Status:** Concept approved by the Founder on December 27, 2026. Storyboard creatively approved the same day at 12:50 PM CT with the refinements below. Four reference stills were approved at 12:52 PM CT with a $0.36 maximum and were generated for $0.35. They are awaiting review. No video until she approves the reference stills. The $5.40 production estimate is acknowledged and not authorized. Not scheduled. Not published.
 
 **Facts, live TEC December 27, 2026, America/Chicago:**
 - Tarot with Adie, 11:00 AM–3:00 PM. TEC 31770. `/book/adie/`. On the morning plate Adie is Cards.
@@ -100,7 +100,7 @@ The master is silent. If sound is wanted later, it would be one restrained layer
 
 ## Proposed production
 
-Not authorized. Estimates use the December 26 prices.
+Only the reference stills were authorized. Estimates use the December 26 prices.
 
 1. Four reference stills for review: the woman, the diner, the surrounding town, and the dramatic architectural bending. Up to $0.09 each, $0.36 total.
 2. Interior bend, 6 seconds, Premium Grok Imagine Video 1.5. About $1.51.
@@ -111,3 +111,23 @@ Not authorized. Estimates use the December 26 prices.
 Estimated total about $5.40, including the reference stills, inside the $6.00 January 9 ceiling on the slate. This leaves little room for a retake. Type, timing, and both formats are finished locally.
 
 Every shot of the woman comes from the same approved master still. Each interior take begins on the last frame of the one before it. The town shot does not show her face.
+
+## Reference stills — December 27, 2026
+
+Review page: `assets/_look/january-2027/SEE-THESE/cinematic-jan9-spoon/REVIEW.html`. Model `x-ai/grok-imagine-image-2.0`, 2K, medium quality, one attempt each. Prompts are in `marketing/cinematic/jan9_spoon_stills.py`.
+
+| Still | Built from | Cost |
+|---|---|---|
+| The woman | The diner still | $0.09 |
+| The diner | The town still | $0.09 |
+| The town | Text | $0.08 |
+| The town bends | The town still | $0.09 |
+
+Total $0.35. Further generation is closed.
+
+Known issues for review:
+
+- The view through the diner window shows the diner's own exterior at the end of the street.
+- The woman shares the spoon and cup area with the customer behind her.
+- The lamppost outside the window did not bow in the woman's still.
+- In the bending town, the lampposts and trees stay mostly upright.
