@@ -101,7 +101,7 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 - **Facts:** Adie 11–3. Lita Bend the Spoon 1–2:30. Robert 3–7:30. Lori 4–7. Andre Sonic Fusion 7–8:30.
 - **Concept:** **THE SPOON WOULDN'T BEND.** Concept approved December 27, 2026. A woman tries so hard to bend a teaspoon that she bends the whole town without noticing. The spoon bends only after she gives up. Replaces the unused THE SPOON REMEMBERS IT IS METAL.
 - **Method:** premium multi-shot. One master character reference. Local type.
-- **Max cost:** $6.00. Nothing spent. Production waits for storyboard and budget approval.
+- **Max cost:** $6.00. Nothing spent. Storyboard approved December 27, 2026. Reference stills wait for cost confirmation, and video waits for visual approval.
 - **Development:** [`JANUARY-9-2027-SPOON-WOULDNT-BEND-PACKET.md`](JANUARY-9-2027-SPOON-WOULDNT-BEND-PACKET.md).
 
 ### January 10 — Janel, 1–5.

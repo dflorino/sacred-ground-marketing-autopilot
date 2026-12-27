@@ -1,6 +1,6 @@
 # January 9, 2027 — The Spoon Wouldn't Bend
 
-**Status:** Concept approved by the Founder on December 27, 2026. The storyboard below is waiting for her review. Nothing has been generated or spent. Not scheduled. Not published.
+**Status:** Concept approved by the Founder on December 27, 2026. Storyboard creatively approved the same day at 12:50 PM CT with the refinements below. Reference stills wait for cost confirmation. No video until she approves the visual direction. Nothing has been generated or spent. Not scheduled. Not published.
 
 **Facts, live TEC December 27, 2026, America/Chicago:**
 - Tarot with Adie, 11:00 AM–3:00 PM. TEC 31770. `/book/adie/`. On the morning plate Adie is Cards.
@@ -17,7 +17,8 @@ A woman concentrates so hard on bending one teaspoon that she bends an entire to
 
 ## Direction
 
-- A small independent film. Real diner, real town, ordinary people.
+- A small independent film. Real diner, real town, ordinary people. Nothing that looks like an AI fantasy illustration.
+- Do not explain the visual joke. Let the audience discover it.
 - Reality bends like soft metal. Brick, chrome, wood, and glass keep their texture while they curve.
 - Everything curves toward her.
 - No glowing energy, magical particles, light effects, or exaggerated reactions. Nobody panics or points.
@@ -25,10 +26,10 @@ A woman concentrates so hard on bending one teaspoon that she bends an entire to
 
 ## Setting and character
 
-- **Diner:** a working neighborhood diner on a cold January morning. Worn laminate counter with a chrome edge, round vinyl stools, pendant lamps, a coffee urn, a few regulars. A wide window behind her looks onto the main street.
+- **Diner:** an authentic, timeless, cinematic neighborhood diner on a cold January morning. Worn laminate counter with a chrome edge, round vinyl stools, pendant lamps, a coffee urn, a few regulars. A wide window behind her looks onto the main street.
 - **Town:** a believable Midwestern downtown. Two- and three-story brick buildings, lampposts, bare trees, a traffic light, parked cars. No readable signs. Sacred Ground's storefront does not appear.
 - **Character:** one woman in her early thirties. Dark hair loosely tied back, rust-colored knit sweater, a charcoal coat on the stool beside her. She is a fictional customer and is not a portrait of Lita or any other practitioner.
-- **Light:** low winter sun through the window from camera left. Natural color.
+- **Light:** beautiful natural winter morning light, low sun through the window from camera left. Natural color.
 - **Spoon:** one plain stainless teaspoon lying beside a white coffee cup.
 
 ## Storyboard
@@ -45,7 +46,7 @@ The chrome edge of the counter curves inward around her. The empty stools lean i
 
 ### 3. The town bends (5.0–8.5s)
 
-Wide exterior from down the main street, looking toward the diner. The brick buildings on both sides curve inward over the road. Trees, lampposts, and the traffic light all lean toward the diner. The street itself rises into a shallow curve. A man walking his dog continues along the sidewalk. A car drives through the intersection. Nobody reacts.
+Wide exterior from down the main street, looking toward the diner. This is the spectacular moment. The brick buildings on both sides curve dramatically inward and arch over the road, keeping photorealistic textures and believable surroundings. Trees, lampposts, and the traffic light all lean toward the diner. The street itself rises into a shallow curve. A man walking his dog continues along the sidewalk. A car drives through the intersection. Nobody reacts.
 
 ### 4. She gives up (8.5–10.5s)
 
@@ -57,7 +58,7 @@ Her back is to the counter. The camera moves gently in toward the teaspoon. It b
 
 ### 6. The signature (12.0–16.0s)
 
-The bent spoon stays in view. The headline and the day's offerings appear in the quiet area of the frame. The camera drifts slowly back out.
+The bent spoon stays in view. The day's offerings appear in the quiet area of the frame. There is no headline. The camera drifts slowly back out.
 
 ### 7. One more try (16.0–18.0s)
 
@@ -70,7 +71,7 @@ The type fades. She stops with her coat half on and turns back toward the counte
 | Opening frame | She stares at the straight spoon. One lamppost outside is slightly bowed. |
 | Visual transformation | The diner and then the town curve toward her. |
 | Creative payoff | After she gives up, the spoon bends behind her back. |
-| Promotional reveal | Headline and offerings appear beside the bent spoon. |
+| Promotional reveal | The day's offerings appear beside the bent spoon. |
 | Typography exit | Controlled fade before she turns around. |
 | Return mechanism | She decides to try again. The spoon straightens before she sees it. |
 | Final frame | She is seated again, staring at the straight spoon, with the lamppost slightly bowed. |
@@ -78,7 +79,7 @@ The type fades. She stops with her coat half on and turns back toward the counte
 
 ## Typography
 
-- Headline: **SHE ONLY WANTED TO BEND THE SPOON.**
+- No headline. The Founder removed SHE ONLY WANTED TO BEND THE SPOON so the joke is not explained.
 - Adie · Cards · 11–3
 - Lita · Bend the Spoon · 1–2:30
 - Robert · Cards · 3–7:30
@@ -101,12 +102,12 @@ The master is silent. If sound is wanted later, it would be one restrained layer
 
 Not authorized. Estimates use the December 26 prices.
 
-1. Master stills for review: the woman in the diner, the bent diner, the town, the bent town, and the spoon close-up. About $0.40.
+1. Four reference stills for review: the woman, the diner, the surrounding town, and the dramatic architectural bending. Up to $0.09 each, $0.36 total.
 2. Interior bend, 6 seconds, Premium Grok Imagine Video 1.5. About $1.51.
 3. Town bend, 4 seconds, Premium Grok Imagine Video 1.5. About $1.01.
 4. Release and spoon, 6 seconds, Premium Grok Imagine Video 1.5. About $1.51.
 5. Return to the opening frame, 4 seconds, Premium Grok Imagine Video 1.5, ending on the opening still. About $1.01.
 
-Estimated total about $5.44, inside the $6.00 January 9 ceiling on the slate. This leaves little room for a retake. Type, timing, and both formats are finished locally.
+Estimated total about $5.40, including the reference stills, inside the $6.00 January 9 ceiling on the slate. This leaves little room for a retake. Type, timing, and both formats are finished locally.
 
 Every shot of the woman comes from the same approved master still. Each interior take begins on the last frame of the one before it. The town shot does not show her face.

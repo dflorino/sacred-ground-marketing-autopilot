@@ -3,14 +3,14 @@
   "kind": "morning",
   "status": "concept_approved",
   "concept_approved_at": "2026-12-27T12:46:00-06:00",
-  "storyboard_status": "awaiting_founder_review",
+  "storyboard_status": "creatively_approved",
   "experimental": true,
   "founder_lock": false,
   "founder_approved": false,
   "publish": false,
   "schedule": false,
   "title": "The Spoon Wouldn't Bend",
-  "headline": "SHE ONLY WANTED TO BEND THE SPOON.",
+  "headline": null,
   "paid_generation_usd": 0,
   "audio": "silent",
   "packet": "docs/JANUARY-9-2027-SPOON-WOULDNT-BEND-PACKET.md",
@@ -19,16 +19,42 @@
     "further_generation_authorized": false,
     "authorized_usd": 0,
     "spent_usd_actual": 0,
-    "estimated_usd": 5.44,
-    "note": "Storyboard only. No generation or spending until the Founder approves production and a budget."
+    "estimated_usd": 5.4,
+    "note": "Reference stills wait for cost confirmation. No video until the Founder approves the visual direction.",
+    "reference_stills_estimate_usd": 0.36
   },
   "live_facts": {
     "checked_at": "2026-12-27T12:50:00-06:00",
-    "adie": {"tec": 31770, "hours": "11-3", "booking": "/book/adie/", "role": "Cards"},
-    "lita": {"tec": 28993, "hours": "1-2:30", "booking": "https://shopsacredground.com/lita-bend-the-spoon/", "role": "Bend the Spoon"},
-    "robert": {"tec": 32025, "hours": "3-7:30", "booking": "/book/robert/", "role": "Cards"},
-    "lori": {"tec": 36009, "hours": "4-7", "booking": "/book/lori-medium/", "role": "Mediumship"},
-    "andre": {"tec": 28330, "hours": "7-8:30", "booking": "/book/andre-sound-healing/", "role": "Sonic Fusion"}
+    "adie": {
+      "tec": 31770,
+      "hours": "11-3",
+      "booking": "/book/adie/",
+      "role": "Cards"
+    },
+    "lita": {
+      "tec": 28993,
+      "hours": "1-2:30",
+      "booking": "https://shopsacredground.com/lita-bend-the-spoon/",
+      "role": "Bend the Spoon"
+    },
+    "robert": {
+      "tec": 32025,
+      "hours": "3-7:30",
+      "booking": "/book/robert/",
+      "role": "Cards"
+    },
+    "lori": {
+      "tec": 36009,
+      "hours": "4-7",
+      "booking": "/book/lori-medium/",
+      "role": "Mediumship"
+    },
+    "andre": {
+      "tec": 28330,
+      "hours": "7-8:30",
+      "booking": "/book/andre-sound-healing/",
+      "role": "Sonic Fusion"
+    }
   },
   "preproduction": {
     "creative_concept": "A woman concentrates so hard on bending one teaspoon that she bends an entire town without noticing. The spoon bends only after she gives up.",
@@ -36,7 +62,9 @@
     "character_references": "One fictional woman in her early thirties. Master reference still to be approved before any video.",
     "visual_continuity": "One diner, one town, one woman, one spoon, low winter sun from camera left.",
     "motion_instructions": "Reality bends like soft metal toward her. No glow, particles, or exaggerated reactions.",
-    "typography_treatment": "Independent Avenir Next type. Five offerings at equal weight. Optima Regular SACRED GROUND. Circular sun logo.",
+    "typography_treatment": "No headline. Independent Avenir Next type. Five offerings at equal weight. Optima Regular SACRED GROUND. Circular sun logo.",
     "sound_direction": "Silent master."
-  }
+  },
+  "storyboard_approved_at": "2026-12-27T12:50:00-06:00",
+  "video_generation_authorized": false
 }
