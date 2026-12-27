@@ -1,0 +1,37 @@
+---
+description: Sacred Ground Library rebuild lock — beige cards, black type, Cursor-built, sandbox first
+alwaysApply: true
+---
+
+# The Library (HARD — Founder Dec 26, 2026)
+
+Before building, restyling, or publishing the Sacred Ground Library, read:
+
+`docs/building-the-library.md`
+
+GitHub: `dflorino/sacredground-maintenance` → `docs/BUILDING-THE-LIBRARY.md`
+
+Cursor built this Library. Do not wait for Claude HTML. Keep the live items, links, search, filters, leave-site modal, metrics, and Adventures playback. Locked stylesheet: `data/composites/library-sandbox/library-beige.css`.
+
+## Locked look
+
+- Beige cards `#f5edd9`, black type, hover `#efe4c8`
+- Same family as the Observatory founder note and The Monthly
+- Whole card is clickable, with hover
+- Hero pictures show whole
+- Adventures: press Play only. No autoplay
+
+## Do this
+
+1. Sandbox first. She reviews in Chrome at 100%.
+2. Keep page IDs and slugs.
+3. Live plugin, CSS, and pages only after she says go.
+4. Strip any sandbox banner before a live write.
+
+## Do not
+
+- Invent a new Library look
+- Start from the old dark cards and gold titles
+- Deploy maintenance plugin **1.4.11** as a side effect of this restyle
+- Treat the local folder `~/Projects/sacred-ground-library` as the GitHub record
+- Publish from chat memory

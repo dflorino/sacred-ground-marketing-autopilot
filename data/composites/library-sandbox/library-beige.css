@@ -1,0 +1,240 @@
+/*
+ * Sacred Ground Library — beige architecture
+ * Founder lock December 26, 2026.
+ * Same family as the Observatory founder note and The Monthly:
+ * beige cards #f5edd9, black type, hover, clickable whole cards.
+ *
+ * This file is the locked overlay. Live plugin CSS stays 1.4.10 until
+ * she says go. Do not invent a new Library look.
+ */
+
+.sg-lib-wrap.sg-lib-wrap {
+  background-color: #1b0f3a;
+}
+
+.sg-lib-hero-img {
+  aspect-ratio: auto;
+  object-fit: contain;
+  height: auto;
+}
+
+.sg-lib-wrap .sg-lib-heading,
+.sg-lib-wrap .sg-lib-subheading,
+.sg-sound-landing-title {
+  color: #f5d78e;
+}
+
+.sg-lib-wrap .sg-lib-subheading,
+.sg-sound-landing-intro {
+  color: #f4efe6;
+}
+
+.sg-lib-wrap .sg-lib-search {
+  background: #f5edd9;
+  color: #111111;
+  border: 1px solid rgba(140, 104, 36, 0.42);
+}
+
+.sg-lib-wrap .sg-lib-search::placeholder {
+  color: #5a5148;
+}
+
+.sg-lib-wrap .sg-lib-search:focus {
+  border-color: #8a6410;
+}
+
+.sg-lib-wrap .sg-lib-card,
+.sg-sound-cat-card,
+.sg-hub-grid .sg-sound-cat-card,
+.sg-lib-reel,
+.sg-lib-podcast-list,
+.sg-sound-list,
+.sg-sound-meta,
+.sg-lib-leave-modal__box,
+.sg-lib-guide {
+  background: #f5edd9;
+  border: 1px solid rgba(140, 104, 36, 0.42);
+  color: #111111;
+  box-shadow: 0 11.2px 27.2px rgba(8, 4, 22, 0.28);
+}
+
+.sg-lib-wrap .sg-lib-card:hover,
+.sg-sound-cat-card:has(.sg-sound-cat-card__link):hover,
+.sg-sound-cat-card:has(.sg-sound-cat-card__link):focus-within,
+.sg-lib-reel:hover {
+  background: #efe4c8;
+  border-color: #8a6410;
+}
+
+.sg-lib-wrap .sg-lib-card__title,
+.sg-lib-wrap .sg-lib-card:hover .sg-lib-card__title,
+.sg-lib-wrap .sg-lib-card__excerpt,
+.sg-sound-cat-card__title,
+.sg-lib-reel__title,
+.sg-lib-reel__excerpt,
+.sg-lib-podcast-title,
+.sg-lib-wrap .sg-lib-podcast-title,
+.sg-lib-wrap .sg-lib-podcast-desc,
+.sg-sound-row__title,
+.sg-lib-wrap .sg-sound-row__title,
+.sg-lib-wrap .sg-sound-row__desc,
+.sg-sound-meta,
+.sg-sound-meta-title,
+.sg-lib-leave-modal__title,
+.sg-lib-leave-modal__text,
+.sg-lib-leave-modal__host,
+.sg-lib-guide,
+.sg-lib-guide h1,
+.sg-lib-guide h2,
+.sg-lib-guide a,
+.sg-lib-guide p,
+.sg-lib-guide li {
+  color: #111111 !important;
+}
+
+.sg-lib-wrap .sg-lib-card__title,
+.sg-sound-cat-card__title,
+.sg-lib-reel__title,
+.sg-lib-podcast-title,
+.sg-lib-wrap .sg-lib-podcast-title,
+.sg-sound-row__title,
+.sg-lib-wrap .sg-sound-row__title,
+.sg-sound-meta-title,
+.sg-lib-leave-modal__title,
+.sg-lib-guide h1,
+.sg-lib-guide h2 {
+  font-weight: 700;
+}
+
+.sg-lib-wrap .sg-lib-card__badge,
+.sg-lib-wrap .sg-sound-badge,
+.sg-sound-row__badge,
+.sg-lib-reel__ep {
+  background: #111111;
+  border-color: #111111;
+  color: #f5edd9 !important;
+}
+
+.sg-lib-wrap .sg-lib-card__image {
+  background-color: #efe4c8;
+}
+
+.sg-lib-podcast-row,
+.sg-sound-row {
+  background: #f5edd9;
+  border-color: rgba(140, 104, 36, 0.22);
+}
+
+.sg-lib-podcast-row:nth-child(4n+1),
+.sg-lib-podcast-row:nth-child(4n+2),
+.sg-sound-row:nth-child(4n+1),
+.sg-sound-row:nth-child(4n+2) {
+  background: #f5edd9;
+}
+
+.sg-lib-podcast-row:hover,
+.sg-sound-row:hover {
+  background: #efe4c8;
+}
+
+.sg-lib-wrap .sg-lib-podcast-category,
+.sg-sound-type-heading {
+  color: #f4efe6 !important;
+  border-bottom-color: rgba(245, 237, 217, 0.28);
+}
+
+.sg-lib-podcast-nav a {
+  color: #f5d78e !important;
+  border-color: rgba(245, 215, 142, 0.55);
+}
+
+.sg-lib-podcast-nav a:hover,
+.sg-lib-podcast-nav a:focus-visible {
+  background: #f5edd9 !important;
+  color: #111111 !important;
+}
+
+.sg-lib-leave-modal__cancel {
+  color: #111111;
+  border-color: rgba(140, 104, 36, 0.42);
+}
+
+.sg-lib-leave-modal__cancel:hover {
+  background: #efe4c8;
+}
+
+.sg-lib-wrap p[style*="color:#FFFFFF"],
+.sg-lib-wrap p[style*="color:#ffffff"] {
+  background: #f5edd9;
+  color: #111111 !important;
+  border: 1px solid rgba(140, 104, 36, 0.42);
+  border-radius: 14px;
+  padding: 1.1rem 1.25rem;
+  box-shadow: 0 11.2px 27.2px rgba(8, 4, 22, 0.28);
+}
+
+.sg-lib-guide {
+  max-width: 740px;
+  margin: 8.5rem auto 3.5rem;
+  padding: 1.6rem 1.5rem 1.8rem;
+  border-radius: 14px;
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+.sg-lib-guide a {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.sg-sound-copy-btn {
+  color: #111111;
+  border-color: rgba(140, 104, 36, 0.42);
+  background: #f5edd9;
+}
+
+.sg-sound-copy-btn:hover,
+.sg-sound-copy-btn:focus-visible {
+  background: #efe4c8;
+}
+
+.sg-back-link,
+.sg-sound-single__back,
+.sg-sound-related-categories a,
+.sg-sound-single__category a {
+  color: #f5d78e !important;
+}
+
+.sg-sound-single__title {
+  color: #f5d78e;
+}
+
+.sg-sound-single__bio,
+.sg-sound-related-categories {
+  color: #f4efe6;
+}
+
+.sg-sound-single__meta-item {
+  background: #f5edd9;
+  border-color: rgba(140, 104, 36, 0.42);
+  color: #111111;
+}
+
+.sg-lib-sandbox-banner {
+  position: sticky;
+  top: 0;
+  z-index: 100001;
+  background: #f5edd9;
+  color: #111111;
+  text-align: center;
+  font: 700 14px/1.4 -apple-system, BlinkMacSystemFont, sans-serif;
+  padding: 10px 16px;
+  border-bottom: 1px solid rgba(140, 104, 36, 0.42);
+}
+
+@media (max-width: 560px) {
+  .sg-lib-guide {
+    margin-top: 7.2rem;
+    padding: 1.2rem 1rem 1.4rem;
+  }
+}
