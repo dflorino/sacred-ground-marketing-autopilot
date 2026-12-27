@@ -88,7 +88,7 @@ Canonical file: **`config/reels_media.json`**. Agents must use these IDs / URLs 
 | Season 1 Episode 3 — First Crystal | **S1E3-B** | **26795** (plate **26790**) | `https://shopsacredground.com/wp-content/uploads/s01e03b-first-crystal.mp4` |
 | Season 1 Episode 9 | **S1E9** | **28256** (was **27385**; plate **27377**) | `https://shopsacredground.com/wp-content/uploads/S1E9.mp4` |
 | Season 1 Episode 11 | **S1E11** | **28153** (plate **28137**) | `https://shopsacredground.com/wp-content/uploads/s01e11-gen102-KEEP.mp4` |
-| Season 1 Episode 12 — Everybody Act Normal | **S1E12** | **DELETED — never post** | killed Sep 28 2026; do not re-upload |
+| Season 1 Episode 12 — Everybody Act Normal | **S1E12** | **NEVER PUBLISH** | withdrawn; Benz does not appear in Galactic Explorers; do not restore |
 | Season 1 Episode 13 | **S1E13** | **28802** (plate **28721**) | `https://shopsacredground.com/wp-content/uploads/ml-persona-20260927-162033-yd4V4U-6134628958.mp4` |
 | Season 1 Episode 14 — Moon Crystal | **S1E14** | **29023** (plate **28854**) | `https://shopsacredground.com/wp-content/uploads/ml-persona-20261005-155051-BV1oFo-6449382549.mp4` |
 | Season 1 Episode 15 — Crystal Three | **S1E15** | **32241** (plate **32006**) | `https://shopsacredground.com/wp-content/uploads/ml-persona-20261014-192816-bUGMAc-6202044315.mp4` |
@@ -108,7 +108,7 @@ Canonical file: **`config/reels_media.json`**. Agents must use these IDs / URLs 
 **S1E3** — KEEP **S1E3-B** media **26795** (not S1E3-A **26743**).  
 **S1E9** — USE video **28256** / `S1E9.mp4` (restored KEEP; old **27385** path 404). Plate **27377** (“S1E9 USE plate”) is still-only — never post as the Reel.  
 **S1E11** — USE video **28153** only (gen 102). Plate **28137** still-only. Never post gen 101 (**28126** / **28113**) or captioned archive **28125**.  
-**S1E12** — **NEVER POST.** Founder Sep 28: killed, deleted from WP library (28556 / 28515 / takes). Do not re-upload or schedule.  
+**S1E12** — **NEVER PUBLISH.** Founder Dec 26 2026: withdrawn because Benz does not want to appear in Galactic Explorers. Do not restore, recreate, publish, redistribute, or put it back on Library Adventures, the Sacred Ground app, or any future episode feed. Keep every other episode on its original number.  
 **S1E13** — USE video **28802** only. Plate **28721** still-only. Published all five **Wed Sep 30 2026 6:00 PM** America/Chicago.  
 **S1E14** — USE video **29023** only (gen 114). Plate **28854** still-only. Never post archive **29036** / gen 115 or withdrawn plates **28846 / 28847**. All five **Wed Oct 7 2026 6:00 PM** America/Chicago.  
 **S1E15** — USE video **32241** only (clip #120). Plate **32006** still-only. WP poster **32243** still-only. Do not post gen **117** / **31680** or sound-only Luca **31687**. All five **Wed Oct 14 2026 ~8:39 PM** America/Chicago.  

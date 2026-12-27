@@ -47,7 +47,7 @@ Do not shrink the Library to the Monthly wrap. The Monthly 80%-as-100% size is a
 | `/library-podcasts/` | **24685** | Podcast rows. |
 | `/library-sacred-sounds/` | **24823** | Music landing. |
 | `/library-sacred-sounds-*` | **24821–25161** | Sacred Sounds category, playlist, and use pages. |
-| `/library-adventures/` | **28293** | Adventures Series. Hardcoded reel shelf, S1E1–S1E12. |
+| `/library-adventures/` | **28293** | Adventures Series. Live hardcoded shelf: S1E1–S1E11, then S1E13–S1E23. S1E12 is NEVER PUBLISH. |
 | `/library/guides/` | **29722** | Guides landing. Parent **24588**. |
 | `/library/guides/*` | **29723–29733** | Individual guides. |
 | `/library-retired-old/` | **23728** | Retired old blog Library. Leave it. |
@@ -70,7 +70,7 @@ Shortcodes that stay:
 
 CPT `sg_library_item`. Sacred Sounds artists, albums, playlists stay in that sibling system.
 
-Live books, movies, articles, and podcasts currently render as page HTML that already uses the plugin classes. Do not replace that live markup with a guessed shortcode while restyling.
+Live books, movies, articles, and podcasts render through `[sg_library type="..."]`. Cover art comes from each item's `_sg_lib_image`.
 
 ## Look she is reviewing
 
@@ -81,9 +81,12 @@ Sandbox first. She reviews in Chrome at 100%.
 | Card | `#f5edd9` |
 | Hover | `#efe4c8` |
 | Card type | `#111111` |
+| Card titles | Poppins |
+| Card excerpts and welcome copy | Cormorant Garamond |
+| Card radius | `18px` |
 | Card border | `rgba(140, 104, 36, 0.42)` |
 | Page | `#1b0f3a` |
-| Nav chips on the dark page | gold `#f5d78e`, filling beige on hover |
+| Nav chips on the dark page | beige `#f5edd9`, black type, hover `#efe4c8` |
 | Search box | beige field, black type |
 | Leave-site box | beige, black type. Title stays **You’re Leaving Sacred Ground** |
 | Hero pictures | show whole. Do not crop with `object-fit: cover` |
@@ -94,7 +97,7 @@ Guides sit on one beige card with black type and underlined links.
 
 Adventures episode cards are beige with black type. Videos keep controls. No autoplay.
 
-Music landing hero file `6f2feffe-f733-4b4f-b8ea-1886f584a7e9.png` exists on the live site. The live page still points at the old Cloudways staging URL. Sandbox uses the live upload. Do not change the live Music page until she says go.
+Music landing hero file `6f2feffe-f733-4b4f-b8ea-1886f584a7e9.png` loads from `https://shopsacredground.com/wp-content/uploads/`. The URL is set in `includes/class-sg-sacred-sounds.php`.
 
 ## Do this
 
@@ -105,6 +108,8 @@ Music landing hero file `6f2feffe-f733-4b4f-b8ea-1886f584a7e9.png` exists on the
 5. Show it to her in Chrome, at browser zoom **100%**.
 6. Put the live CSS and pages on the new look only after she says go.
 7. After a live go: clear cache. Open `/library/`, `/library-books/`, `/library-movies/`, `/library-articles/`, `/library-podcasts/`, `/library-sacred-sounds/`, `/library-adventures/`, and `/library/guides/`. Confirm `/`, `/shop/`, `/cart/`, `/checkout/`, and Observatory **22806** still return 200.
+
+The reviewed covers are listed in `data/composites/library-sandbox/art-map.json` as live upload URLs. `build_sandbox.py` applies that map after the live HTML dump, so a rebuild keeps the real posters and covers. Podcasts stay text rows. Do not invent podcast artwork on the page.
 
 Sandbox:
 
@@ -139,3 +144,15 @@ Then open `http://127.0.0.1:9415/`. Strip the sandbox banner before any live pag
 - Change Observatory **22806**
 - Autoplay Adventures videos
 - Treat `~/Projects/sacred-ground-library` as the GitHub record
+
+## Live state — December 26, 2026
+
+Founder go at 11:15 PM CT. The beige Library and the later Adventures episodes are live.
+
+- Plugin stays **1.4.10**. The beige overlay is appended to `assets/css/sg-library.css`.
+- The stylesheet is enqueued as `?ver=1.4.10-beige`. Change that query whenever the CSS changes, because browsers keep it for a year.
+- 66 book and movie covers are set per item in `_sg_lib_image`. `default_image` is unchanged.
+- S1E1 poster is media **37190**, `s1e1-store-quest.jpg`.
+- Guide `h2` headings carry inline `color:#111111 !important` because the theme's Additional CSS paints `.entry-content h2` gold.
+- December 27, 2026: the Music hero in `includes/class-sg-sacred-sounds.php` was moved from the old Cloudways staging URL to the live upload.
+- Before and after copies: maintenance `library/live-2026-12-26/`.

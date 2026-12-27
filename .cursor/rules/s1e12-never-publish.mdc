@@ -1,0 +1,21 @@
+---
+description: S1E12 is NEVER PUBLISH — withdrawn from Galactic Explorers
+alwaysApply: true
+---
+
+# S1E12 NEVER PUBLISH (HARD — Founder Dec 26, 2026)
+
+S1E12 **Everybody Act Normal** was intentionally withdrawn because Benz does not want to appear in Galactic Explorers.
+
+## Do not
+
+- Restore, recreate, publish, redistribute, re-upload, or remake S1E12
+- Put S1E12 or its poster back on Library Adventures, the Sacred Ground app, or any future episode feed
+- Use plate **28515**, media **28556**, `s01e12-gen106-kobi-try.mp4`, or poster `1790087734`
+- Renumber S1E13 or any later episode to fill the gap
+
+## Keep
+
+- Private original files stay private. Do not serve them from a public sandbox or live uploads folder.
+- S1E1–S1E11 keep their original numbers and media.
+- Internal episode record: `config/reels_media.json` → `s1e12.never_publish`

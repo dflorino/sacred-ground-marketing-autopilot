@@ -351,12 +351,13 @@
       "media_id": 28556,
       "plate_id": 28515,
       "file": "s01e12-gen106-kobi-try.mp4",
-      "schedule_status": "killed_never_post_deleted_from_library_2026-09-28",
+      "schedule_status": "NEVER_PUBLISH",
       "handed_off": "2026-09-23",
-      "note": "Founder Sep 28: kill S1E12. Never send to any social. Deleted WP 28556 + plate 28515 + takes 28552 / 28541 / 28406 / 28402. Cancelled all five Sep 30 Zernio posts. Do not re-upload or reschedule.",
+      "note": "NEVER PUBLISH. Founder Dec 26 2026: S1E12 was withdrawn because Benz does not want to appear in Galactic Explorers. Do not restore, recreate, publish, redistribute, re-upload, or put this episode or its poster on Library Adventures, the Sacred Ground app, or any future episode feed. Keep S1E13 and later on their original numbers.",
       "never_post": true,
+      "never_publish": true,
       "deleted_from_library": true,
-      "deleted_ids": [28556, 28515, 28552, 28541, 28406, 28402],
+      "deleted_ids": [28556, 28515, 28552, 28541, 28406, 28402, 28362, 28378, 28399, 28400, 28401, 28532, 28533, 28534, 28535, 28536],
       "ml_social_ids_cancelled": {
         "instagram": "6ab41d8663cba1adbcb51122",
         "threads": "6ab41d867154b3bc3976394b",
@@ -364,7 +365,7 @@
         "youtube": "6ab41d877154b3bc3976397a",
         "tiktok": "6ab41d88a3d701d51b21b01a"
       },
-      "updated_at": "2026-09-28T13:15:00-05:00"
+      "updated_at": "2026-12-26T22:45:00-06:00"
     },
     "s1e13": {
       "season": 1,
