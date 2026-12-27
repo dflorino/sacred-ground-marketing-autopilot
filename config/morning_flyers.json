@@ -3693,6 +3693,384 @@
       "founder_trashed": false,
       "founder_approved_at": "2026-11-29T22:40:00-06:00",
       "empty_day": true
+    },
+    "2027-01-04": {
+      "label": "THE INVISIBLE TOUCH",
+      "covers": [
+        "lita"
+      ],
+      "local": "assets/_look/january-2027/SEE-THESE/cinematic-jan4-invisible-touch/jan4-invisible-touch-locked-feed.mp4",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-04-invisible-touch-feed.mp4",
+      "media_id": 37337,
+      "prebranded": true,
+      "visual_style": "cinematic_morning",
+      "pride_baked_in": false,
+      "status": "founder_approved",
+      "founder_approved": true,
+      "founder_approved_at": "2026-12-27T13:56:00-06:00",
+      "publishing_authorized": true,
+      "publishing_authorized_at": "2026-12-27T13:56:00-06:00",
+      "do_not_publish": false,
+      "awaiting_founder_review": false,
+      "locked_until_founder_review": false,
+      "do_not_remake": true,
+      "founder_trashed": false,
+      "updated_at": "2026-12-27T13:56:00-06:00",
+      "note": "Locked cinematic morning. Founder authorized publication December 27, 2026, 1:56 PM CT.",
+      "cinematic": {
+        "campaign_date": "2027-01-04",
+        "assets": {
+          "vertical": {
+            "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-04-invisible-touch-vertical.mp4",
+            "media_id": 37336,
+            "sha256": "03aa971a58e96743e64d0378539901d6ee13eb84201dee123f5e6a0c10a21f54",
+            "local": "assets/_look/january-2027/SEE-THESE/cinematic-jan4-invisible-touch/jan4-invisible-touch-locked-vertical.mp4"
+          },
+          "feed": {
+            "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-04-invisible-touch-feed.mp4",
+            "media_id": 37337,
+            "sha256": "4a79472c04f3395df181544e8c704a79f4f097b67d649d976735535c122c03aa",
+            "local": "assets/_look/january-2027/SEE-THESE/cinematic-jan4-invisible-touch/jan4-invisible-touch-locked-feed.mp4"
+          }
+        },
+        "routes": {
+          "facebook": "feed",
+          "instagram": "vertical",
+          "tiktok": "vertical",
+          "threads": "feed"
+        },
+        "expected_events": [
+          {
+            "id": 36905,
+            "start": "2027-01-04 13:00:00",
+            "end": "2027-01-04 16:00:00"
+          }
+        ]
+      }
+    },
+    "2027-01-05": {
+      "label": "THE BODY. THE MYSTERY.",
+      "covers": [
+        "amber",
+        "robert"
+      ],
+      "local": "assets/_look/january-2027/SEE-THESE/cinematic-jan5-body-mystery/jan5-body-mystery-locked-feed.mp4",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-05-body-mystery-feed.mp4",
+      "media_id": 37340,
+      "prebranded": true,
+      "visual_style": "cinematic_morning",
+      "pride_baked_in": false,
+      "status": "founder_approved",
+      "founder_approved": true,
+      "founder_approved_at": "2026-12-27T13:56:00-06:00",
+      "publishing_authorized": true,
+      "publishing_authorized_at": "2026-12-27T13:56:00-06:00",
+      "do_not_publish": false,
+      "awaiting_founder_review": false,
+      "locked_until_founder_review": false,
+      "do_not_remake": true,
+      "founder_trashed": false,
+      "updated_at": "2026-12-27T13:56:00-06:00",
+      "note": "Locked cinematic morning. Founder authorized publication December 27, 2026, 1:56 PM CT.",
+      "cinematic": {
+        "campaign_date": "2027-01-05",
+        "assets": {
+          "vertical": {
+            "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-05-body-mystery-vertical.mp4",
+            "media_id": 37339,
+            "sha256": "af23c185f509f9ceedaaa8aae512b5740dccba8f4da00b39e321a8ac7b955835",
+            "local": "assets/_look/january-2027/SEE-THESE/cinematic-jan5-body-mystery/jan5-body-mystery-locked-vertical.mp4"
+          },
+          "feed": {
+            "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-05-body-mystery-feed.mp4",
+            "media_id": 37340,
+            "sha256": "52f6395640759e613cec31c313bb368352a8d4ef396823d0d4df62e32dcff4d9",
+            "local": "assets/_look/january-2027/SEE-THESE/cinematic-jan5-body-mystery/jan5-body-mystery-locked-feed.mp4"
+          }
+        },
+        "routes": {
+          "facebook": "feed",
+          "instagram": "vertical",
+          "tiktok": "vertical",
+          "threads": "feed"
+        },
+        "expected_events": [
+          {
+            "id": 35129,
+            "start": "2027-01-05 12:00:00",
+            "end": "2027-01-05 17:00:00"
+          },
+          {
+            "id": 32023,
+            "start": "2027-01-05 15:00:00",
+            "end": "2027-01-05 20:00:00"
+          }
+        ]
+      }
+    },
+    "2027-01-08": {
+      "label": "YOUR REFLECTION ALREADY KNOWS.",
+      "covers": [
+        "lori",
+        "lisa_maria"
+      ],
+      "local": "assets/_look/january-2027/cinematic-jan8-mirror/jan8-reflection-loop-feed.mp4",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-08-reflection-feed.mp4",
+      "media_id": 37342,
+      "prebranded": true,
+      "visual_style": "cinematic_morning",
+      "pride_baked_in": false,
+      "status": "founder_approved",
+      "founder_approved": true,
+      "founder_approved_at": "2026-12-27T13:56:00-06:00",
+      "publishing_authorized": true,
+      "publishing_authorized_at": "2026-12-27T13:56:00-06:00",
+      "do_not_publish": false,
+      "awaiting_founder_review": false,
+      "locked_until_founder_review": false,
+      "do_not_remake": true,
+      "founder_trashed": false,
+      "updated_at": "2026-12-27T13:56:00-06:00",
+      "note": "Locked cinematic morning. Founder authorized publication December 27, 2026, 1:56 PM CT.",
+      "cinematic": {
+        "campaign_date": "2027-01-08",
+        "assets": {
+          "vertical": {
+            "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-08-reflection-vertical.mp4",
+            "media_id": 37341,
+            "sha256": "b1849309c80fb1915d29a8821aeae34c7af1e349f008e579a85c10a3cd209a45",
+            "local": "assets/_look/january-2027/cinematic-jan8-mirror/jan8-reflection-loop-vertical.mp4"
+          },
+          "feed": {
+            "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-08-reflection-feed.mp4",
+            "media_id": 37342,
+            "sha256": "c19532acbf9bd2a8051aed944ae866153c63143f2550760577c5510f1c59befb",
+            "local": "assets/_look/january-2027/cinematic-jan8-mirror/jan8-reflection-loop-feed.mp4"
+          }
+        },
+        "routes": {
+          "facebook": "feed",
+          "instagram": "vertical",
+          "tiktok": "vertical",
+          "threads": "feed"
+        },
+        "expected_events": [
+          {
+            "id": 36008,
+            "start": "2027-01-08 16:00:00",
+            "end": "2027-01-08 19:00:00"
+          },
+          {
+            "id": 28327,
+            "start": "2027-01-08 19:00:00",
+            "end": "2027-01-08 20:30:00"
+          }
+        ]
+      }
+    },
+    "2027-01-09": {
+      "label": "SPOON BENDING CLASS",
+      "covers": [
+        "adie",
+        "lita",
+        "robert",
+        "lori",
+        "andre"
+      ],
+      "local": "assets/_look/january-2027/cinematic-jan9-spoon/jan9-spoon-locked-feed.mp4",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-09-spoon-bending-class-feed.mp4",
+      "media_id": 37334,
+      "prebranded": true,
+      "visual_style": "cinematic_morning",
+      "pride_baked_in": false,
+      "status": "founder_approved",
+      "founder_approved": true,
+      "founder_approved_at": "2026-12-27T13:56:00-06:00",
+      "publishing_authorized": true,
+      "publishing_authorized_at": "2026-12-27T13:56:00-06:00",
+      "do_not_publish": false,
+      "awaiting_founder_review": false,
+      "locked_until_founder_review": false,
+      "do_not_remake": true,
+      "founder_trashed": false,
+      "updated_at": "2026-12-27T13:56:00-06:00",
+      "note": "Locked cinematic morning. Founder authorized publication December 27, 2026, 1:56 PM CT.",
+      "cinematic": {
+        "campaign_date": "2027-01-09",
+        "assets": {
+          "vertical": {
+            "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-09-spoon-bending-class-vertical.mp4",
+            "media_id": 37333,
+            "sha256": "b79633e8bd8a5494a0ea74bbafb912267ff7c5b74dc60aeae180f245110b1dc6",
+            "local": "assets/_look/january-2027/cinematic-jan9-spoon/jan9-spoon-locked-vertical.mp4"
+          },
+          "feed": {
+            "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-09-spoon-bending-class-feed.mp4",
+            "media_id": 37334,
+            "sha256": "5727c1038746f64c3ac965332a97a11477524fc7f45548658ce46aed57bd7d49",
+            "local": "assets/_look/january-2027/cinematic-jan9-spoon/jan9-spoon-locked-feed.mp4"
+          }
+        },
+        "routes": {
+          "facebook": "feed",
+          "instagram": "vertical",
+          "tiktok": "vertical",
+          "threads": "feed"
+        },
+        "expected_events": [
+          {
+            "id": 31770,
+            "start": "2027-01-09 11:00:00",
+            "end": "2027-01-09 15:00:00"
+          },
+          {
+            "id": 28993,
+            "start": "2027-01-09 13:00:00",
+            "end": "2027-01-09 14:30:00"
+          },
+          {
+            "id": 32025,
+            "start": "2027-01-09 15:00:00",
+            "end": "2027-01-09 19:30:00"
+          },
+          {
+            "id": 36009,
+            "start": "2027-01-09 16:00:00",
+            "end": "2027-01-09 19:00:00"
+          },
+          {
+            "id": 28330,
+            "start": "2027-01-09 19:00:00",
+            "end": "2027-01-09 20:30:00"
+          }
+        ]
+      }
+    },
+    "2027-01-24": {
+      "label": "NOT EVERYTHING MADE OF STONE IS MEANT TO STAND STILL.",
+      "covers": [
+        "janel",
+        "selenite_workshop"
+      ],
+      "local": "assets/_look/january-2027/cinematic-jan24-bird/jan24-crystalline-bird-loop-feed.mp4",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-24-crystalline-bird-feed.mp4",
+      "media_id": 37344,
+      "prebranded": true,
+      "visual_style": "cinematic_morning",
+      "pride_baked_in": false,
+      "status": "founder_approved",
+      "founder_approved": true,
+      "founder_approved_at": "2026-12-27T13:56:00-06:00",
+      "publishing_authorized": true,
+      "publishing_authorized_at": "2026-12-27T13:56:00-06:00",
+      "do_not_publish": false,
+      "awaiting_founder_review": false,
+      "locked_until_founder_review": false,
+      "do_not_remake": true,
+      "founder_trashed": false,
+      "updated_at": "2026-12-27T13:56:00-06:00",
+      "note": "Locked cinematic morning. Founder authorized publication December 27, 2026, 1:56 PM CT.",
+      "cinematic": {
+        "campaign_date": "2027-01-24",
+        "assets": {
+          "vertical": {
+            "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-24-crystalline-bird-vertical.mp4",
+            "media_id": 37343,
+            "sha256": "37ccb901b6e27cb6f8f3ef0093de946112d3076f2db4a3d5cb44a68e0292578d",
+            "local": "assets/_look/january-2027/cinematic-jan24-bird/jan24-crystalline-bird-loop-vertical.mp4"
+          },
+          "feed": {
+            "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-24-crystalline-bird-feed.mp4",
+            "media_id": 37344,
+            "sha256": "814bad3c60cf723e30394269a9c1e9f151767b7eff45c81dc5303754a1a4d3d7",
+            "local": "assets/_look/january-2027/cinematic-jan24-bird/jan24-crystalline-bird-loop-feed.mp4"
+          }
+        },
+        "routes": {
+          "facebook": "feed",
+          "instagram": "vertical",
+          "tiktok": "vertical",
+          "threads": "feed"
+        },
+        "expected_events": [
+          {
+            "id": 34883,
+            "start": "2027-01-24 13:00:00",
+            "end": "2027-01-24 17:00:00"
+          },
+          {
+            "id": 36393,
+            "start": "2027-01-24 15:00:00",
+            "end": "2027-01-24 17:00:00"
+          }
+        ]
+      }
+    },
+    "2027-01-30": {
+      "label": "THREE READINGS. ONE WINTER WINDOW.",
+      "covers": [
+        "adie",
+        "rose",
+        "robert"
+      ],
+      "local": "assets/_look/january-2027/cinematic-jan30-window/jan30-winter-window-loop-feed.mp4",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-30-winter-window-feed.mp4",
+      "media_id": 37338,
+      "prebranded": true,
+      "visual_style": "cinematic_morning",
+      "pride_baked_in": false,
+      "status": "founder_approved",
+      "founder_approved": true,
+      "founder_approved_at": "2026-12-27T13:56:00-06:00",
+      "publishing_authorized": true,
+      "publishing_authorized_at": "2026-12-27T13:56:00-06:00",
+      "do_not_publish": false,
+      "awaiting_founder_review": false,
+      "locked_until_founder_review": false,
+      "do_not_remake": true,
+      "founder_trashed": false,
+      "updated_at": "2026-12-27T13:56:00-06:00",
+      "note": "Locked cinematic morning. Founder authorized publication December 27, 2026, 1:56 PM CT.",
+      "cinematic": {
+        "campaign_date": "2027-01-30",
+        "assets": {
+          "vertical": {
+            "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-30-winter-window-vertical.mp4",
+            "media_id": 37345,
+            "sha256": "c8df4cecd2f2191f7b06b7e499115a22ecb331684f00faac71289ebfc4a27aa1",
+            "local": "assets/_look/january-2027/cinematic-jan30-window/jan30-winter-window-loop-vertical.mp4"
+          },
+          "feed": {
+            "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-30-winter-window-feed.mp4",
+            "media_id": 37338,
+            "sha256": "923147dab9f1dd3334ffbe662b47154f8d2ffbce07266e0bc41fc9a00cd90d53",
+            "local": "assets/_look/january-2027/cinematic-jan30-window/jan30-winter-window-loop-feed.mp4"
+          }
+        },
+        "routes": {
+          "facebook": "feed",
+          "instagram": "vertical",
+          "tiktok": "vertical",
+          "threads": "feed"
+        },
+        "expected_events": [
+          {
+            "id": 31782,
+            "start": "2027-01-30 11:00:00",
+            "end": "2027-01-30 15:00:00"
+          },
+          {
+            "id": 36455,
+            "start": "2027-01-30 11:00:00",
+            "end": "2027-01-30 15:00:00"
+          },
+          {
+            "id": 32038,
+            "start": "2027-01-30 15:00:00",
+            "end": "2027-01-30 19:30:00"
+          }
+        ]
+      }
     }
   },
   "template": {

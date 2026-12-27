@@ -227,11 +227,17 @@ def is_stale_morning_draft(draft: Dict[str, Any], day_key: str) -> bool:
     except ValueError:
         flyer_day = date.fromisoformat(day_key)
     platform = str(draft.get("platform") or "facebook")
-    if mf.image_url_looks_like_banned_compositor_upload(url):
-        return True
-    return not mf.morning_image_url_is_authorized(
-        flyer_day, url, platform=platform
-    )
+    from .video_safety import VideoCheckFailed
+
+    try:
+        if mf.image_url_looks_like_banned_compositor_upload(url):
+            return True
+        return not mf.morning_image_url_is_authorized(
+            flyer_day, url, platform=platform
+        )
+    except VideoCheckFailed:
+        # Keep the draft; can_schedule reports the failed check and sends nothing.
+        return False
 
 
 def is_stale_week_ahead_draft(draft: Dict[str, Any], horizon_days: int) -> bool:

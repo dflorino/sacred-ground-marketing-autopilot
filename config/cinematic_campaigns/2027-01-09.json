@@ -1,16 +1,16 @@
 {
   "campaign_id": "2027-01-09",
   "kind": "morning",
-  "status": "created",
+  "status": "approved",
   "concept_approved_at": "2026-12-27T12:46:00-06:00",
   "storyboard_status": "creatively_approved",
-  "experimental": true,
-  "founder_lock": false,
-  "founder_approved": false,
-  "publish": false,
-  "schedule": false,
+  "experimental": false,
+  "founder_lock": true,
+  "founder_approved": true,
+  "publish": true,
+  "schedule": true,
   "title": "The Spoon Wouldn't Bend",
-  "headline": null,
+  "headline": "SPOON BENDING CLASS",
   "paid_generation_usd": 5.29,
   "audio": "silent",
   "packet": "docs/JANUARY-9-2027-SPOON-WOULDNT-BEND-PACKET.md",
@@ -293,7 +293,7 @@
     "bending_town": "04-bending-town"
   },
   "review_film": {
-    "status": "awaiting_review",
+    "status": "superseded",
     "watch_page": "assets/_look/january-2027/SEE-THESE/cinematic-jan9-spoon/WATCH.html",
     "audio": "silent",
     "outputs": {
@@ -348,7 +348,7 @@
     ]
   },
   "review_film_v2": {
-    "status": "awaiting_review",
+    "status": "superseded",
     "headline": "SPOON BENDING CLASS",
     "watch_page": "assets/_look/january-2027/SEE-THESE/cinematic-jan9-spoon/WATCH-v2.html",
     "outputs": {
@@ -375,7 +375,7 @@
     "note": "Founder December 27, 2026, 1:50 PM CT asked to make clear that this is a spoon bending class. v1 is preserved."
   },
   "review_film_v3": {
-    "status": "awaiting_review",
+    "status": "approved_and_locked",
     "headline": "SPOON BENDING CLASS",
     "watch_page": "assets/_look/january-2027/SEE-THESE/cinematic-jan9-spoon/WATCH-v3.html",
     "outputs": {
@@ -400,5 +400,64 @@
     },
     "additional_cost_usd": 0,
     "note": "Founder December 27, 2026, 1:52 PM CT asked for the class title above her head and the offerings at the bottom of the final scene. v1 and v2 are preserved."
-  }
+  },
+  "founder_keep": true,
+  "founder_keep_at": "2026-12-27T13:56:00-06:00",
+  "founder_lock_at": "2026-12-27T13:56:00-06:00",
+  "locked_cut": "v3",
+  "loop_closed": true,
+  "loop_note": "Opening and ending match. Vertical seam MAE 2.0, feed 2.24 across three cycles. Type leaves before the return.",
+  "locked_files": {
+    "vertical": "assets/_look/january-2027/cinematic-jan9-spoon/jan9-spoon-locked-vertical.mp4",
+    "vertical_bytes": 47750108,
+    "vertical_sha256": "b79633e8bd8a5494a0ea74bbafb912267ff7c5b74dc60aeae180f245110b1dc6",
+    "feed": "assets/_look/january-2027/cinematic-jan9-spoon/jan9-spoon-locked-feed.mp4",
+    "feed_bytes": 40533391,
+    "feed_sha256": "5727c1038746f64c3ac965332a97a11477524fc7f45548658ce46aed57bd7d49",
+    "duration_s": 22.75,
+    "vertical_size": "1080x1920",
+    "feed_size": "1080x1350"
+  },
+  "campaign_date": "2027-01-09",
+  "publication_time": "09:00",
+  "timezone": "America/Chicago",
+  "content_status": "scheduled",
+  "founder_approved_at": "2026-12-27T13:56:00-06:00",
+  "publishing_authorized": true,
+  "publishing_authorized_at": "2026-12-27T13:56:00-06:00",
+  "publishing_authorization_note": "Founder December 27, 2026, 1:56 PM CT: schedule all the January mornings locked so far.",
+  "approved_asset_hashes": {
+    "vertical": "b79633e8bd8a5494a0ea74bbafb912267ff7c5b74dc60aeae180f245110b1dc6",
+    "feed": "5727c1038746f64c3ac965332a97a11477524fc7f45548658ce46aed57bd7d49"
+  },
+  "assets": {
+    "vertical_video": "assets/_look/january-2027/cinematic-jan9-spoon/jan9-spoon-locked-vertical.mp4",
+    "feed_video": "assets/_look/january-2027/cinematic-jan9-spoon/jan9-spoon-locked-feed.mp4"
+  },
+  "scheduled_media": {
+    "vertical": {
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-09-spoon-bending-class-vertical.mp4",
+      "media_id": 37333,
+      "sha256": "b79633e8bd8a5494a0ea74bbafb912267ff7c5b74dc60aeae180f245110b1dc6",
+      "local": "assets/_look/january-2027/cinematic-jan9-spoon/jan9-spoon-locked-vertical.mp4"
+    },
+    "feed": {
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-09-spoon-bending-class-feed.mp4",
+      "media_id": 37334,
+      "sha256": "5727c1038746f64c3ac965332a97a11477524fc7f45548658ce46aed57bd7d49",
+      "local": "assets/_look/january-2027/cinematic-jan9-spoon/jan9-spoon-locked-feed.mp4"
+    }
+  },
+  "platform_routes": {
+    "facebook": "feed",
+    "instagram": "vertical",
+    "tiktok": "vertical",
+    "threads": "feed"
+  },
+  "publishing": {
+    "eligible": true,
+    "reasons": [],
+    "note": "Generated, rendered, validated, reviewed, approved and published stay separate."
+  },
+  "publishing_eligible": true
 }

@@ -1,0 +1,83 @@
+{
+  "notes": "Videos whose sampled frames passed the morning safety detector. Keyed by SHA-256 of the exact file.",
+  "videos": {
+    "03aa971a58e96743e64d0378539901d6ee13eb84201dee123f5e6a0c10a21f54": {
+      "label": "sg-cinematic-morning-2027-01-04-invisible-touch-vertical.mp4",
+      "check_version": 1,
+      "frames_checked": 8,
+      "banned": false
+    },
+    "4a79472c04f3395df181544e8c704a79f4f097b67d649d976735535c122c03aa": {
+      "label": "sg-cinematic-morning-2027-01-04-invisible-touch-feed.mp4",
+      "check_version": 1,
+      "frames_checked": 8,
+      "banned": false
+    },
+    "af23c185f509f9ceedaaa8aae512b5740dccba8f4da00b39e321a8ac7b955835": {
+      "label": "sg-cinematic-morning-2027-01-05-body-mystery-vertical.mp4",
+      "check_version": 1,
+      "frames_checked": 8,
+      "banned": false
+    },
+    "52f6395640759e613cec31c313bb368352a8d4ef396823d0d4df62e32dcff4d9": {
+      "label": "sg-cinematic-morning-2027-01-05-body-mystery-feed.mp4",
+      "check_version": 1,
+      "frames_checked": 8,
+      "banned": false
+    },
+    "b1849309c80fb1915d29a8821aeae34c7af1e349f008e579a85c10a3cd209a45": {
+      "label": "sg-cinematic-morning-2027-01-08-reflection-vertical.mp4",
+      "check_version": 1,
+      "frames_checked": 8,
+      "banned": false
+    },
+    "c19532acbf9bd2a8051aed944ae866153c63143f2550760577c5510f1c59befb": {
+      "label": "sg-cinematic-morning-2027-01-08-reflection-feed.mp4",
+      "check_version": 1,
+      "frames_checked": 8,
+      "banned": false
+    },
+    "b79633e8bd8a5494a0ea74bbafb912267ff7c5b74dc60aeae180f245110b1dc6": {
+      "label": "sg-cinematic-morning-2027-01-09-spoon-bending-class-vertical.mp4",
+      "check_version": 1,
+      "frames_checked": 8,
+      "banned": false
+    },
+    "5727c1038746f64c3ac965332a97a11477524fc7f45548658ce46aed57bd7d49": {
+      "label": "sg-cinematic-morning-2027-01-09-spoon-bending-class-feed.mp4",
+      "check_version": 1,
+      "frames_checked": 8,
+      "banned": false
+    },
+    "37ccb901b6e27cb6f8f3ef0093de946112d3076f2db4a3d5cb44a68e0292578d": {
+      "label": "sg-cinematic-morning-2027-01-24-crystalline-bird-vertical.mp4",
+      "check_version": 1,
+      "frames_checked": 8,
+      "banned": false
+    },
+    "814bad3c60cf723e30394269a9c1e9f151767b7eff45c81dc5303754a1a4d3d7": {
+      "label": "sg-cinematic-morning-2027-01-24-crystalline-bird-feed.mp4",
+      "check_version": 1,
+      "frames_checked": 8,
+      "banned": false
+    },
+    "c8df4cecd2f2191f7b06b7e499115a22ecb331684f00faac71289ebfc4a27aa1": {
+      "label": "sg-cinematic-morning-2027-01-30-winter-window-vertical.mp4",
+      "check_version": 1,
+      "frames_checked": 8,
+      "banned": false
+    },
+    "923147dab9f1dd3334ffbe662b47154f8d2ffbce07266e0bc41fc9a00cd90d53": {
+      "label": "sg-cinematic-morning-2027-01-30-winter-window-feed.mp4",
+      "check_version": 1,
+      "frames_checked": 8,
+      "banned": false
+    },
+    "e5c39113f82f5f3396c6466b2fe4611d8b6375078fc78c12bb327cd5f782f838": {
+      "label": "sg-holiday-fireworks-2027-01-01-1.mp4",
+      "check_version": 1,
+      "frames_checked": 8,
+      "banned": false
+    }
+  }
+}

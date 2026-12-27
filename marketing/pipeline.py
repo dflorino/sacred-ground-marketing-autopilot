@@ -231,7 +231,13 @@ def generate_batch(source: str = "auto", as_of: Optional[datetime] = None) -> Di
         notes_base.append(f"morning_flyer_ensure_failed:{exc}")
 
     # --- Morning / "today" campaign ---
-    morning_hold = slot_hold("today", day) or slot_hold("today", flyer_day)
+    from . import cinematic_publish
+
+    morning_hold = (
+        slot_hold("today", day)
+        or slot_hold("today", flyer_day)
+        or cinematic_publish.planning_hold(day, flyer_day, events_raw)
+    )
     if today_cfg.get("enabled", True) and morning_hold:
         skipped_drafts.append(_hold_skip(morning_hold))
     elif today_cfg.get("enabled", True):
@@ -295,8 +301,22 @@ def generate_batch(source: str = "auto", as_of: Optional[datetime] = None) -> Di
                     }
                 )
             else:
+                cinematic_entry = mf.flyer_entry_for_day(flyer_day) or {}
+                is_cinematic = cinematic_publish.cinematic_block(cinematic_entry) is not None
                 for platform in campaign_platforms("today"):
                     img = shared_img
+                    if is_cinematic:
+                        img = ImagePlan(
+                            source="morning_flyer",
+                            url=cinematic_publish.routed_url(cinematic_entry, platform),
+                            event_id=shared_img.event_id,
+                            recommendation=(
+                                f"Approved cinematic morning for {flyer_day.isoformat()} "
+                                f"({cinematic_publish.ROUTES.get(platform)} version)."
+                            ),
+                            rule="morning_flyer",
+                            prebranded=True,
+                        )
                     prebranded = bool(
                         getattr(img, "prebranded", False)
                     ) or images.skip_brand_overlays(img)
@@ -312,6 +332,8 @@ def generate_batch(source: str = "auto", as_of: Optional[datetime] = None) -> Di
                     ]
                     if cel_morning_hit:
                         visit_notes.append(f"celestial_morning:{cel_morning_hit[0]}")
+                    if is_cinematic:
+                        visit_notes.append(f"cinematic_calendar_verified:{flyer_day.isoformat()}")
                     if prebranded:
                         visit_notes.append("skip_brand_overlays:prebranded_flyer")
                     if today_slice:
@@ -360,7 +382,16 @@ def generate_batch(source: str = "auto", as_of: Optional[datetime] = None) -> Di
                                 "reason": "duplicate_or_override",
                             }
                         )
-                if shared_img.url:
+                if is_cinematic:
+                    for platform in campaign_platforms("today"):
+                        images.record_image_use(
+                            day=flyer_day,
+                            url=cinematic_publish.routed_url(cinematic_entry, platform),
+                            rule="morning_flyer",
+                            campaign="today",
+                            platform=platform,
+                        )
+                elif shared_img.url:
                     images.record_image_use(
                         day=flyer_day,
                         url=shared_img.url,

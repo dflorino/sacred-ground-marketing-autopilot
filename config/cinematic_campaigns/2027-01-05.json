@@ -1,16 +1,16 @@
 {
   "campaign_id": "2027-01-05",
   "kind": "morning",
-  "status": "founder_locked",
-  "experimental": true,
+  "status": "approved",
+  "experimental": false,
   "founder_keep": true,
   "founder_keep_at": "2026-12-26T23:06:00-06:00",
   "founder_lock": true,
   "founder_lock_at": "2026-12-26T23:06:00-06:00",
   "locked_cut": "tight_pace_review",
-  "founder_approved": false,
-  "publish": false,
-  "schedule": false,
+  "founder_approved": true,
+  "publish": true,
+  "schedule": true,
   "headline": "THE BODY. THE MYSTERY.",
   "paid_generation_usd": 1.5,
   "audio": "silent",
@@ -93,5 +93,47 @@
     "professional_execution": true,
     "paid_creative_score": 95,
     "paid_creative_score_note": "Internal screen of the approved plan. Not Founder approval to publish."
-  }
+  },
+  "campaign_date": "2027-01-05",
+  "publication_time": "09:00",
+  "timezone": "America/Chicago",
+  "content_status": "scheduled",
+  "founder_approved_at": "2026-12-27T13:56:00-06:00",
+  "publishing_authorized": true,
+  "publishing_authorized_at": "2026-12-27T13:56:00-06:00",
+  "publishing_authorization_note": "Founder December 27, 2026, 1:56 PM CT: schedule all the January mornings locked so far.",
+  "approved_asset_hashes": {
+    "vertical": "af23c185f509f9ceedaaa8aae512b5740dccba8f4da00b39e321a8ac7b955835",
+    "feed": "52f6395640759e613cec31c313bb368352a8d4ef396823d0d4df62e32dcff4d9"
+  },
+  "assets": {
+    "vertical_video": "assets/_look/january-2027/SEE-THESE/cinematic-jan5-body-mystery/jan5-body-mystery-locked-vertical.mp4",
+    "feed_video": "assets/_look/january-2027/SEE-THESE/cinematic-jan5-body-mystery/jan5-body-mystery-locked-feed.mp4"
+  },
+  "scheduled_media": {
+    "vertical": {
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-05-body-mystery-vertical.mp4",
+      "media_id": 37339,
+      "sha256": "af23c185f509f9ceedaaa8aae512b5740dccba8f4da00b39e321a8ac7b955835",
+      "local": "assets/_look/january-2027/SEE-THESE/cinematic-jan5-body-mystery/jan5-body-mystery-locked-vertical.mp4"
+    },
+    "feed": {
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-05-body-mystery-feed.mp4",
+      "media_id": 37340,
+      "sha256": "52f6395640759e613cec31c313bb368352a8d4ef396823d0d4df62e32dcff4d9",
+      "local": "assets/_look/january-2027/SEE-THESE/cinematic-jan5-body-mystery/jan5-body-mystery-locked-feed.mp4"
+    }
+  },
+  "platform_routes": {
+    "facebook": "feed",
+    "instagram": "vertical",
+    "tiktok": "vertical",
+    "threads": "feed"
+  },
+  "publishing": {
+    "eligible": true,
+    "reasons": [],
+    "note": "Generated, rendered, validated, reviewed, approved and published stay separate."
+  },
+  "publishing_eligible": true
 }

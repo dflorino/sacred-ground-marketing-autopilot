@@ -206,6 +206,10 @@ def flyer_is_banned_mystic_navy_pil(path: str) -> bool:
     """
     if not path or not os.path.isfile(path):
         return False
+    from . import video_safety
+
+    if video_safety.file_is_video(path):
+        return video_safety.video_is_banned(path, flyer_is_banned_mystic_navy_pil)
     from PIL import Image
 
     im = Image.open(path).convert("RGB")
@@ -379,6 +383,12 @@ def entry_publish_block_reason(entry: Optional[Dict[str, Any]]) -> Optional[str]
     src = entry_generation_source(entry)
     if src in BANNED_GENERATION_SOURCES:
         return f"banned_generation_source:{src}"
+    if entry.get("cinematic") is not None:
+        from .cinematic_publish import block_reason
+
+        reason = block_reason(entry)
+        if reason:
+            return reason
     # Founder-approved live URL: skip the navy-PIL pixel heuristic. Oct 6
     # dollhouse + galaxy hits the old equal-card color probe (false positive).
     skip_local_navy = bool(entry.get("founder_approved")) and bool(
@@ -418,6 +428,9 @@ def entry_publish_block_reason(entry: Optional[Dict[str, Any]]) -> Optional[str]
     return None
 
 
+_VIDEO_URL_RESULTS: Dict[str, bool] = {}
+
+
 def image_url_is_banned_mystic_navy_pil(url: str, *, timeout: float = 20.0) -> bool:
     """Download a candidate morning image and run the navy-PIL pixel detector."""
     u = (url or "").strip()
@@ -434,17 +447,28 @@ def image_url_is_banned_mystic_navy_pil(url: str, *, timeout: float = 20.0) -> b
     import tempfile
     import urllib.request
 
+    from . import video_safety
+
+    is_video_url = video_safety.url_is_video(u)
+    if is_video_url and u in _VIDEO_URL_RESULTS:
+        return _VIDEO_URL_RESULTS[u]
     try:
         req = urllib.request.Request(
             u,
             headers={"User-Agent": "SacredGroundMarketingAutopilot/1.0"},
         )
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
+        with urllib.request.urlopen(req, timeout=max(timeout, 60.0) if is_video_url else timeout) as resp:
             data = resp.read()
-    except Exception:
+    except Exception as exc:
+        if is_video_url:
+            raise video_safety.VideoCheckFailed(
+                f"video_download_failed:{type(exc).__name__}"
+            ) from exc
         # Fail closed for morning publish only when caller treats True as block;
         # here network errors return False so offline tests still plan from local.
         return False
+    if is_video_url and not video_safety.bytes_are_video(data[:16]):
+        raise video_safety.VideoCheckFailed("video_url_returned_other_media")
     suffix = ".png"
     if ".jpg" in low or ".jpeg" in low:
         suffix = ".jpg"
@@ -455,7 +479,10 @@ def image_url_is_banned_mystic_navy_pil(url: str, *, timeout: float = 20.0) -> b
         os.close(fd)
         with open(tmp, "wb") as fh:
             fh.write(data)
-        return flyer_is_banned_mystic_navy_pil(tmp)
+        banned = flyer_is_banned_mystic_navy_pil(tmp)
+        if is_video_url:
+            _VIDEO_URL_RESULTS[u] = banned
+        return banned
     finally:
         try:
             os.unlink(tmp)
@@ -677,6 +704,10 @@ def select_flyer_url_for_platform(
     """
     if entry_publish_block_reason(entry):
         return "", False
+    if entry.get("cinematic") is not None:
+        from .cinematic_publish import routed_url
+
+        return routed_url(entry, platform), False
     fb, ig = resolve_flyer_urls(entry)
     if not fb and not ig:
         return "", False

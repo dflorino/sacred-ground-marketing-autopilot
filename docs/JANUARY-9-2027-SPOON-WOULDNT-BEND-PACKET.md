@@ -1,6 +1,6 @@
 # January 9, 2027 — The Spoon Wouldn't Bend
 
-**Status:** Created and awaiting review. Founder approved video production on December 27, 2026 at 1:21 PM CT. Actual production cost $5.29. Not locked. Not scheduled. Not published.
+**Status:** Scheduled for 9:00 AM CT on January 9, 2027. The Founder locked v3 and authorized publication on December 27, 2026 at 1:56 PM CT. Actual production cost $5.29. Not published.
 
 **Facts, live TEC December 27, 2026, America/Chicago:**
 - Tarot with Adie, 11:00 AM–3:00 PM. TEC 31770. `/book/adie/`. On the morning plate Adie is Cards.
@@ -224,3 +224,7 @@ The Founder liked the film and asked to make clear that this is a spoon bending 
 ## Review film v3 — December 27, 2026, 1:52 PM CT
 
 The class title sits above her head. The five offerings sit at the bottom of the final scene, and the picture rises gently so the bent spoon stays visible above them. Nothing more was spent. v1 and v2 are preserved. Watch page: `assets/_look/january-2027/SEE-THESE/cinematic-jan9-spoon/WATCH-v3.html`.
+
+## Locked and scheduled — December 27, 2026, 1:56 PM CT
+
+v3 is locked as `jan9-spoon-locked-vertical.mp4` and `jan9-spoon-locked-feed.mp4`. WordPress media 37333 (vertical) and 37334 (feed).

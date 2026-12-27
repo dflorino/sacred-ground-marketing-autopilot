@@ -1,6 +1,6 @@
 # January 2027 cinematic morning slate
 
-**Status:** concepts for Founder review. Not approved. Not scheduled. Not published.  
+**Status:** January 4, 5, 8, 9, 24, and 30 are scheduled. Other mornings are not scheduled.  
 **Month:** January 2027, first full cinematic production and performance evaluation month.  
 **Ceiling:** $50. Ceiling, not a spending target.  
 **Billable generation:** $0 until a named campaign and its budget are approved.  
@@ -9,6 +9,8 @@
 January 1 fireworks stay. January 2 and January 3 stay unless separately authorized. January 6 further generation stays closed.
 
 **Founder December 27, 2026:** do not schedule any January morning content, including January 2, 3, 24, and 30. This supersedes earlier scheduling directions. A creative lock is not publishing authorization. See [`CHECK-THIS-BEFORE-CREATING-LOCKING-OR-PUBLISHING.md`](CHECK-THIS-BEFORE-CREATING-LOCKING-OR-PUBLISHING.md).
+
+**Founder December 27, 2026, 1:56 PM CT:** schedule the January mornings locked so far. January 4, 5, 8, 9, 24, and 30 are scheduled for 9:00 AM CT. January 7 stays held because the locked raw take has no campaign information and no feed version.
 
 For each campaign below: creative concept, production method, estimated maximum cost.
 
@@ -61,8 +63,8 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 - **Replacement concept:** **THE INVISIBLE TOUCH.** Still dark water. An unseen touch. A golden ripple lights the water from within, then the surface returns.
 - **Method:** zero-cost local proof first. If she approves that proof and the cost, one silent premium take, then local type, lighting, and loop. No reverse. No crossfade.
 - **Max cost:** $1.60 additional. Approved December 26, 2026, 9:39 PM CT. This take billed $1.50. January 4 total $3.09.
-- **Take:** `assets/_look/january-2027/SEE-THESE/cinematic-jan4-invisible-touch/jan4-invisible-touch-locked-vertical.mp4`. White type. Loop not closed. Not scheduled.
-- **Development:** [`JANUARY-4-2027-LITA-REIKI-PACKET.md`](JANUARY-4-2027-LITA-REIKI-PACKET.md). Founder lock, December 26, 2026, 10:31 PM CT, on the white-type cut. Not scheduled. Not published.
+- **Take:** `assets/_look/january-2027/SEE-THESE/cinematic-jan4-invisible-touch/jan4-invisible-touch-locked-vertical.mp4`. White type. Loop not closed. Scheduled.
+- **Development:** [`JANUARY-4-2027-LITA-REIKI-PACKET.md`](JANUARY-4-2027-LITA-REIKI-PACKET.md). Founder lock, December 26, 2026, 10:31 PM CT, on the white-type cut. Scheduled for 9:00 AM CT. Not published.
 
 ### January 5 — Amber 12–5, Robert Cards 3–8.
 
@@ -70,8 +72,8 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 - **Concept:** **THE BODY. THE MYSTERY.** Amber stone, Ace of Spades, local gold type for Amber and Robert. The unused TWO TABLES concept was not the locked cut.
 - **Method:** one silent premium take, then local type, pacing, and loop. No paid retry.
 - **Max cost:** $1.60. This take billed $1.50.
-- **Take:** `assets/_look/january-2027/SEE-THESE/cinematic-jan5-body-mystery/jan5-body-mystery-locked-vertical.mp4`. Tight pace. Loop closed. Not scheduled.
-- **Development:** [`JANUARY-5-2027-AMBER-ROBERT-PACKET.md`](JANUARY-5-2027-AMBER-ROBERT-PACKET.md). Founder lock, December 26, 2026, 11:06 PM CT, on the tighter Ace cut. Not scheduled. Not published.
+- **Take:** `assets/_look/january-2027/SEE-THESE/cinematic-jan5-body-mystery/jan5-body-mystery-locked-vertical.mp4`. Tight pace. Loop closed. Scheduled.
+- **Development:** [`JANUARY-5-2027-AMBER-ROBERT-PACKET.md`](JANUARY-5-2027-AMBER-ROBERT-PACKET.md). Founder lock, December 26, 2026, 11:06 PM CT, on the tighter Ace cut. Scheduled for 9:00 AM CT. Not published.
 
 ### January 6 — Tina, 12–5.
 
@@ -94,14 +96,14 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 - **Concept:** **YOUR REFLECTION ALREADY KNOWS.** Existing premium CMP-A footage. The woman stays still. Her reflection turns and lifts a hand. She is not Lori and not Lisa Maria.
 - **Method:** local finish of the existing CMP-A premium take. Do not regenerate this woman while that footage can carry the commercial.
 - **Max cost:** $0 new paid generation.
-- **Development:** [`JANUARY-8-2027-REFLECTION-PACKET.md`](JANUARY-8-2027-REFLECTION-PACKET.md). Founder lock, December 26, 2026, 7:50 PM CT, on the looping cut. Not scheduled. Not published. The earlier empty-chair line stays unused while this footage can carry the morning.
+- **Development:** [`JANUARY-8-2027-REFLECTION-PACKET.md`](JANUARY-8-2027-REFLECTION-PACKET.md). Founder lock, December 26, 2026, 7:50 PM CT, on the looping cut. Scheduled for 9:00 AM CT. Not published. The earlier empty-chair line stays unused while this footage can carry the morning.
 
 ### January 9 — Adie, Lita Bend the Spoon, Robert, Lori, Andre sound bath.
 
 - **Facts:** Adie 11–3. Lita Bend the Spoon 1–2:30. Robert 3–7:30. Lori 4–7. Andre Sonic Fusion 7–8:30.
 - **Concept:** **THE SPOON WOULDN'T BEND.** Concept approved December 27, 2026. A woman tries so hard to bend a teaspoon that she bends the whole town without noticing. The spoon bends only after she gives up. Replaces the unused THE SPOON REMEMBERS IT IS METAL.
 - **Method:** premium multi-shot. One master character reference. Local type.
-- **Max cost:** $6.00. Nothing spent. Storyboard approved December 27, 2026. Reference stills wait for cost confirmation, and video waits for visual approval.
+- **Max cost:** $6.00. Spent $5.29. Headline SPOON BENDING CLASS. Founder lock on v3, December 27, 2026, 1:56 PM CT. Scheduled for 9:00 AM CT. Not published.
 - **Development:** [`JANUARY-9-2027-SPOON-WOULDNT-BEND-PACKET.md`](JANUARY-9-2027-SPOON-WOULDNT-BEND-PACKET.md).
 
 ### January 10 — Janel, 1–5.
@@ -208,7 +210,7 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 - **Concept:** **NOT EVERYTHING MADE OF STONE IS MEANT TO STAND STILL.** Existing premium crystalline-bird footage. Janel’s afternoon holds equal type.
 - **Method:** local finish of the existing CMP-B premium take. Do not regenerate this bird while that footage can carry the commercial.
 - **Max cost:** $0 new paid generation.
-- **Development:** [`JANUARY-24-2027-SELENITE-BIRD-PACKET.md`](JANUARY-24-2027-SELENITE-BIRD-PACKET.md). Founder lock, December 26, 2026, 7:38 PM CT, on the looping cut. Not scheduled. Not published.
+- **Development:** [`JANUARY-24-2027-SELENITE-BIRD-PACKET.md`](JANUARY-24-2027-SELENITE-BIRD-PACKET.md). Founder lock, December 26, 2026, 7:38 PM CT, on the looping cut. Scheduled for 9:00 AM CT. Not published.
 
 ### January 25 — no published events.
 
@@ -252,7 +254,7 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 - **Concept:** **THREE READINGS. ONE WINTER WINDOW.** Consider the existing premium winter-window footage before any new generation. Three readers, equal type.
 - **Method:** local finish of existing footage if it can carry an original morning. Otherwise local motion.
 - **Max cost:** $0 if existing footage carries it; otherwise $0.09 only if a new still is truly required.
-- **Status:** Founder lock, December 26, 2026, 7:38 PM CT, on the looping winter-window cut. Not scheduled. Not published.
+- **Status:** Founder lock, December 26, 2026, 7:38 PM CT, on the looping winter-window cut. Scheduled for 9:00 AM CT. Not published.
 
 ### January 31 — Janel, 1–5.
 

@@ -84,6 +84,7 @@ class PublicationHoldTests(unittest.TestCase):
         from marketing import images, morning_flyers as mf
 
         before = set(mf.load_flyers_config()["flyers"])
+        scheduled = {4, 5, 8, 9, 24, 30}
         for d in range(2, 32):
             day = date(2027, 1, d)
             for force in (False, True):
@@ -91,12 +92,14 @@ class PublicationHoldTests(unittest.TestCase):
                 self.assertEqual(info["action"], "scheduled_skip")
                 self.assertEqual(info["reason"], "automatic_generation_disabled")
                 self.assertFalse(info["needs_ai_generation"])
+            if d in scheduled:
+                continue
             plan = images.plan_image([], "today", day=day)
             self.assertIsNone(plan.url)
             self.assertEqual(plan.rule, "publishing_authorization_required")
         self.assertEqual(set(mf.load_flyers_config()["flyers"]), before)
 
-        for d in (2, 3, 24, 30):
+        for d in (2, 3, 6, 7, 10, 31):
             day = date(2027, 1, d)
             result = self._run(day)
             self.assertEqual(self._drafts(result, "today"), [])
@@ -217,7 +220,7 @@ class PublicationHoldTests(unittest.TestCase):
     def test_locked_loops_cannot_be_rebuilt(self):
         from marketing.cinematic.campaign_files import refuse_locked_rebuild
 
-        for day in ("2027-01-08", "2027-01-24", "2027-01-30"):
+        for day in ("2027-01-08", "2027-01-09", "2027-01-24", "2027-01-30"):
             with self.assertRaises(SystemExit):
                 refuse_locked_rebuild(day)
         try:

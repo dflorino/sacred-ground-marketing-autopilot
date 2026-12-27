@@ -1,6 +1,6 @@
 # January 5, 2027 — Amber and Robert packet
 
-**Status:** Founder lock. Not scheduled. Not published.  
+**Status:** Founder lock. Scheduled for 9:00 AM CT after Founder authorization on December 27, 2026, 1:56 PM CT. Not published.  
 **Spend:** one premium take, $1.50. Further generation is closed.  
 **Facts, live TEC December 26, 2026, 11:06 PM CT:**
 - Amber Customized Therapeutic Massage, 12:00–5:00 PM America/Chicago. TEC 35129. `/book/amber/`

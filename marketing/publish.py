@@ -53,6 +53,15 @@ def _draft_hold_reason(draft: Dict[str, Any]) -> Optional[str]:
 
 
 def can_schedule(draft: Dict[str, Any]) -> tuple[bool, str]:
+    from .video_safety import VideoCheckFailed
+
+    try:
+        return _can_schedule(draft)
+    except VideoCheckFailed:
+        return False, "video_safety_check_failed"
+
+
+def _can_schedule(draft: Dict[str, Any]) -> tuple[bool, str]:
     if is_excluded_draft(draft):
         return False, EXCLUDED_REASON
     if control.is_paused():
@@ -102,6 +111,14 @@ def can_schedule(draft: Dict[str, Any]) -> tuple[bool, str]:
         except ValueError:
             flyer_day = today_local()
         platform = str(draft.get("platform") or "facebook")
+        from .cinematic_publish import draft_block_reason
+
+        try:
+            cinematic_reason = draft_block_reason(draft, date.fromisoformat(publish_day), flyer_day)
+        except ValueError:
+            cinematic_reason = draft_block_reason(draft, flyer_day, flyer_day)
+        if cinematic_reason:
+            return False, cinematic_reason
         if url and not mf.morning_image_url_is_authorized(
             flyer_day, url, platform=platform
         ):
@@ -208,6 +225,9 @@ def schedule_payload(draft: Dict[str, Any]) -> Dict[str, Any]:
         )
         body["content"] = title
         is_video = any(m.get("type") == "video" for m in media)
+        if is_video and caption_text.strip():
+            # TikTok video posts use content as the caption; description is for photos.
+            body["content"] = caption_text if len(caption_text) <= 2200 else caption_text[:2199].rstrip() + "…"
         body["tiktokSettings"] = {
             "media_type": "video" if is_video else "photo",
             "photo_cover_index": 0,

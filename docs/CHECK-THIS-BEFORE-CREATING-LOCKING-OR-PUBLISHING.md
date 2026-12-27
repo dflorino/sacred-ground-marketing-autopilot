@@ -32,7 +32,7 @@ A created asset waits for review. Lock it only after the Founder approves that s
 
 A creative lock is not permission to publish. Nothing is scheduled until the Founder separately authorizes publication of that asset on that date.
 
-January 2 through January 31, 2027 mornings, including January 24 and January 30, stay unscheduled. This supersedes earlier scheduling directions. January 1 fireworks keep their earlier authorization. The hold is enforced by `marketing/publication_holds.py` from `config/publication_holds.json`. A held January morning is released only when its `config/morning_flyers.json` entry is Founder-approved and has `publishing_authorized: true`.
+January 2 through January 31, 2027 mornings stay unscheduled unless the Founder separately authorizes that date. On December 27, 2026 at 1:56 PM CT she authorized the mornings locked so far. January 4, 5, 8, 9, 24, and 30 are scheduled. January 7 stays held because its locked raw take has no campaign information and no feed version. January 1 fireworks keep their earlier authorization. The hold is enforced by `marketing/publication_holds.py` from `config/publication_holds.json`. A held January morning is released only when its `config/morning_flyers.json` entry is Founder-approved and has `publishing_authorized: true`.
 
 Automatic AI flyer generation is off for every January 2027 morning. Manual creative work is unaffected.
 
@@ -72,5 +72,14 @@ No locked asset was changed, regenerated, or unlocked. Lock records and file has
 | January 8 | YOUR REFLECTION ALREADY KNOWS. | Closed. The return is the same take in reverse. |
 | January 24 | NOT EVERYTHING MADE OF STONE IS MEANT TO STAND STILL. | Seam closed. The crystal bloom at the start of the return flashes on in one frame. |
 | January 30 | THREE READINGS. ONE WINTER WINDOW. | Closed. The return is the same take in reverse. |
+| January 9 | SPOON BENDING CLASS | Closed. Locked December 27, 2026, 1:56 PM CT. |
 
 January 8, 24, and 30 hold a still frame while the type is on screen, then play the take backward.
+
+## Scheduled cinematic mornings
+
+An approved cinematic morning is wired into `config/morning_flyers.json` with a `cinematic` block and goes out through the existing 9:00 AM CT job. `marketing/cinematic_publish.py` sends the vertical film to Instagram and TikTok and the 4:5 feed film to Facebook and Threads. The post is held if the campaign is not approved for publication, if a file hash no longer matches the locked film, if the film would run on another date, or if an event shown in the film was removed or moved.
+
+The morning safety check inspects sampled video frames with the same detector used for stills. `config/verified_morning_videos.json` records exact files that passed, so a machine without a video decoder accepts only those files. A video that cannot be checked is held.
+
+To withdraw a scheduled cinematic morning, set `publishing_authorized` to false on its `config/morning_flyers.json` entry.

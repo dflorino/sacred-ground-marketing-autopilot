@@ -1,16 +1,16 @@
 {
   "campaign_id": "2027-01-04",
   "kind": "morning",
-  "status": "founder_locked",
-  "experimental": true,
+  "status": "approved",
+  "experimental": false,
   "founder_keep": true,
   "founder_keep_at": "2026-12-26T22:31:00-06:00",
   "founder_lock": true,
   "founder_lock_at": "2026-12-26T22:31:00-06:00",
   "locked_cut": "white_type_review",
-  "founder_approved": false,
-  "publish": false,
-  "schedule": false,
+  "founder_approved": true,
+  "publish": true,
+  "schedule": true,
   "headline": "THE INVISIBLE TOUCH",
   "rejected_concept": "THE ROOM HOLDS ITS BREATH.",
   "rejected_at": "2026-12-26T21:22:00-06:00",
@@ -90,5 +90,47 @@
     "professional_execution": true,
     "paid_creative_score": 95,
     "paid_creative_score_note": "Internal screen of the replacement plan. Not Founder approval and not permission to generate or publish."
-  }
+  },
+  "campaign_date": "2027-01-04",
+  "publication_time": "09:00",
+  "timezone": "America/Chicago",
+  "content_status": "scheduled",
+  "founder_approved_at": "2026-12-27T13:56:00-06:00",
+  "publishing_authorized": true,
+  "publishing_authorized_at": "2026-12-27T13:56:00-06:00",
+  "publishing_authorization_note": "Founder December 27, 2026, 1:56 PM CT: schedule all the January mornings locked so far.",
+  "approved_asset_hashes": {
+    "vertical": "03aa971a58e96743e64d0378539901d6ee13eb84201dee123f5e6a0c10a21f54",
+    "feed": "4a79472c04f3395df181544e8c704a79f4f097b67d649d976735535c122c03aa"
+  },
+  "assets": {
+    "vertical_video": "assets/_look/january-2027/SEE-THESE/cinematic-jan4-invisible-touch/jan4-invisible-touch-locked-vertical.mp4",
+    "feed_video": "assets/_look/january-2027/SEE-THESE/cinematic-jan4-invisible-touch/jan4-invisible-touch-locked-feed.mp4"
+  },
+  "scheduled_media": {
+    "vertical": {
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-04-invisible-touch-vertical.mp4",
+      "media_id": 37336,
+      "sha256": "03aa971a58e96743e64d0378539901d6ee13eb84201dee123f5e6a0c10a21f54",
+      "local": "assets/_look/january-2027/SEE-THESE/cinematic-jan4-invisible-touch/jan4-invisible-touch-locked-vertical.mp4"
+    },
+    "feed": {
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-04-invisible-touch-feed.mp4",
+      "media_id": 37337,
+      "sha256": "4a79472c04f3395df181544e8c704a79f4f097b67d649d976735535c122c03aa",
+      "local": "assets/_look/january-2027/SEE-THESE/cinematic-jan4-invisible-touch/jan4-invisible-touch-locked-feed.mp4"
+    }
+  },
+  "platform_routes": {
+    "facebook": "feed",
+    "instagram": "vertical",
+    "tiktok": "vertical",
+    "threads": "feed"
+  },
+  "publishing": {
+    "eligible": true,
+    "reasons": [],
+    "note": "Generated, rendered, validated, reviewed, approved and published stay separate."
+  },
+  "publishing_eligible": true
 }

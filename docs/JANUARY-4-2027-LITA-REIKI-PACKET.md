@@ -1,6 +1,6 @@
 # January 4, 2027 — Lita Reiki packet
 
-**Status:** Founder lock, December 26, 2026, 10:31 PM CT, on the white-type Invisible Touch cut. Not scheduled. Not published. Publication still needs a separate yes.  
+**Status:** Founder lock, December 26, 2026, 10:31 PM CT, on the white-type Invisible Touch cut. Scheduled for 9:00 AM CT after Founder authorization on December 27, 2026, 1:56 PM CT. Not published.  
 **Spend:** rejected room $1.59, plus this take $1.50. January 4 total $3.09. Further generation is closed.  
 **Facts, live TEC December 26, 2026, 10:32 PM CT:** Reiki with Lita, Monday January 4, 2027, 1:00–4:00 PM America/Chicago. TEC 36905. Booking `/book/lita-reiki/`. This morning is Lita only.  
 **Loop:** not closed. The opening is already rippled. The ending does not match the opening. MAE 33.8. Reverse and visible crossfade stay banned.

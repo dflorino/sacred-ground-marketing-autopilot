@@ -1,16 +1,16 @@
 {
   "campaign_id": "2027-01-24",
   "kind": "morning",
-  "status": "founder_locked",
-  "experimental": true,
+  "status": "approved",
+  "experimental": false,
   "founder_keep": true,
   "founder_keep_at": "2026-12-26T18:27:00-06:00",
   "founder_lock": true,
   "founder_lock_at": "2026-12-26T19:38:00-06:00",
   "locked_cut": "loop",
-  "founder_approved": false,
-  "publish": false,
-  "schedule": false,
+  "founder_approved": true,
+  "publish": true,
+  "schedule": true,
   "headline": "NOT EVERYTHING MADE OF STONE IS MEANT TO STAND STILL.",
   "loop_closed": true,
   "loop_note": "Opening and ending match. The return is the same take in reverse. The crystal bloom at the start of the return flashes on in one frame.",
@@ -66,5 +66,47 @@
     "visual_integrity": true,
     "accurate_business_information": true,
     "professional_execution": true
-  }
+  },
+  "campaign_date": "2027-01-24",
+  "publication_time": "09:00",
+  "timezone": "America/Chicago",
+  "content_status": "scheduled",
+  "founder_approved_at": "2026-12-27T13:56:00-06:00",
+  "publishing_authorized": true,
+  "publishing_authorized_at": "2026-12-27T13:56:00-06:00",
+  "publishing_authorization_note": "Founder December 27, 2026, 1:56 PM CT: schedule all the January mornings locked so far.",
+  "approved_asset_hashes": {
+    "vertical": "37ccb901b6e27cb6f8f3ef0093de946112d3076f2db4a3d5cb44a68e0292578d",
+    "feed": "814bad3c60cf723e30394269a9c1e9f151767b7eff45c81dc5303754a1a4d3d7"
+  },
+  "assets": {
+    "vertical_video": "assets/_look/january-2027/cinematic-jan24-bird/jan24-crystalline-bird-loop-vertical.mp4",
+    "feed_video": "assets/_look/january-2027/cinematic-jan24-bird/jan24-crystalline-bird-loop-feed.mp4"
+  },
+  "scheduled_media": {
+    "vertical": {
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-24-crystalline-bird-vertical.mp4",
+      "media_id": 37343,
+      "sha256": "37ccb901b6e27cb6f8f3ef0093de946112d3076f2db4a3d5cb44a68e0292578d",
+      "local": "assets/_look/january-2027/cinematic-jan24-bird/jan24-crystalline-bird-loop-vertical.mp4"
+    },
+    "feed": {
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-24-crystalline-bird-feed.mp4",
+      "media_id": 37344,
+      "sha256": "814bad3c60cf723e30394269a9c1e9f151767b7eff45c81dc5303754a1a4d3d7",
+      "local": "assets/_look/january-2027/cinematic-jan24-bird/jan24-crystalline-bird-loop-feed.mp4"
+    }
+  },
+  "platform_routes": {
+    "facebook": "feed",
+    "instagram": "vertical",
+    "tiktok": "vertical",
+    "threads": "feed"
+  },
+  "publishing": {
+    "eligible": true,
+    "reasons": [],
+    "note": "Generated, rendered, validated, reviewed, approved and published stay separate."
+  },
+  "publishing_eligible": true
 }

@@ -1,16 +1,16 @@
 {
   "campaign_id": "2027-01-08",
   "kind": "morning",
-  "status": "founder_locked",
-  "experimental": true,
+  "status": "approved",
+  "experimental": false,
   "founder_keep": true,
   "founder_keep_at": "2026-12-26T19:49:00-06:00",
   "founder_lock": true,
   "founder_lock_at": "2026-12-26T19:50:00-06:00",
   "locked_cut": "loop",
-  "founder_approved": false,
-  "publish": false,
-  "schedule": false,
+  "founder_approved": true,
+  "publish": true,
+  "schedule": true,
   "headline": "YOUR REFLECTION ALREADY KNOWS.",
   "loop_closed": true,
   "loop_note": "Opening and ending match. The return is the same take in reverse. Type leaves before the return.",
@@ -60,5 +60,47 @@
     "visual_integrity": true,
     "accurate_business_information": true,
     "professional_execution": true
-  }
+  },
+  "campaign_date": "2027-01-08",
+  "publication_time": "09:00",
+  "timezone": "America/Chicago",
+  "content_status": "scheduled",
+  "founder_approved_at": "2026-12-27T13:56:00-06:00",
+  "publishing_authorized": true,
+  "publishing_authorized_at": "2026-12-27T13:56:00-06:00",
+  "publishing_authorization_note": "Founder December 27, 2026, 1:56 PM CT: schedule all the January mornings locked so far.",
+  "approved_asset_hashes": {
+    "vertical": "b1849309c80fb1915d29a8821aeae34c7af1e349f008e579a85c10a3cd209a45",
+    "feed": "c19532acbf9bd2a8051aed944ae866153c63143f2550760577c5510f1c59befb"
+  },
+  "assets": {
+    "vertical_video": "assets/_look/january-2027/cinematic-jan8-mirror/jan8-reflection-loop-vertical.mp4",
+    "feed_video": "assets/_look/january-2027/cinematic-jan8-mirror/jan8-reflection-loop-feed.mp4"
+  },
+  "scheduled_media": {
+    "vertical": {
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-08-reflection-vertical.mp4",
+      "media_id": 37341,
+      "sha256": "b1849309c80fb1915d29a8821aeae34c7af1e349f008e579a85c10a3cd209a45",
+      "local": "assets/_look/january-2027/cinematic-jan8-mirror/jan8-reflection-loop-vertical.mp4"
+    },
+    "feed": {
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-08-reflection-feed.mp4",
+      "media_id": 37342,
+      "sha256": "c19532acbf9bd2a8051aed944ae866153c63143f2550760577c5510f1c59befb",
+      "local": "assets/_look/january-2027/cinematic-jan8-mirror/jan8-reflection-loop-feed.mp4"
+    }
+  },
+  "platform_routes": {
+    "facebook": "feed",
+    "instagram": "vertical",
+    "tiktok": "vertical",
+    "threads": "feed"
+  },
+  "publishing": {
+    "eligible": true,
+    "reasons": [],
+    "note": "Generated, rendered, validated, reviewed, approved and published stay separate."
+  },
+  "publishing_eligible": true
 }

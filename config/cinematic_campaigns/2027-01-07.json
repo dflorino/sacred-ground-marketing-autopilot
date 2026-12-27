@@ -122,5 +122,9 @@
     "professional_execution": true,
     "paid_creative_score": 95,
     "paid_creative_score_note": "Internal screen of the approved plan. Not Founder approval to publish."
+  },
+  "scheduling_hold": {
+    "at": "2026-12-27T13:56:00-06:00",
+    "reason": "Locked raw take has no campaign information, no branding, and no feed version. Not scheduled."
   }
 }

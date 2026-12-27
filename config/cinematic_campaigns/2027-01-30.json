@@ -1,15 +1,15 @@
 {
   "campaign_id": "2027-01-30",
   "kind": "morning",
-  "status": "founder_locked",
-  "experimental": true,
+  "status": "approved",
+  "experimental": false,
   "founder_keep": true,
   "founder_lock": true,
   "founder_lock_at": "2026-12-26T19:38:00-06:00",
   "locked_cut": "loop",
-  "founder_approved": false,
-  "publish": false,
-  "schedule": false,
+  "founder_approved": true,
+  "publish": true,
+  "schedule": true,
   "headline": "THREE READINGS. ONE WINTER WINDOW.",
   "loop_closed": true,
   "loop_note": "Opening and ending match. The return is the same take in reverse. Type leaves before the return.",
@@ -62,5 +62,47 @@
     "visual_integrity": true,
     "accurate_business_information": true,
     "professional_execution": true
-  }
+  },
+  "campaign_date": "2027-01-30",
+  "publication_time": "09:00",
+  "timezone": "America/Chicago",
+  "content_status": "scheduled",
+  "founder_approved_at": "2026-12-27T13:56:00-06:00",
+  "publishing_authorized": true,
+  "publishing_authorized_at": "2026-12-27T13:56:00-06:00",
+  "publishing_authorization_note": "Founder December 27, 2026, 1:56 PM CT: schedule all the January mornings locked so far.",
+  "approved_asset_hashes": {
+    "vertical": "c8df4cecd2f2191f7b06b7e499115a22ecb331684f00faac71289ebfc4a27aa1",
+    "feed": "923147dab9f1dd3334ffbe662b47154f8d2ffbce07266e0bc41fc9a00cd90d53"
+  },
+  "assets": {
+    "vertical_video": "assets/_look/january-2027/cinematic-jan30-window/jan30-winter-window-loop-vertical.mp4",
+    "feed_video": "assets/_look/january-2027/cinematic-jan30-window/jan30-winter-window-loop-feed.mp4"
+  },
+  "scheduled_media": {
+    "vertical": {
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-30-winter-window-vertical.mp4",
+      "media_id": 37345,
+      "sha256": "c8df4cecd2f2191f7b06b7e499115a22ecb331684f00faac71289ebfc4a27aa1",
+      "local": "assets/_look/january-2027/cinematic-jan30-window/jan30-winter-window-loop-vertical.mp4"
+    },
+    "feed": {
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-cinematic-morning-2027-01-30-winter-window-feed.mp4",
+      "media_id": 37338,
+      "sha256": "923147dab9f1dd3334ffbe662b47154f8d2ffbce07266e0bc41fc9a00cd90d53",
+      "local": "assets/_look/january-2027/cinematic-jan30-window/jan30-winter-window-loop-feed.mp4"
+    }
+  },
+  "platform_routes": {
+    "facebook": "feed",
+    "instagram": "vertical",
+    "tiktok": "vertical",
+    "threads": "feed"
+  },
+  "publishing": {
+    "eligible": true,
+    "reasons": [],
+    "note": "Generated, rendered, validated, reviewed, approved and published stay separate."
+  },
+  "publishing_eligible": true
 }

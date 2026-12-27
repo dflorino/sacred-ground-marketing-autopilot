@@ -1,6 +1,6 @@
 # January 8, 2027 — reflection packet
 
-**Status:** Founder lock, December 26, 2026, 7:50 PM CT, on the looping cut. Earlier keep was 7:49 PM CT. Not scheduled. Not published. Publication still needs a separate yes.  
+**Status:** Founder lock, December 26, 2026, 7:50 PM CT, on the looping cut. Earlier keep was 7:49 PM CT. Scheduled for 9:00 AM CT after Founder authorization on December 27, 2026, 1:56 PM CT. Not published.  
 **Paid generation this cut:** $0.  
 **Facts, live TEC December 26, 2026:**
 - Beyond the Physical: Intuitive Mediumship With Lori, 4:00–7:00 PM America/Chicago. TEC 36008.
