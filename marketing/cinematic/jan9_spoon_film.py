@@ -366,6 +366,96 @@ def intro_layer(profile_id):
     return arr[..., :3][..., ::-1] * 255, arr[..., 3:4], shade[:, None, None]
 
 
+def _finish(layer, shades):
+    w, h = layer.size
+    shadow = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    shadow.putalpha(layer.split()[-1].filter(ImageFilter.GaussianBlur(6)).point(lambda p: int(p * 0.8)))
+    text = Image.alpha_composite(shadow, layer)
+    yy = np.arange(h, dtype=np.float32)
+    shade = np.zeros(h, np.float32)
+    for top, bottom, strength in shades:
+        mid, half = (top + bottom) / 2, (bottom - top) / 2
+        dist = np.clip((np.abs(yy - mid) - half * 0.8) / max(120.0, half * 0.9), 0, 1)
+        shade = np.maximum(shade, (1 - dist * dist * (3 - 2 * dist)) * strength)
+    return text, shade
+
+
+def _pack(text, shade):
+    arr = np.asarray(text).astype(np.float32) / 255
+    return arr[..., :3][..., ::-1] * 255, arr[..., 3:4], shade[:, None, None]
+
+
+def _center(d, w, text, y, f, fill):
+    d.text(((w - d.textlength(text, font=f)) / 2, y), text, font=f, fill=fill + (255,))
+
+
+V3 = {
+    "vertical": dict(size=(1080, 1920), head_top=150, hs=66, ss=40, lift=330, list_top=1330, date_s=32, name_s=44, gap=64, brand_s=40, contact_s=30),
+    "feed": dict(size=(1080, 1350), head_top=34, hs=56, ss=34, lift=470, list_top=890, date_s=28, name_s=38, gap=52, brand_s=34, contact_s=26),
+}
+
+
+def v3_intro(profile_id):
+    c = V3[profile_id]
+    w, h = c["size"]
+    layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    t = c["head_top"]
+    _center(d, w, HEADLINE, t, font(AVENIR, c["hs"], 0), GOLD)
+    _center(d, w, SUBHEAD, t + c["hs"] + 14, font(AVENIR, c["ss"], 2), IVORY)
+    return _pack(*_finish(layer, [(t, t + c["hs"] + 30 + c["ss"], 0.62)]))
+
+
+def v3_outro(profile_id):
+    c = V3[profile_id]
+    w, h = c["size"]
+    layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    y = c["list_top"]
+    _center(d, w, DATE, y, font(AVENIR, c["date_s"], 2), GOLD)
+    y += c["date_s"] + 22
+    fn, fr = font(AVENIR, c["name_s"], 0), font(AVENIR, c["name_s"], 5)
+    for name, rest in OFFERINGS:
+        sep = "  ·  "
+        wn, ws, wr = d.textlength(name, font=fn), d.textlength(sep, font=fr), d.textlength(rest, font=fr)
+        x = (w - (wn + ws + wr)) / 2
+        d.text((x, y), name, font=fn, fill=GOLD + (255,))
+        d.text((x + wn, y), sep + rest, font=fr, fill=IVORY + (255,))
+        y += c["gap"]
+    y += 10
+    brand_y = y
+    _center(d, w, "SACRED GROUND", y, font(OPTIMA, c["brand_s"], 0), GOLD)
+    y += c["brand_s"] + 12
+    _center(d, w, CONTACT, y, font(AVENIR, c["contact_s"], 5), IVORY)
+    bottom = y + c["contact_s"] + 16
+    text, shade = _finish(layer, [(c["list_top"], h + 200, 0.78)])
+    logo = Image.open(LOGO).convert("RGBA")
+    lw = int(w * 0.10)
+    logo = logo.resize((lw, int(logo.height * lw / logo.width)), Image.Resampling.LANCZOS)
+    logo.putalpha(logo.split()[-1].point(lambda p: int(p * 0.88)))
+    text.alpha_composite(logo, (int(w * 0.04), min(h - logo.height - 16, brand_y - 10)))
+    return _pack(text, shade)
+
+
+def lift_frame(v, profile_id, amount, feed_top=300):
+    """Raise the picture so the spoon stays above the offerings at the bottom."""
+    c = V3[profile_id]
+    w, h = c["size"]
+    start = 0 if profile_id == "vertical" else feed_top
+    if amount <= 0:
+        return v[start:start + h]
+    scale = 1 - (1 - c.get("scale", 1.0)) * amount
+    y0 = start + c["lift"] * amount
+    M = np.float32([[scale, 0, (w - w * scale) / 2], [0, scale, -y0 * scale]])
+    out = cv2.warpAffine(v, M, (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT)
+    valid = cv2.warpAffine(np.ones(v.shape[:2], np.float32), M, (w, h), flags=cv2.INTER_LINEAR)
+    valid = cv2.GaussianBlur(cv2.erode(valid, np.ones((9, 9))), (0, 0), 6)[..., None]
+    back = cv2.warpAffine(v, M, (w, h), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    back = cv2.GaussianBlur(cv2.resize(back, (w // 8, h // 8)), (0, 0), 4)
+    back = cv2.resize(back, (w, h)).astype(np.float32) * 0.6
+    return np.clip(out * valid + back * (1 - valid), 0, 255).astype(np.uint8)
+
+
 # ---------- build ----------
 
 def encoder(path, w, h):
@@ -510,16 +600,26 @@ def build(version: int = 1) -> Dict:
         timeline[idx] = (cv2.addWeighted(f, 1 - t, opening, t, 0), s, dg, op)
     timeline.pop()  # the final frame equals the opening frame
 
+    base = len(interior) + len(t2) + 8
     tag = "" if version == 1 else f"-v{version}"
     vpath = os.path.join(OUT, f"jan9-spoon-review{tag}-vertical.mp4")
     fpath = os.path.join(OUT, f"jan9-spoon-review{tag}-feed.mp4")
     ev, ef = encoder(vpath, 1080, 1920), encoder(fpath, 1080, 1350)
-    lv, lf = type_layer("vertical", version >= 2), type_layer("feed", version >= 2)
-    iv, ifd = intro_layer("vertical"), intro_layer("feed")
+    if version >= 3:
+        lv, lf, iv, ifd = v3_outro("vertical"), v3_outro("feed"), v3_intro("vertical"), v3_intro("feed")
+    else:
+        lv, lf = type_layer("vertical", version >= 2), type_layer("feed", version >= 2)
+        iv, ifd = intro_layer("vertical"), intro_layer("feed")
     for n, (f, shot, _, op) in enumerate(timeline):
         v = cv2.resize(f, (1080, 1920), interpolation=cv2.INTER_LANCZOS4)
         top = 380 if shot == "in" else 140
         fd = v[top:top + 1350]
+        if version >= 3:
+            k = n - base
+            lift = smooth((k - (type0 - 10)) / 22) * (1 - smooth((k - (type1 - 14)) / 22))
+            if shot == "in":
+                fd = lift_frame(v, "feed", lift)
+                v = lift_frame(v, "vertical", lift)
         if version >= 2:
             io = smooth((n - 18) / 10) * (1 - smooth((n - 84) / 10))
             v, fd = apply_type(v, iv, io), apply_type(fd, ifd, io)
@@ -533,7 +633,6 @@ def build(version: int = 1) -> Dict:
         "town": len(interior) / FPS,
         "release": (len(interior) + len(t2) + 8) / FPS,
     }
-    base = len(interior) + len(t2) + 8
     marks.update({"spoon_bend": (base + bend_in0) / FPS, "type_in": (base + type0) / FPS,
                   "type_out": (base + type1) / FPS, "spoon_straight": (base + bend_out1) / FPS})
     report = {"frames": len(timeline), "fps": FPS, "marks_s": marks, "outputs": {}}

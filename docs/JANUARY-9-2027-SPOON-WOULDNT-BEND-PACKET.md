@@ -220,3 +220,7 @@ Production notes:
 ## Review film v2 — December 27, 2026, 1:50 PM CT
 
 The Founder liked the film and asked to make clear that this is a spoon bending class. v2 adds SPOON BENDING CLASS with Lita · Today 1–2:30 early in the opening, and the same headline above the five offerings. The footage is unchanged and nothing more was spent. v1 is preserved. Watch page: `assets/_look/january-2027/SEE-THESE/cinematic-jan9-spoon/WATCH-v2.html`.
+
+## Review film v3 — December 27, 2026, 1:52 PM CT
+
+The class title sits above her head. The five offerings sit at the bottom of the final scene, and the picture rises gently so the bent spoon stays visible above them. Nothing more was spent. v1 and v2 are preserved. Watch page: `assets/_look/january-2027/SEE-THESE/cinematic-jan9-spoon/WATCH-v3.html`.

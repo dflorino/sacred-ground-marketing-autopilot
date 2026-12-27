@@ -373,5 +373,32 @@
     },
     "additional_cost_usd": 0,
     "note": "Founder December 27, 2026, 1:50 PM CT asked to make clear that this is a spoon bending class. v1 is preserved."
+  },
+  "review_film_v3": {
+    "status": "awaiting_review",
+    "headline": "SPOON BENDING CLASS",
+    "watch_page": "assets/_look/january-2027/SEE-THESE/cinematic-jan9-spoon/WATCH-v3.html",
+    "outputs": {
+      "vertical": {
+        "path": "assets/_look/january-2027/cinematic-jan9-spoon/jan9-spoon-review-v3-vertical.mp4",
+        "sha256": "b79633e8bd8a5494a0ea74bbafb912267ff7c5b74dc60aeae180f245110b1dc6",
+        "width": 1080,
+        "height": 1920,
+        "duration_s": 22.75,
+        "has_audio": false,
+        "instagram_feed_safe": false
+      },
+      "feed": {
+        "path": "assets/_look/january-2027/cinematic-jan9-spoon/jan9-spoon-review-v3-feed.mp4",
+        "sha256": "5727c1038746f64c3ac965332a97a11477524fc7f45548658ce46aed57bd7d49",
+        "width": 1080,
+        "height": 1350,
+        "duration_s": 22.75,
+        "has_audio": false,
+        "instagram_feed_safe": true
+      }
+    },
+    "additional_cost_usd": 0,
+    "note": "Founder December 27, 2026, 1:52 PM CT asked for the class title above her head and the offerings at the bottom of the final scene. v1 and v2 are preserved."
   }
 }
