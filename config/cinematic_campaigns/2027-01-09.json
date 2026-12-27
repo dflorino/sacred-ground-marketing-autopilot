@@ -271,6 +271,15 @@
       "The lamppost outside her window stays straight.",
       "In the corrected bending town the lampposts lost their lamp heads and two joined into arches.",
       "The trees in the corrected bending town stay mostly upright."
-    ]
+    ],
+    "founder_notes": {
+      "at": "2026-12-27T13:19:00-06:00",
+      "no_more_stills": true,
+      "straight_opening_lamppost_acceptable": true,
+      "not_every_street_object_must_bend": true,
+      "comparison": "assets/_look/january-2027/SEE-THESE/cinematic-jan9-spoon/jan9-originals-vs-corrected.jpg",
+      "recommended_bending_still": "04-bending-town",
+      "gaze_plan": "During the first second of the interior take she lowers her eyes and chin to the spoon and holds there. The return take ends on the same frame the finished film opens on."
+    }
   }
 }

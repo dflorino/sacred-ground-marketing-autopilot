@@ -184,3 +184,11 @@ Known issues for review:
 - The lamppost outside her window stays straight.
 - In the corrected bending town the lampposts lost their lamp heads and two joined into arches.
 - The trees in the corrected bending town stay mostly upright.
+
+## Founder notes on the corrected stills — December 27, 2026, 1:19 PM CT
+
+No more stills. The straight lamppost in the opening frame is acceptable because it can bend during animation. Not every street object needs to bend. Architectural spectacle and photographic realism matter more. Comparison: `assets/_look/january-2027/SEE-THESE/cinematic-jan9-spoon/jan9-originals-vs-corrected.jpg`.
+
+Gaze plan: in the first second of the interior take she lowers her eyes and chin to the spoon and holds there. The return take ends on whichever frame the finished film opens on.
+
+Recommended exterior ending frame: the original bending image, because the corrected version lost the lamp heads. This is a recommendation awaiting her decision.
