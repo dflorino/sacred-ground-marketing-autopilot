@@ -78,6 +78,18 @@
       "check_version": 1,
       "frames_checked": 8,
       "banned": false
+    },
+    "6b5a2ad54b248f93ec05c2d2095ac28991278d11cf029e159ac0f9f42b6dcb14": {
+      "label": "sg-cinematic-morning-2027-01-07-reality-other-plans-vertical.mp4",
+      "check_version": 1,
+      "frames_checked": 8,
+      "banned": false
+    },
+    "58130502d966d2593588b40d04d4e766e0caa2f3c89f3f29375c2fb48daf420f": {
+      "label": "sg-cinematic-morning-2027-01-07-reality-other-plans-feed.mp4",
+      "check_version": 1,
+      "frames_checked": 8,
+      "banned": false
     }
   }
 }

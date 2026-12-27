@@ -1,0 +1,24 @@
+{
+  "frames": 378,
+  "offerings_readable_s": 11.0,
+  "outputs": {
+    "vertical": {
+      "path": "assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan7-reality-review-v2-vertical.mp4",
+      "sha256": "6b5a2ad54b248f93ec05c2d2095ac28991278d11cf029e159ac0f9f42b6dcb14",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 15.75,
+      "has_audio": false,
+      "instagram_feed_safe": false
+    },
+    "feed": {
+      "path": "assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan7-reality-review-v2-feed.mp4",
+      "sha256": "58130502d966d2593588b40d04d4e766e0caa2f3c89f3f29375c2fb48daf420f",
+      "width": 1080,
+      "height": 1350,
+      "duration_s": 15.75,
+      "has_audio": false,
+      "instagram_feed_safe": true
+    }
+  }
+}

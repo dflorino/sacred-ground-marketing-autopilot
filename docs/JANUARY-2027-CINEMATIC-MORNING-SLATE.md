@@ -1,6 +1,6 @@
 # January 2027 cinematic morning slate
 
-**Status:** January 4, 5, 8, 9, 24, and 30 are scheduled. Other mornings are not scheduled.  
+**Status:** January 4, 5, 7, 8, 9, 24, and 30 are scheduled. Other mornings are not scheduled.  
 **Month:** January 2027, first full cinematic production and performance evaluation month.  
 **Ceiling:** $50. Ceiling, not a spending target.  
 **Billable generation:** $0 until a named campaign and its budget are approved.  
@@ -10,7 +10,7 @@ January 1 fireworks stay. January 2 and January 3 stay unless separately authori
 
 **Founder December 27, 2026:** do not schedule any January morning content, including January 2, 3, 24, and 30. This supersedes earlier scheduling directions. A creative lock is not publishing authorization. See [`CHECK-THIS-BEFORE-CREATING-LOCKING-OR-PUBLISHING.md`](CHECK-THIS-BEFORE-CREATING-LOCKING-OR-PUBLISHING.md).
 
-**Founder December 27, 2026, 1:56 PM CT:** schedule the January mornings locked so far. January 4, 5, 8, 9, 24, and 30 are scheduled for 9:00 AM CT. January 7 stays held because the locked raw take has no campaign information and no feed version.
+**Founder December 27, 2026, 1:56 PM CT:** schedule the January mornings locked so far. January 4, 5, 8, 9, 24, and 30 are scheduled for 9:00 AM CT. January 7 was scheduled at 2:53 PM CT after the Founder approved it with larger, longer-held offerings.
 
 For each campaign below: creative concept, production method, estimated maximum cost.
 
@@ -88,7 +88,7 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 - **Concept:** **REALITY HAS OTHER PLANS.** Ordinary downtown winter street. Gravity reverses. Unused FOUR DOORS stays unused.
 - **Method:** one master still, then one premium take. She locked the raw animation before campaign information.
 - **Max cost:** $1.60. Spent $1.59.
-- **Development:** [`JANUARY-7-2027-REALITY-HAS-OTHER-PLANS-PACKET.md`](JANUARY-7-2027-REALITY-HAS-OTHER-PLANS-PACKET.md). Founder lock, December 26, 2026, 11:21 PM CT, on the raw take. Loop not closed. Not scheduled. Not published.
+- **Development:** [`JANUARY-7-2027-REALITY-HAS-OTHER-PLANS-PACKET.md`](JANUARY-7-2027-REALITY-HAS-OTHER-PLANS-PACKET.md). Founder lock, December 26, 2026, 11:21 PM CT, on the raw take. Loop not closed. Scheduled for 9:00 AM CT with TODAY AT SACRED GROUND and the four offerings.
 
 ### January 8 — Lori 4–7, Lisa Maria class 7–8:30.
 

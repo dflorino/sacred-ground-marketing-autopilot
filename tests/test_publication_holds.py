@@ -84,7 +84,7 @@ class PublicationHoldTests(unittest.TestCase):
         from marketing import images, morning_flyers as mf
 
         before = set(mf.load_flyers_config()["flyers"])
-        scheduled = {4, 5, 8, 9, 24, 30}
+        scheduled = {4, 5, 7, 8, 9, 24, 30}
         for d in range(2, 32):
             day = date(2027, 1, d)
             for force in (False, True):
@@ -99,7 +99,7 @@ class PublicationHoldTests(unittest.TestCase):
             self.assertEqual(plan.rule, "publishing_authorization_required")
         self.assertEqual(set(mf.load_flyers_config()["flyers"]), before)
 
-        for d in (2, 3, 6, 7, 10, 31):
+        for d in (2, 3, 6, 10, 31):
             day = date(2027, 1, d)
             result = self._run(day)
             self.assertEqual(self._drafts(result, "today"), [])

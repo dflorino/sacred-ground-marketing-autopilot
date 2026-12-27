@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Watch January 7 — Reality Has Other Plans (v2)</title>
+  <style>
+    html, body { margin: 0; min-height: 100%; background: #120e0c; color: #f4e8ce; font-family: "Avenir Next", sans-serif; }
+    main { max-width: 760px; margin: 0 auto; padding: 22px 18px 48px; }
+    h1 { font-size: 26px; margin: 0 0 8px; }
+    h2 { font-size: 20px; margin: 28px 0 8px; }
+    p { margin: 0 0 16px; color: #e8c470; }
+    button { display: block; width: 100%; padding: 18px; font: 700 28px "Avenir Next", sans-serif; color: #120e0c; background: #FFC63F; border: 0; cursor: pointer; }
+    video { display: block; width: auto; height: min(68vh, 740px); max-width: 100%; margin: 14px auto 0; background: #000; }
+    .feed video { height: min(58vh, 620px); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>January 7 — Reality Has Other Plans</h1>
+    <p>Press Play. Nothing starts until you do. Scheduled for Thursday, January 7 at 9:00 AM CT.</p>
+    <h2>Vertical 9:16</h2>
+    <button type="button" data-video="vertical">Play vertical</button>
+    <video id="vertical" controls loop playsinline muted preload="none" poster="jan7-film-v2-vertical-open.jpg" src="jan7-reality-review-v2-vertical.mp4"></video>
+    <div class="feed">
+      <h2>Feed 4:5</h2>
+      <button type="button" data-video="feed">Play feed</button>
+      <video id="feed" controls loop playsinline muted preload="none" poster="jan7-film-v2-feed-open.jpg" src="jan7-reality-review-v2-feed.mp4"></video>
+    </div>
+  </main>
+  <script>
+    function holdStill(video, button, label) {
+      video.pause();
+      video.currentTime = 0;
+      button.textContent = label;
+    }
+    document.querySelectorAll("button[data-video]").forEach(function (button) {
+      var video = document.getElementById(button.getAttribute("data-video"));
+      var label = button.textContent;
+      holdStill(video, button, label);
+      window.addEventListener("pageshow", function () { holdStill(video, button, label); });
+      video.addEventListener("play", function () { button.textContent = "Pause"; });
+      video.addEventListener("pause", function () { button.textContent = label; });
+      video.addEventListener("ended", function () { button.textContent = label; });
+      button.addEventListener("click", function () {
+        if (video.paused) {
+          if (video.ended || video.currentTime > 0) video.currentTime = 0;
+          var started = video.play();
+          if (started && started.catch) started.catch(function () { button.textContent = label; });
+        } else {
+          video.pause();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
