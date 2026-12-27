@@ -1,6 +1,7 @@
-"""January 7 film v2: the locked raw take with larger, longer-held offerings. Local work only.
+"""Reality Has Other Plans film: the locked raw take with the day's offerings. Local work only.
 
-v1 files (jan7-reality-review-*) are preserved and no longer rebuilt.
+First cut for January 7, then moved to Tuesday, January 12 for Robert's playing cards.
+Earlier cuts (jan7-reality-review-*) are preserved and no longer rebuilt.
 """
 from __future__ import annotations
 
@@ -22,23 +23,22 @@ from .jan9_spoon_film import (
 )
 from .validate import inspect_video
 
-CAMPAIGN = "2027-01-07"
+CAMPAIGN = "2027-01-12"
+STEM = "jan12-reality"
 OUT = os.path.join(ROOT, "assets/_look/january-2027/cinematic-jan7-reality-other-plans")
 SEE = os.path.join(ROOT, "assets/_look/january-2027/SEE-THESE/cinematic-jan7-reality-other-plans")
 RAW_SHA = "5b8ba91a4594846aa3a19b7c9cb8259d321d12932342448353264a24d2d30344"
 
 HEADLINE = "TODAY AT SACRED GROUND"
-DATE = "THURSDAY, JANUARY 7"
+DATE = "TUESDAY, JANUARY 12"
 OFFERINGS = (
-    ("ADIE", "Cards · 12–5"),
-    ("SHERRY", "Tai Chi Gung · 12–1"),
-    ("LORI", "Mediumship · 4:30–7"),
-    ("RENEE", "Free Reiki · 5–8"),
+    ("AMBER", "Therapeutic Massage · 12–5"),
+    ("ROBERT", "Cards · 3–8"),
 )
 FEED_TOP = 440
 LAYOUT = {
-    "vertical": dict(size=(1080, 1920), hs=62, lift=380, top=1210, date_s=38, name_s=66, gap=88, brand_s=46, contact_s=34),
-    "feed": dict(size=(1080, 1350), hs=52, lift=60, top=800, date_s=32, name_s=58, gap=72, brand_s=38, contact_s=30),
+    "vertical": dict(size=(1080, 1920), hs=62, lift=380, top=1230, date_s=38, name_s=66, gap=88, brand_s=46, contact_s=34),
+    "feed": dict(size=(1080, 1350), hs=52, lift=60, top=810, date_s=32, name_s=58, gap=72, brand_s=38, contact_s=30),
 }
 
 
@@ -58,13 +58,11 @@ def offerings_layer(profile):
     _center(d, w, DATE, y, font(AVENIR, c["date_s"], 2), GOLD)
     y += c["date_s"] + 22
     fn, fr = font(AVENIR, c["name_s"], 0), font(AVENIR, c["name_s"], 2)
+    line = int(c["gap"] * 0.88)
     for name, rest in OFFERINGS:
-        sep = " · "
-        wn, ws, wr = d.textlength(name, font=fn), d.textlength(sep, font=fr), d.textlength(rest, font=fr)
-        x = (w - (wn + ws + wr)) / 2
-        d.text((x, y), name, font=fn, fill=GOLD + (255,))
-        d.text((x + wn, y), sep + rest, font=fr, fill=IVORY + (255,))
-        y += c["gap"]
+        _center(d, w, name, y, fn, GOLD)
+        _center(d, w, rest, y + line, fr, IVORY)
+        y += 2 * line + c["gap"] // 4
     y += 10
     brand_y = y
     _center(d, w, "SACRED GROUND", y, font(OPTIMA, c["brand_s"], 0), GOLD)
@@ -141,12 +139,12 @@ def timeline(frames):
 
 def build() -> Dict:
     record = load_campaign(CAMPAIGN)
-    if record.get("publishing_authorized") or (record.get("review_film_v2") or {}).get("status") == "approved_and_locked":
-        raise SystemExit("January 7 film is locked.")
+    if record.get("publishing_authorized") or record.get("founder_lock") is True:
+        raise SystemExit("This film is locked.")
     frames = timeline(read_raw())
     n = len(frames)
     list_in, list_out = LIST_IN, n - TAIL
-    paths = {p: os.path.join(OUT, f"jan7-reality-review-v2-{p}.mp4") for p in LAYOUT}
+    paths = {p: os.path.join(OUT, f"{STEM}-{p}.mp4") for p in LAYOUT}
     encs = {p: encoder(paths[p], *LAYOUT[p]["size"]) for p in LAYOUT}
     layers = {p: offerings_layer(p) for p in LAYOUT}
     for k, f in enumerate(frames):
@@ -158,7 +156,7 @@ def build() -> Dict:
             encs[p].stdin.write(np.ascontiguousarray(img).tobytes())
             for tag, at in (("open", 0), ("offerings", list_in + 40)):
                 if k == at:
-                    cv2.imwrite(os.path.join(SEE, f"jan7-film-v2-{p}-{tag}.jpg"), img, [cv2.IMWRITE_JPEG_QUALITY, 90])
+                    cv2.imwrite(os.path.join(SEE, f"{STEM}-{p}-{tag}.jpg"), img, [cv2.IMWRITE_JPEG_QUALITY, 90])
     outputs = {}
     for p, enc in encs.items():
         enc.stdin.close()
@@ -170,7 +168,7 @@ def build() -> Dict:
                       "height": info["height"], "duration_s": info["duration_s"], "has_audio": info["has_audio"],
                       "instagram_feed_safe": info["instagram_feed_safe"]}
     report = {"frames": n, "offerings_readable_s": (list_out - list_in - 2 * FADE) / 24, "outputs": outputs}
-    with open(os.path.join(OUT, "film-build-report-v2.json"), "w") as fh:
+    with open(os.path.join(OUT, f"{STEM}-build-report.json"), "w") as fh:
         json.dump(report, fh, indent=2)
         fh.write("\n")
     return report

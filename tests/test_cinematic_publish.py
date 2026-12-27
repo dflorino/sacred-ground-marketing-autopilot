@@ -13,7 +13,7 @@ from zoneinfo import ZoneInfo
 from tests.test_autopilot import ROOT, AutopilotTests, _campaign_platforms
 
 CT = ZoneInfo("America/Chicago")
-SCHEDULED = ("2027-01-04", "2027-01-05", "2027-01-07", "2027-01-08", "2027-01-09", "2027-01-24", "2027-01-30")
+SCHEDULED = ("2027-01-04", "2027-01-05", "2027-01-08", "2027-01-09", "2027-01-12", "2027-01-24", "2027-01-30")
 
 
 class CinematicPublishTests(unittest.TestCase):

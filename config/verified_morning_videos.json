@@ -90,6 +90,18 @@
       "check_version": 1,
       "frames_checked": 8,
       "banned": false
+    },
+    "8aa42de22e3638f9ab8eb06ecfcf7d299a18fc6da8348dd062d1b65f783f0695": {
+      "label": "sg-cinematic-morning-2027-01-12-reality-other-plans-vertical.mp4",
+      "check_version": 1,
+      "frames_checked": 8,
+      "banned": false
+    },
+    "b91c600947a38346e032dd9a1d6f030a24d211c569c56ae603dd633bde9065af": {
+      "label": "sg-cinematic-morning-2027-01-12-reality-other-plans-feed.mp4",
+      "check_version": 1,
+      "frames_checked": 8,
+      "banned": false
     }
   }
 }

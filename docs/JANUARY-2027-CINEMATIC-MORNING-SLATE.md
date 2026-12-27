@@ -1,6 +1,6 @@
 # January 2027 cinematic morning slate
 
-**Status:** January 4, 5, 7, 8, 9, 24, and 30 are scheduled. Other mornings are not scheduled.  
+**Status:** January 4, 5, 8, 9, 12, 24, and 30 are scheduled. Other mornings are not scheduled.  
 **Month:** January 2027, first full cinematic production and performance evaluation month.  
 **Ceiling:** $50. Ceiling, not a spending target.  
 **Billable generation:** $0 until a named campaign and its budget are approved.  
@@ -10,7 +10,7 @@ January 1 fireworks stay. January 2 and January 3 stay unless separately authori
 
 **Founder December 27, 2026:** do not schedule any January morning content, including January 2, 3, 24, and 30. This supersedes earlier scheduling directions. A creative lock is not publishing authorization. See [`CHECK-THIS-BEFORE-CREATING-LOCKING-OR-PUBLISHING.md`](CHECK-THIS-BEFORE-CREATING-LOCKING-OR-PUBLISHING.md).
 
-**Founder December 27, 2026, 1:56 PM CT:** schedule the January mornings locked so far. January 4, 5, 8, 9, 24, and 30 are scheduled for 9:00 AM CT. January 7 was scheduled at 2:53 PM CT after the Founder approved it with larger, longer-held offerings.
+**Founder December 27, 2026, 1:56 PM CT:** schedule the January mornings locked so far. January 4, 5, 8, 9, 24, and 30 are scheduled for 9:00 AM CT. The January 7 film was approved at 2:53 PM CT and moved to January 12 at 3:05 PM CT so it runs on a day Robert is in.
 
 For each campaign below: creative concept, production method, estimated maximum cost.
 
@@ -26,10 +26,11 @@ Premium Grok Imagine Video 1.5 is the preferred cinematic production model after
 |---|---|---|---|
 | Preserved / closed | Jan 1, 2, 3, 6 | $0 new | $0.00 |
 | Premium multi-shot | Jan 9, 16, 24 | $6.00 | $18.00 |
-| Single-shot AI | Jan 4, 5, 7, 8, 11, 13, 14, 17, 20, 22, 27, 29 | $1.60 | $19.20 |
-| Local / interactive | Jan 10, 12, 15, 18, 19, 21, 23, 26, 28, 30, 31 | $0.09 if a new still is required | $0.99 |
+| Single-shot AI | Jan 4, 5, 8, 11, 12, 13, 14, 17, 20, 22, 27, 29 | $1.60 | $19.20 |
+| Local / interactive | Jan 10, 15, 18, 19, 21, 23, 26, 28, 30, 31 | $0.09 if a new still is required | $0.90 |
+| Open | Jan 7 | undecided | $0.00 |
 | Local storefront visit day | Jan 25 | $0.00 if media 21718 can carry the motion | $0.00 |
-| **Proposed January maximum** | **31 mornings** | | **$38.19** |
+| **Proposed January maximum** | **31 mornings** | | **$38.10** |
 
 Keep the rest of the $50 unspent unless a named morning needs it. December remaining room is a different month. A January film produced in December is a December expense.
 
@@ -85,10 +86,9 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 ### January 7 — Adie, Sherry, Lori, Renee.
 
 - **Facts:** Adie TEC 31768, 12–5. Sherry Tai Chi TEC 36324, 12–1. Lori TEC 35880, 4:30–7. Renee TEC 35462, 5–8, free community appointments. Do not invent a morning Renee hour.
-- **Concept:** **REALITY HAS OTHER PLANS.** Ordinary downtown winter street. Gravity reverses. Unused FOUR DOORS stays unused.
-- **Method:** one master still, then one premium take. She locked the raw animation before campaign information.
-- **Max cost:** $1.60. Spent $1.59.
-- **Development:** [`JANUARY-7-2027-REALITY-HAS-OTHER-PLANS-PACKET.md`](JANUARY-7-2027-REALITY-HAS-OTHER-PLANS-PACKET.md). Founder lock, December 26, 2026, 11:21 PM CT, on the raw take. Loop not closed. Scheduled for 9:00 AM CT with TODAY AT SACRED GROUND and the four offerings.
+- **Concept:** open. REALITY HAS OTHER PLANS moved to January 12. Unused FOUR DOORS stays unused.
+- **Method:** undecided.
+- **Max cost:** undecided.
 
 ### January 8 — Lori 4–7, Lisa Maria class 7–8:30.
 
@@ -123,9 +123,10 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 ### January 12 — Amber, Robert, Meditation.
 
 - **Facts:** Amber 12–5. Robert 3–8. Meditation 7–8.
-- **Concept:** **THE KNOT IN THE SHEET LETS GO.** A tight linen knot on a table slowly unclenches. Cards wait at the edge. Evening meditation stays in the caption and the night post, not as a third tiny morning badge.
-- **Method:** local motion.
-- **Max cost:** $0.09.
+- **Concept:** **REALITY HAS OTHER PLANS.** Ordinary downtown winter street. Gravity reverses and playing cards rise. Moved here from January 7 because Robert is the only one who reads with a regular deck of playing cards. THE KNOT IN THE SHEET LETS GO is unused. Evening meditation stays in the caption.
+- **Method:** one master still, then one premium take, with local type.
+- **Max cost:** $1.60. Spent $1.59.
+- **Development:** [`JANUARY-7-2027-REALITY-HAS-OTHER-PLANS-PACKET.md`](JANUARY-7-2027-REALITY-HAS-OTHER-PLANS-PACKET.md). Scheduled for 9:00 AM CT.
 
 ### January 13 — Tina, 12–5.
 
