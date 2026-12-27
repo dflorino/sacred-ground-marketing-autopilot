@@ -40,6 +40,8 @@ Automatic AI flyer generation is off for every January 2027 morning. Manual crea
 
 Cinematic mornings are little stories: a beginning, an unexpected discovery, a memorable payoff, and a satisfying loop. Beautiful objects, atmosphere, particles, and slow transformations are not enough on their own. The film should be worth watching by itself. Sacred Ground and the day's offerings are the signature at the end.
 
+The story is always linked to a practitioner or offering on that day, so it fits the energy of the day (Founder, December 27, 2026, 3:18 PM CT). Each proposed concept names that link.
+
 ### 5. Genuine seamless loops
 
 Design the ending with the beginning. The final frame reconnects with the opening frame, and typography leaves before the return. Review vertical and feed through three consecutive cycles. Full standard: [`CHECK-THIS-BEFORE-CINEMATIC-LOOP.md`](CHECK-THIS-BEFORE-CINEMATIC-LOOP.md).
