@@ -27,10 +27,11 @@ Premium Grok Imagine Video 1.5 is the preferred cinematic production model after
 | Preserved / closed | Jan 1, 2, 3, 6 | $0 new | $0.00 |
 | Premium multi-shot | Jan 9, 16, 24 | $6.00 | $18.00 |
 | Single-shot AI | Jan 4, 5, 8, 11, 12, 13, 14, 17, 20, 22, 27, 29 | $1.60 | $19.20 |
-| Local / interactive | Jan 10, 15, 18, 19, 21, 23, 26, 28, 30, 31 | $0.09 if a new still is required | $0.90 |
-| Open | Jan 7 | undecided | $0.00 |
+| Local / interactive | Jan 15, 18, 19, 21, 23, 26, 28, 30, 31 | $0.09 if a new still is required | $0.81 |
+| Rush Hour | Jan 7 | $3.41 | $3.41 |
+| Awaiting budget | Jan 10 | estimated $3.41 | $0.00 |
 | Local storefront visit day | Jan 25 | $0.00 if media 21718 can carry the motion | $0.00 |
-| **Proposed January maximum** | **31 mornings** | | **$38.10** |
+| **Proposed January maximum** | **31 mornings** | | **$41.42** |
 
 Keep the rest of the $50 unspent unless a named morning needs it. December remaining room is a different month. A January film produced in December is a December expense.
 
@@ -88,7 +89,7 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 - **Facts:** Adie TEC 31768, 12–5. Sherry Tai Chi TEC 36324, 12–1. Lori TEC 35880, 4:30–7. Renee TEC 35462, 5–8, free community appointments. Do not invent a morning Renee hour.
 - **Concept:** **RUSH HOUR.** A woman practices tai chi in a busy crosswalk and the intersection slows to her pace. Linked to Sherry's Tai Chi Gung. REALITY HAS OTHER PLANS moved to January 12.
 - **Method:** premium, three takes from one locked camera.
-- **Max cost:** estimated $3.41. Not authorized.
+- **Max cost:** $3.41. Spent $3.41. Silent review film awaiting review.
 - **Development:** [`JANUARY-7-2027-RUSH-HOUR-PACKET.md`](JANUARY-7-2027-RUSH-HOUR-PACKET.md).
 
 ### January 8 — Lori 4–7, Lisa Maria class 7–8:30.
@@ -110,9 +111,10 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 ### January 10 — Janel, 1–5.
 
 - **Facts:** Divine Insight. Akashic Records or Angel Card Readings.
-- **Concept:** **A BOOK THAT OPENS ITSELF TO YOUR PAGE.** Not a prop “Akashic Records” wellness book. A closed volume on a real table opens to a blank page that fills with moving light, then type.
-- **Method:** local motion from one original still.
-- **Max cost:** $0.09.
+- **Concept:** **THE ENDLESS ARCHIVE.** A woman opens a ledger and the library shelves rise into an endless archive. A librarian hands down the book meant for her. Linked to Janel's Akashic Records readings. A BOOK THAT OPENS ITSELF TO YOUR PAGE is unused.
+- **Method:** premium, three takes from one locked camera.
+- **Max cost:** estimated $3.41. Not authorized.
+- **Development:** [`JANUARY-10-2027-ENDLESS-ARCHIVE-PACKET.md`](JANUARY-10-2027-ENDLESS-ARCHIVE-PACKET.md).
 
 ### January 11 — Lisa Maria, 12–5.
 

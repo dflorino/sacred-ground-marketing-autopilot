@@ -1,6 +1,6 @@
 # January 7, 2027 — Rush Hour
 
-**Status:** Concept approved by the Founder on December 27, 2026 at 3:19 PM CT. Storyboard approved at 3:40 PM CT. Two reference stills made for $0.17 and awaiting review. Video not authorized. Not scheduled.
+**Status:** Concept approved by the Founder on December 27, 2026 at 3:19 PM CT. Storyboard approved at 3:40 PM CT. Film production approved for $3.41 total. Created. Silent review film awaiting review. Not locked or scheduled.
 
 **Facts, live TEC December 27, 2026, America/Chicago:**
 - Tarot with Adie, 12:00–5:00 PM. TEC 31768. `/book/adie/`
@@ -89,7 +89,7 @@ Silent master. Vertical 1080 × 1920 and feed 1080 × 1350, each typeset separat
 
 ## Proposed production
 
-Estimates use the December 26 prices. Nothing is authorized yet.
+Estimates use the December 26 prices. The Founder approved this production on December 27, 2026.
 
 1. Two reference stills: the intersection, then the woman in it. About $0.17.
 2. The city slows, 6 seconds, Premium Grok Imagine Video 1.5 at 1080p. About $1.51.
@@ -108,3 +108,17 @@ Review page: `assets/_look/january-2027/SEE-THESE/cinematic-jan7-rush-hour/REVIE
 | The woman | The intersection still | $0.09 |
 
 Total $0.17. Further generation is closed.
+
+## Review film — December 27, 2026
+
+Watch page: `assets/_look/january-2027/SEE-THESE/cinematic-jan7-rush-hour/WATCH.html`. Prompts are in `marketing/cinematic/jan7_rush_hour_takes.py`. Assembly is `marketing/cinematic/jan7_rush_hour_film.py`.
+
+| Take | Length | Cost |
+|---|---|---|
+| The city slows | 6s, 1080p | $1.51 |
+| The last one | 4s, 1080p | $1.01 |
+| The next movement | 5s, 720p | $0.72 |
+
+Total with stills $3.41. Further generation is closed.
+
+The film runs about 26 seconds. The offerings are fully readable for 10 seconds. The street is held on frame 36 of the first take. The man is cut out of the second take and placed on that held street, because the background in his take kept moving. He walks in and stands still. He does not straighten his jacket. The return is new forward action and ends on the opening frame.

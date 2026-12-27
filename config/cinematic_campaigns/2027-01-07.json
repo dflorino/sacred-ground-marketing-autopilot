@@ -2,8 +2,8 @@
   "campaign_id": "2027-01-07",
   "campaign_date": "2027-01-07",
   "kind": "morning",
-  "status": "concept_approved",
-  "content_status": "concept_approved",
+  "status": "created",
+  "content_status": "created",
   "concept_approved_at": "2026-12-27T15:19:00-06:00",
   "storyboard_status": "creatively_approved",
   "experimental": true,
@@ -15,25 +15,29 @@
   "video_generation_authorized": false,
   "title": "Rush Hour",
   "headline": "TAI CHI GUNG",
-  "paid_generation_usd": 0.17,
+  "paid_generation_usd": 3.41,
   "audio": "silent",
   "packet": "docs/JANUARY-7-2027-RUSH-HOUR-PACKET.md",
   "practitioner_link": "Sherry Gurley, Tai Chi Gung",
   "spend": {
     "founder_spend_approved": true,
     "further_generation_authorized": false,
-    "authorized_usd": 0.17,
-    "spent_usd_actual": 0.17,
+    "authorized_usd": 3.41,
+    "spent_usd_actual": 3.41,
     "estimated_usd": 3.41,
     "reference_stills_estimate_usd": 0.17,
-    "note": "Founder December 27, 2026, 3:40 PM CT said keep going after being told the next step was two reference stills for about $0.17. Video is not authorized.",
-    "max_cost_per_video_usd": 0.09,
-    "max_cost_per_shot_usd": 0.09,
-    "max_generation_attempts": 2,
+    "note": "Founder December 27, 2026 approved making the Rush Hour film for about $3.24 more, $3.41 total including the $0.17 stills.",
+    "max_cost_per_video_usd": 1.51,
+    "max_cost_per_shot_usd": 1.51,
+    "max_generation_attempts": 5,
     "max_concurrent_billable_jobs": 1,
     "image_model": "x-ai/grok-imagine-image-2.0",
-    "scope": "reference_stills_only",
-    "total_production_budget_authorized": false
+    "scope": "approved_video_production",
+    "total_production_budget_authorized": true,
+    "absolute_maximum_usd": 3.41,
+    "model": "x-ai/grok-imagine-video-1.5",
+    "resolution": "1080p",
+    "generate_audio": false
   },
   "live_facts": {
     "checked_at": "2026-12-27T15:05:00-06:00",
@@ -65,7 +69,7 @@
   "preproduction": {
     "creative_concept": "A woman practices tai chi in a busy crosswalk. The intersection slows to her pace and stops when she stops. One hurrying man is the last to notice.",
     "storyboard": "See docs/JANUARY-7-2027-RUSH-HOUR-PACKET.md.",
-    "character_references": "One fictional woman in her fifties and one fictional commuter. Master reference still to be approved before any video.",
+    "character_references": "Approved master reference 02-woman. The latecomer is a fictional commuter from t2-latecomer.",
     "visual_continuity": "One intersection, one locked camera, low golden morning sun from camera left.",
     "motion_instructions": "Slow, believable tai chi. The city decelerates to stillness. No glow, particles, or exaggerated reactions.",
     "typography_treatment": "TAI CHI GUNG above her head, then four large offerings at the bottom for about 10 seconds.",
@@ -132,8 +136,8 @@
   "publishing_eligible": false,
   "storyboard_approved_at": "2026-12-27T15:40:00-06:00",
   "reference_stills": {
-    "status": "awaiting_review",
-    "founder_approved": false,
+    "status": "approved",
+    "founder_approved": true,
     "review_page": "assets/_look/january-2027/SEE-THESE/cinematic-jan7-rush-hour/REVIEW.html",
     "stills": [
       {
@@ -165,5 +169,59 @@
         "actual_cost_usd": 0.09
       }
     ]
+  },
+  "approved_references": [
+    "02-woman"
+  ],
+  "video_approved_at": "2026-12-27T15:45:00-06:00",
+  "review_film": {
+    "status": "awaiting_review",
+    "headline": "TAI CHI GUNG",
+    "watch_page": "assets/_look/january-2027/SEE-THESE/cinematic-jan7-rush-hour/WATCH.html",
+    "audio": "silent",
+    "outputs": {
+      "vertical": {
+        "path": "assets/_look/january-2027/cinematic-jan7-rush-hour/jan7-rush-hour-review-vertical.mp4",
+        "sha256": "20f94d90d69b4af03c407d3c1feafb6ed2548104a9cda17c56e209e99b916963",
+        "width": 1080,
+        "height": 1920,
+        "duration_s": 25.83,
+        "has_audio": false,
+        "instagram_feed_safe": false
+      },
+      "feed": {
+        "path": "assets/_look/january-2027/cinematic-jan7-rush-hour/jan7-rush-hour-review-feed.mp4",
+        "sha256": "8e91b69045777f1a692b52394fa0dbf00b55969fd69981e65a9b0abdedc0ad4c",
+        "width": 1080,
+        "height": 1350,
+        "duration_s": 25.83,
+        "has_audio": false,
+        "instagram_feed_safe": true
+      }
+    },
+    "marks_s": {
+      "type_in": 9.0,
+      "type_out": 20.0,
+      "offerings_readable": 10.0
+    },
+    "loop_closed": true,
+    "takes": [
+      {
+        "shot": "t1-slow",
+        "job_id": "gen-vid-1798408136-Z2zDejzoMLrHvz1Qm9sG",
+        "actual_cost_usd": 1.51
+      },
+      {
+        "shot": "t2-latecomer",
+        "job_id": "gen-vid-1798408203-DnJgKayANlavip9KY1MU",
+        "actual_cost_usd": 1.01
+      },
+      {
+        "shot": "t3-return",
+        "job_id": "gen-vid-1798408547-Eef4dhQiSOVq58d1yETE",
+        "actual_cost_usd": 0.72
+      }
+    ],
+    "assembly_note": "The street is held on frame 36 of t1-slow. The latecomer is cut out of t2-latecomer and composited onto that held street. He walks in and stands still; he does not straighten his jacket. t3-return is upscaled from 720p."
   }
 }

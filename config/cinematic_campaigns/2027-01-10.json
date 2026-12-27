@@ -1,0 +1,60 @@
+{
+  "campaign_id": "2027-01-10",
+  "campaign_date": "2027-01-10",
+  "kind": "morning",
+  "status": "concept_approved",
+  "content_status": "concept_approved",
+  "concept_approved_at": "2026-12-27T15:45:00-06:00",
+  "storyboard_status": "awaiting_review",
+  "experimental": true,
+  "founder_lock": false,
+  "founder_approved": false,
+  "publish": false,
+  "schedule": false,
+  "publishing_authorized": false,
+  "video_generation_authorized": false,
+  "title": "The Endless Archive",
+  "headline": "AKASHIC RECORDS READING",
+  "paid_generation_usd": 0,
+  "audio": "silent",
+  "packet": "docs/JANUARY-10-2027-ENDLESS-ARCHIVE-PACKET.md",
+  "practitioner_link": "Janel, Divine Insight Sessions: Akashic Records or Angel Card Readings",
+  "spend": {
+    "founder_spend_approved": false,
+    "further_generation_authorized": false,
+    "authorized_usd": 0,
+    "spent_usd_actual": 0,
+    "estimated_usd": 3.41,
+    "reference_stills_estimate_usd": 0.17,
+    "note": "Concept approved. Storyboard and budget awaiting review. No spending authorized."
+  },
+  "live_facts": {
+    "checked_at": "2026-12-27T15:59:00-06:00",
+    "janel": {
+      "tec": 34882,
+      "hours": "1-5",
+      "booking": "/book/janel/",
+      "role": "Akashic Records or Angel Cards"
+    }
+  },
+  "preproduction": {
+    "creative_concept": "A woman opens an old ledger at a library desk. The shelves around her stretch upward into an endless archive, and a librarian on a rolling ladder hands down the one book meant for her. She closes the ledger and the library shrinks back to normal.",
+    "storyboard": "See docs/JANUARY-10-2027-ENDLESS-ARCHIVE-PACKET.md.",
+    "character_references": "One fictional reader and one fictional librarian. Master reference stills to be approved before any video.",
+    "visual_continuity": "One reading room, one locked camera, warm lamplight.",
+    "motion_instructions": "The shelves rise physically like a moving building. No glow or particles.",
+    "typography_treatment": "AKASHIC RECORDS READING above her head, then Janel's session large at the bottom for about 10 seconds.",
+    "sound_direction": "Silent master."
+  },
+  "publishing": {
+    "eligible": false,
+    "reasons": [
+      "experimental_asset",
+      "status_not_approved",
+      "founder_approval_missing",
+      "approved_hashes_missing"
+    ],
+    "note": "Generated, rendered, validated, reviewed, approved and published stay separate."
+  },
+  "publishing_eligible": false
+}
