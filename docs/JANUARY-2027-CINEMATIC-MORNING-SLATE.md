@@ -199,7 +199,7 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 - **Concept:** **NOT EVERYTHING MADE OF STONE IS MEANT TO STAND STILL.** Existing premium crystalline-bird footage. Janel’s afternoon holds equal type.
 - **Method:** local finish of the existing CMP-B premium take. Do not regenerate this bird while that footage can carry the commercial.
 - **Max cost:** $0 new paid generation.
-- **Development:** [`JANUARY-24-2027-SELENITE-BIRD-PACKET.md`](JANUARY-24-2027-SELENITE-BIRD-PACKET.md). Founder review. Not approved.
+- **Development:** [`JANUARY-24-2027-SELENITE-BIRD-PACKET.md`](JANUARY-24-2027-SELENITE-BIRD-PACKET.md). Founder keep, December 26, 2026, 6:27 PM CT. Not scheduled. Not published.
 
 ### January 25 — no published events.
 

@@ -1,6 +1,6 @@
 # January 24, 2027 — crystalline bird packet
 
-**Status:** Founder review. Not approved. Not scheduled. Not published.  
+**Status:** Founder keep, December 26, 2026, 6:27 PM CT. Not scheduled. Not published. Publication still needs a separate yes.  
 **Paid generation this cut:** $0. Existing premium footage only.  
 **Facts, live TEC December 26, 2026:**
 - Divine Insight with Janel, 1:00–5:00 PM America/Chicago. TEC 34883. `/book/janel/`
@@ -38,4 +38,4 @@ Press Play. Nothing autoplays.
 
 ## Next
 
-Wait for Founder keep / fix / remake. Publication still needs a separate yes.
+Founder kept this cut. Do not remake it. Publication still needs a separate yes.

@@ -1,8 +1,10 @@
 {
   "campaign_id": "2027-01-24",
   "kind": "morning",
-  "status": "review_ready",
+  "status": "founder_kept",
   "experimental": true,
+  "founder_keep": true,
+  "founder_keep_at": "2026-12-26T18:27:00-06:00",
   "founder_approved": false,
   "publish": false,
   "schedule": false,
