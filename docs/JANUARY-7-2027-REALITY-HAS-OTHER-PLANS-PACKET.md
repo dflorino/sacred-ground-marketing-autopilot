@@ -57,3 +57,5 @@ Robert is the only one who reads with a regular deck of playing cards, so the Fo
 - Vertical: `assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan12-reality-vertical.mp4`, WordPress media 37360, SHA-256 `8aa42de22e3638f9ab8eb06ecfcf7d299a18fc6da8348dd062d1b65f783f0695`
 - Feed: `assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan12-reality-feed.mp4`, WordPress media 37361, SHA-256 `b91c600947a38346e032dd9a1d6f030a24d211c569c56ae603dd633bde9065af`
 - Watch page: `assets/_look/january-2027/SEE-THESE/cinematic-jan7-reality-other-plans/WATCH-jan12.html`
+
+The Founder reviewed the January 12 cut on December 27, 2026 at 3:09 PM CT and confirmed the lock and schedule.
