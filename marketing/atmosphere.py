@@ -446,6 +446,20 @@ def _pick_night_creative(
     return _rotate_pool(creatives_avail, day, platform)
 
 
+def date_plate_is_retired(plate: Any) -> bool:
+    return isinstance(plate, dict) and bool(
+        plate.get("retired")
+        or plate.get("do_not_republish")
+        or plate.get("wrong_hanukkah_night")
+    )
+
+
+def retired_date_plate(day: date) -> Optional[Dict[str, Any]]:
+    night = atmosphere_config().get("nighttime") or {}
+    plate = (night.get("date_plates") or {}).get(day.isoformat())
+    return plate if date_plate_is_retired(plate) else None
+
+
 def nighttime_plan(
     day: date,
     platform: Optional[str] = None,
@@ -460,6 +474,24 @@ def nighttime_plan(
 
     # Priority 0: Founder date plates (fair-flag nights, reviewed lineup)
     date_plate = (night.get("date_plates") or {}).get(day.isoformat())
+    if date_plate_is_retired(date_plate):
+        # Founder Dec 27 2026: retired content is never swapped for a substitute.
+        return {
+            "campaign": "week_ahead",
+            "mode": "held",
+            "season": season,
+            "holiday": date_plate.get("holiday"),
+            "celestial": "",
+            "full_moon": False,
+            "creative_id": str(date_plate.get("id") or "date_plate"),
+            "image_url": "",
+            "season_look": str(date_plate.get("label") or "retired night plate"),
+            "cart": "",
+            "prebranded": False,
+            "caption_opener": "",
+            "held_reason": "retired_date_plate",
+            "prompt_hint": "",
+        }
     if isinstance(date_plate, dict):
         plate_url = str(date_plate.get("url") or "").strip()
         if plate_url and plate_url not in excluded:
@@ -475,6 +507,7 @@ def nighttime_plan(
                 "season_look": str(date_plate.get("label") or "founder night plate"),
                 "cart": "",
                 "prebranded": bool(date_plate.get("prebranded", True)),
+                "caption_opener": str(date_plate.get("caption_opener") or ""),
                 "prompt_hint": (
                     f"Sacred Ground nighttime founder date plate ({day.isoformat()}). "
                     f"Base note: {base} Events stay in caption."

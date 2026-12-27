@@ -1,0 +1,56 @@
+{
+  "notes": "Founder Dec 27 2026. Four approved Tuesday meditation plates, connected to the existing 4:00 PM Tuesday campaign. One plate per Tuesday, in order. After the last assigned Tuesday the post is held until the Founder assigns another plate or approves a repeat. The old meditation pool is retired from the start date.",
+  "updated_at": "2026-12-27T10:15:00-06:00",
+  "start": "2026-12-29",
+  "when_unassigned": "hold",
+  "plates": {
+    "2026-12-29": {
+      "id": "01-aurora-room",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-tuesday-meditation-2027-01-aurora-room.jpg",
+      "media_id": 37287,
+      "local": "assets/sg-tuesday-meditation-2027-01-aurora-room.jpg",
+      "source": "assets/_look/january-2027/meditation/01-aurora-room.jpg",
+      "sha256": "1d82bab28e6aeea0f4d449c01c3bb05b091767605dfd97fe5846f7b3fa50cda6",
+      "prebranded": true,
+      "founder_approved": true,
+      "publishing_authorized": true,
+      "do_not_remake": true
+    },
+    "2027-01-05": {
+      "id": "02-moon-mobile",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-tuesday-meditation-2027-02-moon-mobile.jpg",
+      "media_id": 37288,
+      "local": "assets/sg-tuesday-meditation-2027-02-moon-mobile.jpg",
+      "source": "assets/_look/january-2027/meditation/02-moon-mobile.jpg",
+      "sha256": "7b4aaab3dfcc9b996cab8dfd8d9abd28831a9ff4765bb55e4c78e784a8b33d1b",
+      "prebranded": true,
+      "founder_approved": true,
+      "publishing_authorized": true,
+      "do_not_remake": true
+    },
+    "2027-01-12": {
+      "id": "03-still-bowl",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-tuesday-meditation-2027-03-still-bowl.jpg",
+      "media_id": 37289,
+      "local": "assets/sg-tuesday-meditation-2027-03-still-bowl.jpg",
+      "source": "assets/_look/january-2027/meditation/03-still-bowl.jpg",
+      "sha256": "8a8737cccae8e2c9a0564e89379aa99df945ebc128a659b8d84ea3d78a67401c",
+      "prebranded": true,
+      "founder_approved": true,
+      "publishing_authorized": true,
+      "do_not_remake": true
+    },
+    "2027-01-19": {
+      "id": "04-lantern-door",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-tuesday-meditation-2027-04-lantern-door.jpg",
+      "media_id": 37290,
+      "local": "assets/sg-tuesday-meditation-2027-04-lantern-door.jpg",
+      "source": "assets/_look/january-2027/meditation/04-lantern-door.jpg",
+      "sha256": "2c04dfa2c375b2b32945d4d2bc6d291c3ffddfba79d9171c15e5a9a9d2e5229e",
+      "prebranded": true,
+      "founder_approved": true,
+      "publishing_authorized": true,
+      "do_not_remake": true
+    }
+  }
+}

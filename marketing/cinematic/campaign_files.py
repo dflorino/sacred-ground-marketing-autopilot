@@ -50,3 +50,10 @@ def load_campaign(campaign: str) -> Dict[str, Any]:
     with open(path, encoding="utf-8") as fh:
         data = json.load(fh)
     return data if isinstance(data, dict) else {}
+
+
+def refuse_locked_rebuild(campaign: str) -> None:
+    """Stop a builder before it can overwrite a Founder-locked cut."""
+    record = load_campaign(campaign)
+    if record.get("founder_lock") is True or record.get("status") == "founder_locked":
+        raise SystemExit(f"{campaign} is Founder-locked. Do not rebuild without approval.")

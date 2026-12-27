@@ -1,0 +1,98 @@
+{
+  "ok": true,
+  "built_at": "2026-12-26T18:43:29.535398-06:00",
+  "label": "FOUNDER REVIEW \u2014 LOOP CUT \u2014 NOT FOR PUBLISH",
+  "audio": "silent",
+  "paid_generation_usd": 0.0,
+  "source": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/december-2026/model-comparison/videos/cmp-b-x-ai-grok-imagine-video-1.5.mp4",
+  "source_media_id": 37169,
+  "preserved": {
+    "vertical": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan24-bird/preserved/jan24-crystalline-bird-v2-vertical.mp4",
+    "feed": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan24-bird/preserved/jan24-crystalline-bird-v2-feed.mp4"
+  },
+  "loop": {
+    "opening_frame": "Original selenite wand on walnut.",
+    "visual_transformation": "The wand opens and becomes a crystalline bird.",
+    "creative_payoff": "The bird takes flight.",
+    "promotional_reveal": "Headline and January 24 facts fade in after the flight.",
+    "typography_exit": "The gold type fades out completely before the return.",
+    "return_mechanism": "Existing flight played in reverse. The bird faces the camera throughout, so the reverse reads as a return to the walnut, wings folding, wand reforming. A brief crystal bloom covers the first beat of the return.",
+    "final_frame": "Original selenite wand, matching the opening.",
+    "opening_final_relationship": "Same subject, framing, lighting, and scale."
+  },
+  "vertical": {
+    "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan24-bird/jan24-crystalline-bird-loop-vertical.mp4",
+    "frames": 473,
+    "raw_first_last_mae": 0.0,
+    "inspect": {
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 15.77,
+      "has_audio": false,
+      "instagram_feed_safe": false
+    }
+  },
+  "feed": {
+    "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan24-bird/jan24-crystalline-bird-loop-feed.mp4",
+    "frames": 473,
+    "raw_first_last_mae": 0.0,
+    "inspect": {
+      "width": 1080,
+      "height": 1350,
+      "duration_s": 15.77,
+      "has_audio": false,
+      "instagram_feed_safe": true
+    }
+  },
+  "thumbs": {
+    "loop-open": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan24-bird/jan24-crystalline-bird-loop-open.jpg",
+    "loop-formed": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan24-bird/jan24-crystalline-bird-loop-formed.jpg",
+    "loop-flight": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan24-bird/jan24-crystalline-bird-loop-flight.jpg",
+    "loop-type": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan24-bird/jan24-crystalline-bird-loop-type.jpg",
+    "loop-return": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan24-bird/jan24-crystalline-bird-loop-return.jpg",
+    "loop-final": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan24-bird/jan24-crystalline-bird-loop-final.jpg",
+    "loop-feed-open": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan24-bird/jan24-crystalline-bird-loop-feed-open.jpg",
+    "loop-feed-type": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan24-bird/jan24-crystalline-bird-loop-feed-type.jpg",
+    "loop-feed-final": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan24-bird/jan24-crystalline-bird-loop-feed-final.jpg"
+  },
+  "mobile": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan24-bird/jan24-crystalline-bird-loop-facts-mobile.jpg",
+  "qa": {
+    "vertical": {
+      "open_final_mae": 2.066,
+      "three_cycle": {
+        "concat": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan24-bird/qa-loop-vertical/three-cycles.mp4",
+        "joins": {
+          "cycle_1": {
+            "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan24-bird/qa-loop-vertical/join-1-before.jpg",
+            "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan24-bird/qa-loop-vertical/join-1-after.jpg",
+            "mae": 2.066
+          },
+          "cycle_2": {
+            "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan24-bird/qa-loop-vertical/join-2-before.jpg",
+            "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan24-bird/qa-loop-vertical/join-2-after.jpg",
+            "mae": 2.066
+          }
+        }
+      }
+    },
+    "feed": {
+      "open_final_mae": 1.93,
+      "three_cycle": {
+        "concat": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan24-bird/qa-loop-feed/three-cycles.mp4",
+        "joins": {
+          "cycle_1": {
+            "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan24-bird/qa-loop-feed/join-1-before.jpg",
+            "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan24-bird/qa-loop-feed/join-1-after.jpg",
+            "mae": 1.93
+          },
+          "cycle_2": {
+            "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan24-bird/qa-loop-feed/join-2-before.jpg",
+            "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan24-bird/qa-loop-feed/join-2-after.jpg",
+            "mae": 1.93
+          }
+        }
+      }
+    }
+  },
+  "note": "Separately versioned looping cut. Kept January 24 v2 files were preserved. Not scheduled. Not published. Not Founder-approved."
+}

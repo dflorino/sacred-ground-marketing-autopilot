@@ -1,0 +1,36 @@
+---
+description: HARD — Separate concept approval, creative lock, and publishing authorization
+alwaysApply: true
+---
+
+# Creating, locking, and publishing (HARD — Founder Dec 27, 2026)
+
+Before proposing, generating, locking, scheduling, or publishing Sacred Ground content, read:
+
+`docs/CHECK-THIS-BEFORE-CREATING-LOCKING-OR-PUBLISHING.md`
+
+## Five statuses
+
+1. Concept approved — permission to create
+2. Created — awaiting review
+3. Approved and locked — final creative asset
+4. Scheduled — authorized to publish
+5. Published — confirmed live
+
+## Mandatory
+
+- Concept approval before generation or spending.
+- Creative approval before locking.
+- Publishing authorization is a separate decision. A creative lock does not authorize publication.
+- Miniature cinematic storytelling rather than basic visual effects.
+- Genuine seamless loops.
+- Clear, descriptive headlines.
+- No unauthorized recycling of previously published imagery.
+- No automatic substitution of retired content.
+- Permanent exclusion of S1E12.
+
+## Automation
+
+- If `generate-morning-flyers` reports `automatic_generation_disabled`, do not generate, upload, or `--force` a flyer for that day.
+- If a publish command returns `action: skipped`, stop for that slot. Do not publish it another way.
+- Holds live in `config/publication_holds.json`.

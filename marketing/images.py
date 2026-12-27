@@ -291,7 +291,7 @@ def skip_brand_overlays(image: Any) -> bool:
         rule = str(image.get("rule") or "")
         url = str(image.get("url") or "")
         return (
-            rule in ("morning_flyer", "afternoon_spotlight_plate", "week_ahead_date_plate")
+            rule in ("morning_flyer", "afternoon_spotlight_plate", "week_ahead_date_plate", "tuesday_meditation_plate")
             or "sg-morning-flyer-" in url
             or "sg-afternoon-spotlight-" in url
             or "sg-night-fair-flag-" in url
@@ -303,7 +303,7 @@ def skip_brand_overlays(image: Any) -> bool:
     rule = str(getattr(image, "rule", "") or "")
     url = str(getattr(image, "url", "") or "")
     return (
-        rule in ("morning_flyer", "afternoon_spotlight_plate", "week_ahead_date_plate")
+        rule in ("morning_flyer", "afternoon_spotlight_plate", "week_ahead_date_plate", "tuesday_meditation_plate")
         or "sg-morning-flyer-" in url
         or "sg-afternoon-spotlight-" in url
         or "sg-night-fair-flag-" in url
@@ -511,6 +511,51 @@ def cooldown_blocked_urls(
     cfg = image_rules()
     blocked |= {str(x).strip() for x in (cfg.get("instagram_unsafe_urls") or []) if str(x).strip()}
     return blocked
+
+
+def held_plan(reason: str, detail: str) -> ImagePlan:
+    """No image: this slot is held and must not fall back to another plate."""
+    return ImagePlan(
+        source="held",
+        url=None,
+        recommendation=detail,
+        rule=reason,
+        prebranded=False,
+    )
+
+
+def meditation_plates_config() -> Dict[str, Any]:
+    data = read_json(os.path.join(CONFIG_DIR, "tuesday_meditation_plates.json"), {})
+    return data if isinstance(data, dict) else {}
+
+
+def meditation_uses_date_plates(day: date) -> bool:
+    start = str(meditation_plates_config().get("start") or "")
+    return bool(start) and day >= date.fromisoformat(start)
+
+
+def meditation_plate_for_day(day: date) -> Optional[Dict[str, Any]]:
+    plate = (meditation_plates_config().get("plates") or {}).get(day.isoformat())
+    if not isinstance(plate, dict):
+        return None
+    if plate.get("retired") or plate.get("do_not_publish") or plate.get("do_not_republish"):
+        return None
+    if not plate.get("founder_approved") or plate.get("publishing_authorized") is not True:
+        return None
+    url = str(plate.get("url") or "").strip()
+    if not url or is_banned_social_image_url(url):
+        return None
+    return plate
+
+
+def meditation_plate_missing(day: date) -> bool:
+    from .schedule import should_run_tuesday_meditation
+
+    return (
+        meditation_uses_date_plates(day)
+        and should_run_tuesday_meditation(day)
+        and meditation_plate_for_day(day) is None
+    )
 
 
 def reuse_blocked_plan(campaign: str) -> ImagePlan:
@@ -939,9 +984,22 @@ def plan_image(
         from .ingest import today_local
 
         on = day or today_local()
+        from .publication_holds import publication_hold
+
+        hold = publication_hold("today", on)
+        if hold:
+            return held_plan(hold["reason"], hold["detail"])
         url, rule_id, rec = select_today_image(
             events, on, platform=platform, exclude_urls=excluded
         )
+        if rule_id == "morning_flyer_blocked":
+            return ImagePlan(
+                source="morning_flyer_blocked",
+                url=None,
+                recommendation=rec,
+                rule="morning_flyer_blocked",
+                prebranded=False,
+            )
         if rule_id == "reuse_blocked" or not url or is_banned_social_image_url(url):
             return reuse_blocked_plan("today")
         source = {
@@ -994,6 +1052,11 @@ def plan_image(
         from .ingest import today_local
 
         on = day or today_local()
+        from .publication_holds import slot_hold
+
+        hold = slot_hold("week_ahead", on)
+        if hold:
+            return held_plan(hold["reason"], hold["detail"])
         cross_blocked = cooldown_blocked_urls(
             on,
             exclude_campaign="week_ahead",
@@ -1073,6 +1136,23 @@ def plan_image(
         from .ingest import today_local
 
         on = day or today_local()
+        if meditation_uses_date_plates(on):
+            plate = meditation_plate_for_day(on)
+            if not plate:
+                return held_plan(
+                    "meditation_plate_missing",
+                    "No approved meditation plate is assigned to this Tuesday.",
+                )
+            return ImagePlan(
+                source="tuesday_meditation_plate",
+                url=str(plate["url"]).strip(),
+                recommendation=(
+                    f"Tuesday meditation — approved plate for {on.isoformat()} "
+                    f"({plate.get('id') or 'date plate'})."
+                ),
+                rule="tuesday_meditation_plate",
+                prebranded=bool(plate.get("prebranded", True)),
+            )
         camp = (settings().get("campaigns") or {}).get("tuesday_meditation") or {}
         pool = [str(u) for u in (camp.get("image_urls") or []) if u]
         if not pool:

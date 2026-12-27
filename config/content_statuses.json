@@ -1,0 +1,10 @@
+{
+  "notes": "Founder Dec 27 2026. Five distinct content statuses. Reaching one status never grants the next. See docs/CHECK-THIS-BEFORE-CREATING-LOCKING-OR-PUBLISHING.md.",
+  "statuses": [
+    {"order": 1, "id": "concept_approved", "label": "Concept approved", "meaning": "Permission to create", "may_publish": false},
+    {"order": 2, "id": "created", "label": "Created", "meaning": "Awaiting review", "may_publish": false},
+    {"order": 3, "id": "approved_and_locked", "label": "Approved and locked", "meaning": "Final creative asset", "may_publish": false},
+    {"order": 4, "id": "scheduled", "label": "Scheduled", "meaning": "Authorized to publish", "may_publish": true},
+    {"order": 5, "id": "published", "label": "Published", "meaning": "Confirmed live", "may_publish": false}
+  ]
+}

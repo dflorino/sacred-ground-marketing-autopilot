@@ -1,0 +1,76 @@
+# CHECK THIS BEFORE CREATING, LOCKING, OR PUBLISHING
+
+**Founder lock — December 27, 2026.**
+
+Read this before proposing, generating, locking, scheduling, or publishing any Sacred Ground content.
+
+Creating, approving, and publishing are separate decisions. Creative work can run weeks or months ahead without triggering publication or spending.
+
+## Five content statuses
+
+| # | Status | Meaning |
+|---|---|---|
+| 1 | Concept approved | Permission to create |
+| 2 | Created | Awaiting review |
+| 3 | Approved and locked | Final creative asset |
+| 4 | Scheduled | Authorized to publish |
+| 5 | Published | Confirmed live |
+
+Each status is its own decision. Reaching one status never grants the next. The machine-readable list is `config/content_statuses.json`.
+
+## Mandatory rules
+
+### 1. Concept approval before generation or spending
+
+Show the Founder the concept first. Do not generate artwork or video, and do not spend money, until she approves that concept. Paid work also needs its named budget approved. See [`CHECK-THIS-BEFORE-PREMIUM-PAID-PRODUCTION.md`](CHECK-THIS-BEFORE-PREMIUM-PAID-PRODUCTION.md).
+
+### 2. Creative approval before locking
+
+A created asset waits for review. Lock it only after the Founder approves that specific asset. An internal score is not approval.
+
+### 3. Publishing authorization is a separate decision
+
+A creative lock is not permission to publish. Nothing is scheduled until the Founder separately authorizes publication of that asset on that date.
+
+January 2 through January 31, 2027 mornings, including January 24 and January 30, stay unscheduled. This supersedes earlier scheduling directions. January 1 fireworks keep their earlier authorization. The hold is enforced by `marketing/publication_holds.py` from `config/publication_holds.json`. A held January morning is released only when its `config/morning_flyers.json` entry is Founder-approved and has `publishing_authorized: true`.
+
+Automatic AI flyer generation is off for every January 2027 morning. Manual creative work is unaffected.
+
+### 4. Miniature cinematic storytelling
+
+Cinematic mornings are little stories: a beginning, an unexpected discovery, a memorable payoff, and a satisfying loop. Beautiful objects, atmosphere, particles, and slow transformations are not enough on their own. The film should be worth watching by itself. Sacred Ground and the day's offerings are the signature at the end.
+
+### 5. Genuine seamless loops
+
+Design the ending with the beginning. The final frame reconnects with the opening frame, and typography leaves before the return. Review vertical and feed through three consecutive cycles. Full standard: [`CHECK-THIS-BEFORE-CINEMATIC-LOOP.md`](CHECK-THIS-BEFORE-CINEMATIC-LOOP.md).
+
+### 6. Clear, descriptive headlines
+
+The headline plainly names what the post is about. A stranger should understand it at a glance. No riddles.
+
+### 7. No unauthorized recycling of previously published imagery
+
+An image that has already been published is not published again unless the Founder approved that specific repeat. Intentional recurring campaign imagery is recorded as an explicit exception with a reason and a date range. Everything else is unintended repetition. If no unused approved image exists, hold the post.
+
+### 8. No automatic substitution of retired content
+
+When the content assigned to a slot is retired, that slot is held. Automation does not swap in another image and does not reuse the retired caption.
+
+### 9. Permanent exclusion of S1E12
+
+S1E12 is never published, restored, recreated, or synchronized. See `.cursor/rules/s1e12-never-publish.mdc` and `marketing/episode_exclusions.py`.
+
+## Locked cinematic loop review — December 27, 2026
+
+No locked asset was changed, regenerated, or unlocked. Lock records and file hashes are in `config/cinematic_campaigns/`. The MP4 files themselves stay on the Founder's Mac and are excluded from Git.
+
+| Date | Campaign | Loop |
+|---|---|---|
+| January 4 | THE INVISIBLE TOUCH | **Flagged.** Opening and ending do not match. |
+| January 5 | THE BODY. THE MYSTERY. | Closed. |
+| January 7 | REALITY HAS OTHER PLANS. | **Flagged.** Raw take. Opening and ending do not match. No campaign information and no feed version. |
+| January 8 | YOUR REFLECTION ALREADY KNOWS. | Closed. The return is the same take in reverse. |
+| January 24 | NOT EVERYTHING MADE OF STONE IS MEANT TO STAND STILL. | Seam closed. The crystal bloom at the start of the return flashes on in one frame. |
+| January 30 | THREE READINGS. ONE WINTER WINDOW. | Closed. The return is the same take in reverse. |
+
+January 8, 24, and 30 hold a still frame while the type is on screen, then play the take backward.

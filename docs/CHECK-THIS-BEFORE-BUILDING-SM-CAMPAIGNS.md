@@ -12,6 +12,10 @@ Before any paid image or video generation, also read [`CHECK-THIS-BEFORE-PREMIUM
 
 Before accepting cinematic shots or designing commercial sound, also read [`CHECK-THIS-BEFORE-JANUARY-6-CONTINUITY-AND-SOUND.md`](CHECK-THIS-BEFORE-JANUARY-6-CONTINUITY-AND-SOUND.md).
 
+Before creating, locking, scheduling, or publishing content, also read [`CHECK-THIS-BEFORE-CREATING-LOCKING-OR-PUBLISHING.md`](CHECK-THIS-BEFORE-CREATING-LOCKING-OR-PUBLISHING.md). A creative lock is not publishing authorization.
+
+Before designing, editing, or accepting a cinematic morning loop, also read [`CHECK-THIS-BEFORE-CINEMATIC-LOOP.md`](CHECK-THIS-BEFORE-CINEMATIC-LOOP.md). Playing a video repeatedly does not make it a cinematic loop. Design the ending when designing the beginning.
+
 The cinematic morning monthly ceiling is **$50**. The earlier $10 figure is retired. January 2027 is the first full evaluation month. Read [`CHECK-THIS-BEFORE-CINEMATIC-MORNING-MONTHLY-EXPECTATIONS.md`](CHECK-THIS-BEFORE-CINEMATIC-MORNING-MONTHLY-EXPECTATIONS.md) and [`JANUARY-2027-CINEMATIC-MORNING-SLATE.md`](JANUARY-2027-CINEMATIC-MORNING-SLATE.md).
 
 Grok Imagine Video 1.5 is not the exclusive cinematic morning model. Read [`CHECK-THIS-BEFORE-CINEMATIC-MODEL-SELECTION.md`](CHECK-THIS-BEFORE-CINEMATIC-MODEL-SELECTION.md) before choosing a video model.

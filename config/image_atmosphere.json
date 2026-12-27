@@ -1928,8 +1928,8 @@
         "updated_at": "2026-12-01T10:01:32-06:00"
       },
       "2026-12-06": {
-        "id": "hanukkah_eight_lights_2026-12-06",
-        "label": "Eight Lights",
+        "id": "hanukkah_eight_lights_2026-12-06_MISWIRED",
+        "label": "MISWIRED — was Third Night, plate said Eight Lights",
         "mode": "creative",
         "url": "https://shopsacredground.com/wp-content/uploads/sg-night-2026-12-06-hanukkah-eight-lights.jpg",
         "local": "assets/sg-night-2026-12-06-hanukkah-eight-lights.jpg",
@@ -1937,13 +1937,18 @@
         "prebranded": true,
         "pride_baked_in": true,
         "do_not_remake": true,
-        "founder_approved": true,
+        "do_not_republish": true,
+        "retired": true,
+        "wrong_hanukkah_night": true,
+        "correct_night_should_have_been": "Third Night of Hanukkah",
+        "founder_approved": false,
+        "founder_deleted_live": true,
         "founder_approved_at": "2026-12-01T10:01:32-06:00",
         "holiday": "hanukkah",
-        "caption_opener": "Eight lights.",
+        "caption_opener": "DO NOT USE — wrong night.",
         "source_scene": "assets/_look/december-2026/nights/n-dec6-hanukkah.jpg",
-        "note": "Founder Dec 1: unique Hanukkah night KEEP. Gold type on the photo, no beige banner. Storefront 21718. Date plate wins over Hanukkah pool.",
-        "updated_at": "2026-12-01T10:01:32-06:00"
+        "note": "HARD FAIL Dec 7 2026: Dec 6 was Third Night of Hanukkah (candles start Dec 4). This plate + opener said Eight Lights. Founder deleted the live posts. Do not republish. Eighth Night stays 2026-12-11 (portal plate). Date already passed — left marked retired so nothing re-picks it.",
+        "updated_at": "2026-12-07T09:55:00-06:00"
       },
       "2026-12-07": {
         "id": "hanukkah_fourth_night_2026-12-07",

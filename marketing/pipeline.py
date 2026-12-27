@@ -8,6 +8,7 @@ from .control import is_paused, phase, publish_allowed
 from .ingest import load_events, today_local, tzinfo
 from .models import DraftPackage, Event
 from .paths import settings
+from .publication_holds import slot_hold
 
 
 def _now_iso() -> str:
@@ -34,6 +35,25 @@ def _image_never_reuse_blocked(image) -> bool:
     rule = str(getattr(image, "rule", "") or "")
     url = getattr(image, "url", None)
     return rule == "reuse_blocked" or not url
+
+
+def _image_block_reason(image) -> str:
+    rule = str(getattr(image, "rule", "") or "")
+    if rule in ("morning_flyer_blocked", "required_plate_missing"):
+        return rule
+    if str(getattr(image, "source", "") or "") == "held" and rule:
+        return rule
+    return "image_never_reuse_blocked"
+
+
+def _hold_skip(hold: Dict[str, Any]) -> Dict[str, Any]:
+    return {
+        "campaign": hold["campaign"],
+        "reason": hold["reason"],
+        "hold": hold["id"],
+        "date": hold["day"],
+        "detail": hold["detail"],
+    }
 
 
 def _make_draft(
@@ -211,7 +231,10 @@ def generate_batch(source: str = "auto", as_of: Optional[datetime] = None) -> Di
         notes_base.append(f"morning_flyer_ensure_failed:{exc}")
 
     # --- Morning / "today" campaign ---
-    if today_cfg.get("enabled", True):
+    morning_hold = slot_hold("today", day) or slot_hold("today", flyer_day)
+    if today_cfg.get("enabled", True) and morning_hold:
+        skipped_drafts.append(_hold_skip(morning_hold))
+    elif today_cfg.get("enabled", True):
         store.retire_stale_morning_drafts(day_key=day.isoformat())
         morning_events = classify.cap_events(
             combined_morning,
@@ -267,7 +290,7 @@ def generate_batch(source: str = "auto", as_of: Optional[datetime] = None) -> Di
                 skipped_drafts.append(
                     {
                         "campaign": "today",
-                        "reason": "image_never_reuse_blocked",
+                        "reason": _image_block_reason(shared_img),
                         "detail": getattr(shared_img, "recommendation", "") or "",
                     }
                 )
@@ -506,7 +529,10 @@ def generate_batch(source: str = "auto", as_of: Optional[datetime] = None) -> Di
 
     # --- Week ahead (daily 7pm planner: next 2 days starting tomorrow) ---
     wa_cfg = (cfg.get("campaigns") or {}).get("week_ahead") or {}
-    if wa_cfg.get("enabled", True):
+    wa_hold = slot_hold("week_ahead", day)
+    if wa_cfg.get("enabled", True) and wa_hold:
+        skipped_drafts.append(_hold_skip(wa_hold))
+    elif wa_cfg.get("enabled", True):
         # Sat 7pm → Sun+Mon only. Never include the publish day's calendar
         # (morning through night / same-day evening). Morning campaign owns tonight.
         ahead_events, window_start, horizon = classify.week_ahead_lineup_events(
@@ -609,6 +635,8 @@ def generate_batch(source: str = "auto", as_of: Optional[datetime] = None) -> Di
                     "date": day.isoformat(),
                 }
             )
+        elif slot_hold("tuesday_meditation", day):
+            skipped_drafts.append(_hold_skip(slot_hold("tuesday_meditation", day)))
         else:
             day_with_med = classify.ensure_tuesday_community_meditation(
                 classify.events_on_day(events, day),
@@ -636,7 +664,7 @@ def generate_batch(source: str = "auto", as_of: Optional[datetime] = None) -> Di
                     )
                     img = None
                 sched = schedule.schedule_tuesday_meditation(day)
-                tm_platforms = list(tm_cfg.get("platforms") or platforms)
+                tm_platforms = campaign_platforms("tuesday_meditation")
                 tm_created = 0
                 if img is not None:
                     for platform in tm_platforms:
@@ -761,6 +789,7 @@ def generate_batch(source: str = "auto", as_of: Optional[datetime] = None) -> Di
                 {
                     "day": r.get("day"),
                     "action": r.get("action"),
+                    "reason": r.get("reason"),
                     "needs_upload": r.get("needs_upload"),
                 }
                 for r in ((flyer_ensure or {}).get("results") or [])

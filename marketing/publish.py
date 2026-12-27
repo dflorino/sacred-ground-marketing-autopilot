@@ -16,6 +16,42 @@ from .paths import accounts
 ZERNIO_API_BASE = os.environ.get("ZERNIO_API_BASE", "https://zernio.com/api/v1")
 
 
+def _draft_hold_reason(draft: Dict[str, Any]) -> Optional[str]:
+    """Re-check Founder holds and assigned plates at publish time."""
+    from datetime import date
+
+    from .publication_holds import slot_hold
+
+    campaign = str(draft.get("campaign") or "")
+    if campaign not in ("today", "morning", "week_ahead", "tuesday_meditation"):
+        return None
+    parts = str(draft.get("fingerprint") or "").split("|")
+    keys = [parts[1]] if len(parts) > 1 else []
+    if campaign in ("today", "morning"):
+        for note in draft.get("notes") or []:
+            if str(note).startswith("flyer_day:"):
+                keys.append(str(note).split(":", 1)[1].strip())
+    days = []
+    for key in keys:
+        try:
+            days.append(date.fromisoformat(key))
+        except ValueError:
+            continue
+    for day in days:
+        hold = slot_hold(campaign, day)
+        if hold:
+            return hold["reason"]
+    if campaign == "tuesday_meditation" and days:
+        from .images import meditation_plate_for_day, meditation_uses_date_plates
+
+        if meditation_uses_date_plates(days[0]):
+            plate = meditation_plate_for_day(days[0]) or {}
+            url = str((draft.get("image") or {}).get("url") or "").strip()
+            if url != str(plate.get("url") or "").strip():
+                return "stale_meditation_image"
+    return None
+
+
 def can_schedule(draft: Dict[str, Any]) -> tuple[bool, str]:
     if is_excluded_draft(draft):
         return False, EXCLUDED_REASON
@@ -35,6 +71,9 @@ def can_schedule(draft: Dict[str, Any]) -> tuple[bool, str]:
         return False, "awaiting_approval"
     if draft.get("status") in ("posted", "scheduled", "skipped", "rejected"):
         return False, f"status_{draft.get('status')}"
+    hold_reason = _draft_hold_reason(draft)
+    if hold_reason:
+        return False, hold_reason
     img = draft.get("image") or {}
     if not img.get("url"):
         return False, "missing_image_url"
@@ -344,6 +383,21 @@ def publish_campaign_drafts(*, campaign: str) -> Dict[str, Any]:
     from .paths import settings
 
     day_key = today_local().isoformat()
+    from .publication_holds import slot_hold
+
+    hold = slot_hold(campaign, today_local())
+    if hold:
+        return {
+            "ok": True,
+            "campaign": campaign,
+            "day": day_key,
+            "action": "skipped",
+            "reason": hold["reason"],
+            "hold": hold["id"],
+            "detail": hold["detail"],
+            "published_or_scheduled": 0,
+            "results": [],
+        }
     horizon = 2
     if campaign == "week_ahead":
         wa = (settings().get("campaigns") or {}).get("week_ahead") or {}

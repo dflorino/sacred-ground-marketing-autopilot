@@ -1,0 +1,98 @@
+{
+  "ok": true,
+  "built_at": "2026-12-26T18:42:36.323402-06:00",
+  "label": "FOUNDER REVIEW \u2014 LOOP CUT \u2014 NOT FOR PUBLISH",
+  "audio": "silent",
+  "paid_generation_usd": 0.0,
+  "source": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/december-2026/model-comparison/videos/cmp-c-x-ai-grok-imagine-video-1.5.mp4",
+  "source_media_id": 37175,
+  "preserved": {
+    "vertical": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan30-window/preserved/jan30-winter-window-preloop-vertical.mp4",
+    "feed": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan30-window/preserved/jan30-winter-window-preloop-feed.mp4"
+  },
+  "loop": {
+    "opening_frame": "Ordinary frosted window and neighborhood.",
+    "visual_transformation": "The miniature winter landscape comes alive.",
+    "creative_payoff": "The trees illuminate.",
+    "promotional_reveal": "THREE READINGS. ONE WINTER WINDOW. fades in after the illumination.",
+    "typography_exit": "The type fades out completely before the landscape returns.",
+    "return_mechanism": "Existing take played in reverse. The locked window crystallizes the illuminated landscape back into frost.",
+    "final_frame": "Original frosted window, matching the opening.",
+    "opening_final_relationship": "Same framing, lighting, window geometry, and exterior view."
+  },
+  "vertical": {
+    "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan30-window/jan30-winter-window-loop-vertical.mp4",
+    "frames": 473,
+    "raw_first_last_mae": 0.0,
+    "inspect": {
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 15.77,
+      "has_audio": false,
+      "instagram_feed_safe": false
+    }
+  },
+  "feed": {
+    "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan30-window/jan30-winter-window-loop-feed.mp4",
+    "frames": 473,
+    "raw_first_last_mae": 0.0,
+    "inspect": {
+      "width": 1080,
+      "height": 1350,
+      "duration_s": 15.77,
+      "has_audio": false,
+      "instagram_feed_safe": true
+    }
+  },
+  "thumbs": {
+    "loop-open": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan30-window/jan30-winter-window-loop-open.jpg",
+    "loop-frost": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan30-window/jan30-winter-window-loop-frost.jpg",
+    "loop-gold": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan30-window/jan30-winter-window-loop-gold.jpg",
+    "loop-type": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan30-window/jan30-winter-window-loop-type.jpg",
+    "loop-return": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan30-window/jan30-winter-window-loop-return.jpg",
+    "loop-final": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan30-window/jan30-winter-window-loop-final.jpg",
+    "loop-feed-open": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan30-window/jan30-winter-window-loop-feed-open.jpg",
+    "loop-feed-type": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan30-window/jan30-winter-window-loop-feed-type.jpg",
+    "loop-feed-final": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan30-window/jan30-winter-window-loop-feed-final.jpg"
+  },
+  "mobile": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan30-window/jan30-winter-window-loop-facts-mobile.jpg",
+  "qa": {
+    "vertical": {
+      "open_final_mae": 2.706,
+      "three_cycle": {
+        "concat": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan30-window/qa-loop-vertical/three-cycles.mp4",
+        "joins": {
+          "cycle_1": {
+            "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan30-window/qa-loop-vertical/join-1-before.jpg",
+            "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan30-window/qa-loop-vertical/join-1-after.jpg",
+            "mae": 2.706
+          },
+          "cycle_2": {
+            "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan30-window/qa-loop-vertical/join-2-before.jpg",
+            "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan30-window/qa-loop-vertical/join-2-after.jpg",
+            "mae": 2.706
+          }
+        }
+      }
+    },
+    "feed": {
+      "open_final_mae": 2.213,
+      "three_cycle": {
+        "concat": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan30-window/qa-loop-feed/three-cycles.mp4",
+        "joins": {
+          "cycle_1": {
+            "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan30-window/qa-loop-feed/join-1-before.jpg",
+            "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan30-window/qa-loop-feed/join-1-after.jpg",
+            "mae": 2.213
+          },
+          "cycle_2": {
+            "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan30-window/qa-loop-feed/join-2-before.jpg",
+            "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan30-window/qa-loop-feed/join-2-after.jpg",
+            "mae": 2.213
+          }
+        }
+      }
+    }
+  },
+  "note": "Separately versioned looping cut. Earlier January 30 review files were preserved. Not scheduled. Not published. Not Founder-approved."
+}

@@ -1,0 +1,64 @@
+{
+  "campaign_id": "2027-01-08",
+  "kind": "morning",
+  "status": "founder_locked",
+  "experimental": true,
+  "founder_keep": true,
+  "founder_keep_at": "2026-12-26T19:49:00-06:00",
+  "founder_lock": true,
+  "founder_lock_at": "2026-12-26T19:50:00-06:00",
+  "locked_cut": "loop",
+  "founder_approved": false,
+  "publish": false,
+  "schedule": false,
+  "headline": "YOUR REFLECTION ALREADY KNOWS.",
+  "loop_closed": true,
+  "loop_note": "Opening and ending match. The return is the same take in reverse. Type leaves before the return.",
+  "locked_files": {
+    "vertical": "assets/_look/january-2027/cinematic-jan8-mirror/jan8-reflection-loop-vertical.mp4",
+    "vertical_bytes": 7193495,
+    "vertical_sha256": "b1849309c80fb1915d29a8821aeae34c7af1e349f008e579a85c10a3cd209a45",
+    "feed": "assets/_look/january-2027/cinematic-jan8-mirror/jan8-reflection-loop-feed.mp4",
+    "feed_bytes": 4630703,
+    "feed_sha256": "c19532acbf9bd2a8051aed944ae866153c63143f2550760577c5510f1c59befb",
+    "duration_s": 15.77,
+    "vertical_size": "1080x1920",
+    "feed_size": "1080x1350"
+  },
+  "source_asset": "cmp-a-grok-1.5",
+  "source_media_id": 37163,
+  "paid_generation_usd": 0,
+  "audio": "silent",
+  "spend": {
+    "founder_spend_approved": false,
+    "further_generation_authorized": false,
+    "authorized_usd": 0,
+    "spent_usd_actual": 0,
+    "note": "Founder lock, December 26, 2026, 7:50 PM CT, on the looping cut. Not publish approval."
+  },
+  "live_facts": {
+    "lori": {
+      "tec": 36008,
+      "hours": "4-7",
+      "role": "Mediumship"
+    },
+    "lisa_maria": {
+      "tec": 28327,
+      "hours": "7-8:30",
+      "role": "Awaken Your Intuition"
+    }
+  },
+  "preproduction": {
+    "creative_concept": "YOUR REFLECTION ALREADY KNOWS. The woman stays still. Her reflection turns and lifts a hand.",
+    "storyboard": "Opening woman and reflection. Reflection turns. Hand lifts. Type fades in, stays readable, then exits. Reverse returns the reflection to the opening.",
+    "character_references": "One existing CMP-A woman and her matching reflection. Not Lori. Not Lisa Maria. Not the January 6 galaxy-eye woman.",
+    "visual_continuity": "One continuous existing take. Do not regenerate this woman while the footage remains usable.",
+    "motion_instructions": "Existing premium CMP-A take, then the same take in reverse for the return.",
+    "typography_treatment": "Independent Avenir Next gold type on the dark blouse. Equal weight for Lori and Lisa Maria. Website and phone with the card only. Circular sun bottom-left. No beige footer.",
+    "sound_direction": "Silent.",
+    "character_continuity": true,
+    "visual_integrity": true,
+    "accurate_business_information": true,
+    "professional_execution": true
+  }
+}

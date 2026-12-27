@@ -324,7 +324,8 @@ EVENTS = [
         "ref": "craft.jpg",
         "flyer": True,
         "crop_box": (0, 470, 1536, 1024),
-        "footer_when": "Crafting with Intention · Friday, January 15 · 7:00–8:30 PM",
+        "footer_when": "Crafting with Intentions · Friday, January 15 · 7:00–8:30 PM",
+        "version": "-v2",
         "link": "shopsacredground.com/karen-creations",
         "footer_h": 250,
     },
@@ -440,7 +441,7 @@ def plates() -> list[dict]:
         for campaign, tag in (("One week", "one-week"), ("Tomorrow", "tomorrow")):
             spec = dict(event)
             spec["campaign"] = campaign
-            spec["file"] = f"{n:02d}-{event['key']}-{tag}.jpg"
+            spec["file"] = f"{n:02d}-{event['key']}-{tag}{event.get('version', '')}.jpg"
             out.append(spec)
             n += 1
     return out

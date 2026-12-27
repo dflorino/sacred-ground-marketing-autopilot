@@ -1,0 +1,96 @@
+{
+  "ok": true,
+  "built_at": "2026-12-26T19:46:38.396708-06:00",
+  "label": "FOUNDER REVIEW \u2014 LOOP CUT \u2014 NOT FOR PUBLISH",
+  "audio": "silent",
+  "paid_generation_usd": 0.0,
+  "source": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/december-2026/model-comparison/videos/cmp-a-x-ai-grok-imagine-video-1.5.mp4",
+  "source_media_id": 37163,
+  "headline": "YOUR REFLECTION ALREADY KNOWS.",
+  "loop": {
+    "opening_frame": "A woman faces camera. Her reflection faces her.",
+    "visual_transformation": "The reflection turns and looks away while the woman stays still.",
+    "creative_payoff": "The reflection lifts a hand to her collar. The woman does not.",
+    "promotional_reveal": "YOUR REFLECTION ALREADY KNOWS. Lori and Lisa Maria hold equal type.",
+    "typography_exit": "The gold type fades out completely before the return.",
+    "return_mechanism": "The existing take plays in reverse. The reflection turns back and lowers her hand.",
+    "final_frame": "The opening woman and reflection, matching the first frame.",
+    "opening_final_relationship": "Same faces, framing, lighting, and scale."
+  },
+  "vertical": {
+    "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan8-mirror/jan8-reflection-loop-vertical.mp4",
+    "frames": 473,
+    "raw_first_last_mae": 0.0,
+    "inspect": {
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 15.77,
+      "has_audio": false,
+      "instagram_feed_safe": false
+    }
+  },
+  "feed": {
+    "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan8-mirror/jan8-reflection-loop-feed.mp4",
+    "frames": 473,
+    "raw_first_last_mae": 0.0,
+    "inspect": {
+      "width": 1080,
+      "height": 1350,
+      "duration_s": 15.77,
+      "has_audio": false,
+      "instagram_feed_safe": true
+    }
+  },
+  "thumbs": {
+    "loop-open": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan8-mirror/jan8-reflection-loop-open.jpg",
+    "loop-turn": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan8-mirror/jan8-reflection-loop-turn.jpg",
+    "loop-hand": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan8-mirror/jan8-reflection-loop-hand.jpg",
+    "loop-type": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan8-mirror/jan8-reflection-loop-type.jpg",
+    "loop-return": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan8-mirror/jan8-reflection-loop-return.jpg",
+    "loop-final": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan8-mirror/jan8-reflection-loop-final.jpg",
+    "loop-feed-open": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan8-mirror/jan8-reflection-loop-feed-open.jpg",
+    "loop-feed-hand": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan8-mirror/jan8-reflection-loop-feed-hand.jpg",
+    "loop-feed-type": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan8-mirror/jan8-reflection-loop-feed-type.jpg",
+    "loop-feed-final": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan8-mirror/jan8-reflection-loop-feed-final.jpg"
+  },
+  "mobile": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan8-mirror/jan8-reflection-loop-facts-mobile.jpg",
+  "qa": {
+    "vertical": {
+      "open_final_mae": 1.801,
+      "three_cycle": {
+        "concat": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan8-mirror/qa-loop-vertical/three-cycles.mp4",
+        "joins": {
+          "cycle_1": {
+            "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan8-mirror/qa-loop-vertical/join-1-before.jpg",
+            "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan8-mirror/qa-loop-vertical/join-1-after.jpg",
+            "mae": 1.801
+          },
+          "cycle_2": {
+            "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan8-mirror/qa-loop-vertical/join-2-before.jpg",
+            "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan8-mirror/qa-loop-vertical/join-2-after.jpg",
+            "mae": 1.801
+          }
+        }
+      }
+    },
+    "feed": {
+      "open_final_mae": 1.782,
+      "three_cycle": {
+        "concat": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan8-mirror/qa-loop-feed/three-cycles.mp4",
+        "joins": {
+          "cycle_1": {
+            "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan8-mirror/qa-loop-feed/join-1-before.jpg",
+            "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan8-mirror/qa-loop-feed/join-1-after.jpg",
+            "mae": 1.782
+          },
+          "cycle_2": {
+            "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan8-mirror/qa-loop-feed/join-2-before.jpg",
+            "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan8-mirror/qa-loop-feed/join-2-after.jpg",
+            "mae": 1.782
+          }
+        }
+      }
+    }
+  },
+  "note": "Local finish of existing premium CMP-A footage. Not scheduled. Not published. Not Founder-approved."
+}

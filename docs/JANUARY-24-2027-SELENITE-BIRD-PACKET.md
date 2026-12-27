@@ -1,6 +1,6 @@
 # January 24, 2027 — crystalline bird packet
 
-**Status:** Founder keep, December 26, 2026, 6:27 PM CT. Not scheduled. Not published. Publication still needs a separate yes.  
+**Status:** Founder lock, December 26, 2026, 7:38 PM CT, on the looping cut. Earlier keep was 6:27 PM CT. Not scheduled. Not published. Publication still needs a separate yes.  
 **Paid generation this cut:** $0. Existing premium footage only.  
 **Facts, live TEC December 26, 2026:**
 - Divine Insight with Janel, 1:00–5:00 PM America/Chicago. TEC 34883. `/book/janel/`
@@ -24,7 +24,14 @@ Janel’s afternoon and the workshop hold equal type.
 - New paid generation: **$0**
 - Do not regenerate this bird while this footage can carry the commercial
 
-## Review copies
+## Locked looping cut
+
+- `assets/_look/january-2027/cinematic-jan24-bird/jan24-crystalline-bird-loop-vertical.mp4`
+- `assets/_look/january-2027/cinematic-jan24-bird/jan24-crystalline-bird-loop-feed.mp4`
+
+Hashes are in `config/cinematic_campaigns/2027-01-24.json`.
+
+## Earlier review copies
 
 Local:
 - `assets/_look/january-2027/cinematic-jan24-bird/jan24-crystalline-bird-vertical.mp4`
@@ -38,4 +45,4 @@ Press Play. Nothing autoplays.
 
 ## Next
 
-Founder kept this cut. Do not remake it. Publication still needs a separate yes.
+Founder locked the looping cut. Do not remake it. Publication still needs a separate yes.

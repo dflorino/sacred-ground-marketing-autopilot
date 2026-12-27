@@ -604,6 +604,10 @@ def today_auto_publish_allowed(day: date) -> bool:
         camp = {}
     if not camp.get("auto_publish"):
         return False
+    from .publication_holds import publication_hold
+
+    if publication_hold("today", day):
+        return False
     if camp.get("auto_publish_only_scheduled_approved", True):
         entry = flyer_entry_for_day(day)
         if not flyer_day_is_scheduled(entry) or flyer_entry_is_held(entry):
@@ -2087,6 +2091,21 @@ def ensure_flyer_for_day(
     (opt-in via allow_ig_variant + url_instagram only).
     """
     existing = flyer_entry_for_day(day)
+    from .publication_holds import automatic_flyer_generation_disabled
+
+    disabled = automatic_flyer_generation_disabled(day)
+    if disabled:
+        result = _scheduled_skip_result(
+            day, existing or {}, reason="automatic_generation_disabled"
+        )
+        result["detail"] = str(disabled.get("detail") or "")
+        result["do_not_generate"] = True
+        result["do_not_spend"] = True
+        result["instruction"] = (
+            "Founder hold: do not invent, generate, upload, or pay for a flyer "
+            "for this day, even if config/morning_flyers.json has no row for it."
+        )
+        return result
     # Founder Sep 7 2026: trashed / held queue — never regenerate / burn credits.
     if existing and existing.get("do_not_remake"):
         return _scheduled_skip_result(day, existing, reason="already_scheduled")

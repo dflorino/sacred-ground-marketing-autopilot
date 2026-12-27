@@ -1,0 +1,66 @@
+{
+  "campaign_id": "2027-01-30",
+  "kind": "morning",
+  "status": "founder_locked",
+  "experimental": true,
+  "founder_keep": true,
+  "founder_lock": true,
+  "founder_lock_at": "2026-12-26T19:38:00-06:00",
+  "locked_cut": "loop",
+  "founder_approved": false,
+  "publish": false,
+  "schedule": false,
+  "headline": "THREE READINGS. ONE WINTER WINDOW.",
+  "loop_closed": true,
+  "loop_note": "Opening and ending match. The return is the same take in reverse. Type leaves before the return.",
+  "locked_files": {
+    "vertical": "assets/_look/january-2027/cinematic-jan30-window/jan30-winter-window-loop-vertical.mp4",
+    "vertical_bytes": 26102777,
+    "vertical_sha256": "c8df4cecd2f2191f7b06b7e499115a22ecb331684f00faac71289ebfc4a27aa1",
+    "feed": "assets/_look/january-2027/cinematic-jan30-window/jan30-winter-window-loop-feed.mp4",
+    "feed_bytes": 10815785,
+    "feed_sha256": "923147dab9f1dd3334ffbe662b47154f8d2ffbce07266e0bc41fc9a00cd90d53",
+    "duration_s": 15.77,
+    "vertical_size": "1080x1920",
+    "feed_size": "1080x1350"
+  },
+  "source_asset": "cmp-c-grok-1.5",
+  "source_media_id": 37175,
+  "paid_generation_usd": 0,
+  "audio": "silent",
+  "spend": {
+    "founder_spend_approved": false,
+    "further_generation_authorized": false,
+    "authorized_usd": 0,
+    "spent_usd_actual": 0,
+    "note": "Founder locked the looping winter-window cut on December 26, 2026, 7:38 PM CT. Not publish approval."
+  },
+  "live_facts": {
+    "adie": {
+      "tec": 31782,
+      "hours": "11-3"
+    },
+    "rose": {
+      "tec": 36455,
+      "hours": "11-3"
+    },
+    "robert": {
+      "tec": 32038,
+      "hours": "3-7:30",
+      "role": "Cards"
+    }
+  },
+  "preproduction": {
+    "creative_concept": "THREE READINGS. ONE WINTER WINDOW. The ordinary frosted neighborhood becomes a miniature winter landscape, then crystallizes back into the opening window.",
+    "storyboard": "Opening frosted window. Landscape comes alive. Trees illuminate. Type fades in, stays readable, then exits. Landscape crystallizes back into frost. Final frame matches the opening window, lighting, geometry, and exterior view.",
+    "character_references": "No person in this cut.",
+    "visual_continuity": "One continuous existing take. Window framing stays locked.",
+    "motion_instructions": "Existing premium CMP-C take, then the same take in reverse for the return.",
+    "typography_treatment": "Independent type in the middle of the frame. Equal names for Adie, Rose, and Robert. Robert is Cards. Website and phone with the promotional card only. Circular sun bottom-left.",
+    "sound_direction": "Silent.",
+    "character_continuity": true,
+    "visual_integrity": true,
+    "accurate_business_information": true,
+    "professional_execution": true
+  }
+}

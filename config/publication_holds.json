@@ -1,0 +1,31 @@
+{
+  "notes": "Founder Dec 27 2026. Holds enforced when drafts are planned and again when they are published. A creative lock is not publishing authorization.",
+  "updated_at": "2026-12-27T10:00:00-06:00",
+  "holds": [
+    {
+      "id": "night_2026_12_27_recycled_image",
+      "campaign": "week_ahead",
+      "from": "2026-12-27",
+      "through": "2026-12-27",
+      "reason": "founder_hold",
+      "detail": "Founder Dec 27 2026: do not publish tonight's recycled 8 PM image. No unused, previously approved night plate meets the current night standard, so the post is held."
+    },
+    {
+      "id": "january_2027_mornings",
+      "campaign": "today",
+      "from": "2027-01-02",
+      "through": "2027-01-31",
+      "reason": "publishing_authorization_required",
+      "release_flag": "publishing_authorized",
+      "detail": "Founder Dec 27 2026: January mornings are developed, reviewed, and locked before scheduling. Nothing from January 2 through January 31 publishes until that date has separate publishing authorization. January 1 fireworks stay as previously authorized."
+    }
+  ],
+  "automatic_flyer_generation_disabled": [
+    {
+      "id": "january_2027_mornings",
+      "from": "2027-01-01",
+      "through": "2027-01-31",
+      "detail": "Founder Dec 27 2026: no automatic AI flyer generation or spending for January mornings. Manual creative work is unaffected."
+    }
+  ]
+}

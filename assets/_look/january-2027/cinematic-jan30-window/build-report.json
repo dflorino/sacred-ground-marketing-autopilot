@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "built_at": "2026-12-26T18:36:26.896720-06:00",
+  "label": "FOUNDER REVIEW \u2014 NOT FOR PUBLISH",
+  "audio": "silent",
+  "paid_generation_usd": 0.0,
+  "source": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/december-2026/model-comparison/videos/cmp-c-x-ai-grok-imagine-video-1.5.mp4",
+  "source_media_id": 37175,
+  "headline": "THREE READINGS. ONE WINTER WINDOW.",
+  "vertical": {
+    "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan30-window/jan30-winter-window-vertical.mp4",
+    "frames": 289,
+    "inspect": {
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 9.63,
+      "has_audio": false,
+      "instagram_feed_safe": false
+    }
+  },
+  "feed": {
+    "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan30-window/jan30-winter-window-feed.mp4",
+    "frames": 289,
+    "inspect": {
+      "width": 1080,
+      "height": 1350,
+      "duration_s": 9.63,
+      "has_audio": false,
+      "instagram_feed_safe": true
+    }
+  },
+  "thumbs": {
+    "window-open": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan30-window/jan30-winter-window-window-open.jpg",
+    "window-frost": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan30-window/jan30-winter-window-window-frost.jpg",
+    "window-gold": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan30-window/jan30-winter-window-window-gold.jpg",
+    "window-headline": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan30-window/jan30-winter-window-window-headline.jpg",
+    "window-facts": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan30-window/jan30-winter-window-window-facts.jpg",
+    "window-feed-gold": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan30-window/jan30-winter-window-window-feed-gold.jpg",
+    "window-feed-facts": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan30-window/jan30-winter-window-window-feed-facts.jpg"
+  },
+  "mobile": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan30-window/jan30-winter-window-facts-mobile.jpg",
+  "note": "Existing premium CMP-C footage. Local type and logo only. Not scheduled. Not published. Not Founder-approved."
+}

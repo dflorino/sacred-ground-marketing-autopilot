@@ -8,6 +8,8 @@
 
 January 1 fireworks stay. January 2 and January 3 stay unless separately authorized. January 6 further generation stays closed.
 
+**Founder December 27, 2026:** do not schedule any January morning content, including January 2, 3, 24, and 30. This supersedes earlier scheduling directions. A creative lock is not publishing authorization. See [`CHECK-THIS-BEFORE-CREATING-LOCKING-OR-PUBLISHING.md`](CHECK-THIS-BEFORE-CREATING-LOCKING-OR-PUBLISHING.md).
+
 For each campaign below: creative concept, production method, estimated maximum cost.
 
 After a campaign and its budget are approved, production steps inside that scope proceed without a second authorization. Publication still needs Founder approval.

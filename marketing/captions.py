@@ -516,7 +516,7 @@ def caption_week_ahead(events: List[Event], platform: str, day: date) -> Dict:
     shop listings still follow when present.
     """
     from . import celestial as cel_mod
-    from .atmosphere import atmosphere_config
+    from .atmosphere import atmosphere_config, date_plate_is_retired
 
     cel = cel_mod.celestial_night_for(day)
     cel_opener = ""
@@ -526,7 +526,7 @@ def caption_week_ahead(events: List[Event], platform: str, day: date) -> Dict:
         day.isoformat()
     )
     plate_opener = ""
-    if isinstance(date_plate, dict):
+    if isinstance(date_plate, dict) and not date_plate_is_retired(date_plate):
         plate_opener = str(date_plate.get("caption_opener") or "").strip()
 
     if not events and not (plate_opener or cel_opener):
@@ -582,6 +582,7 @@ def caption_tuesday_meditation(platform: str, day: date) -> Dict:
     # Never name who leads — host roster is ops-only (Founder 2026-08-09).
     hook = format_tuesday_meditation_opener(raw_hook)
     body = hook + "\n\n" + meditation_event_block(day=day)
+    body = _with_house_invite(body, day, "tuesday_meditation", after_hook=hook)
     body += "\n\n" + _signoff(seed, platform)
     tags = _hashtags(platform)
     text = body + "\n\n" + " ".join(tags)

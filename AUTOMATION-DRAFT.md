@@ -11,6 +11,8 @@ Code schedule shipped in `87f5375`. Cursor Cloud Automations **cannot be listed 
 | **SG Reel-building Friday Spencer** | Weekly **Friday** America/Chicago | Scrub Spencer’s Friday YouTube video → file notes into `dflorino/sacredground-maintenance` `reel-building/` → write a short **Founder recap** at the top of `reel-building/STATUS.md` (6 bullets: title, link, keep, skip, reel-spine yes/no) so she can see it without opening the full scour | **MUST stay Active** — knowledge scrub only; **not** episode / S1E1 publish |
 | SG Daily Reels 10:30am | Daily 10:30 AM (scaffold) | none (not wired) | **Inactive** — do not activate |
 
+**Founder holds (December 27, 2026):** `config/publication_holds.json` holds the December 27 night post and the January 2–31 mornings, and turns off automatic flyer generation for January 2027. A publish command that returns `action: skipped` is a hold. Do not publish that slot another way.
+
 Secret on all live image jobs: **`ZERNIO_API_KEY`**. Repo: `dflorino/sacred-ground-marketing-autopilot` · branch `main`.
 
 ## INCIDENT — Mon Aug 17, 2026 ~9:35 AM CT (also Sun Aug 16 morning miss)
@@ -106,7 +108,7 @@ Hard rules:
 1. Timezone context is America/Chicago. Shop-local post time is 9:00 AM America/Chicago.
 2. Checkout this repo and run from the project root.
 3. Content promotes TODAY’s full day (all remaining events — not evening-only), then TOMORROW. Caption opener is today-first when today has events; tomorrow-only wording only if today is empty. Never open with “tonight” at 9am when daytime sessions exist.
-4. Ensure morning flyer(s) before drafts. Setting `invent_new_plate_only_when_unscheduled` is ON. **Invent a new plate ONLY if that Chicago day has no row in `config/morning_flyers.json`.** If you must invent: start from one surprising visual idea (Founder Sep 17 bar: birthday sun / orbit — `assets/sg-morning-flyer-2026-09-20-birthday-store.jpg`), not Magritte/Einstein chalkboard. If generate reports `scheduled_skip` / `already_scheduled` / `held`: use the queued URL, do not mlimg, do not `--force`. `awaiting_founder_review` / `do_not_publish` = do not publish. `do_not_remake` means do not remake the plate — still publish if it is Founder-approved and not held. Founder Sep 18 2026: Sep 19–28 morning plates are unlocked and **do go out** on their own 9am.
+4. Ensure morning flyer(s) before drafts. Setting `invent_new_plate_only_when_unscheduled` is ON. **Invent a new plate ONLY if that Chicago day has no row in `config/morning_flyers.json`.** If you must invent: start from one surprising visual idea (Founder Sep 17 bar: birthday sun / orbit — `assets/sg-morning-flyer-2026-09-20-birthday-store.jpg`), not Magritte/Einstein chalkboard. If generate reports `automatic_generation_disabled`: do not generate, upload, or `--force`. If `publish-today` returns `action: skipped`, stop. If generate reports `scheduled_skip` / `already_scheduled` / `held`: use the queued URL, do not mlimg, do not `--force`. `awaiting_founder_review` / `do_not_publish` = do not publish. `do_not_remake` means do not remake the plate — still publish if it is Founder-approved and not held. Founder Sep 18 2026: Sep 19–28 morning plates are unlocked and **do go out** on their own 9am.
    python3 -m marketing generate-morning-flyers --start-offset 0 --days 2 --source live-strict
    Prefer a weekly --days 7 prebuild so 9am is not inventing art cold. Prefer today’s date flyer when today has events. Never pass `--force` from this 9am job.
 4b. After flyers, print the next 7 days of afternoon theme readiness (Libra-class miss):
@@ -223,7 +225,7 @@ Hard rules:
    Uses ZERNIO_API_KEY from Cloud Agent secrets. Do not call publish-today.
 7. Platforms must be **Facebook + Instagram + TikTok + Threads** (same plate). Do not MCP-publish FB+IG only.
 8. Caption lists the next 2 days starting tomorrow only (Sat → Sun+Mon). Never include the publish day’s events. Image from night atmosphere pool (creative night skies + seasonal/holiday storefronts) — never morning specialty art.
-9. If there are no events in the next 2 days, report skip and do not invent events.
+9. If there are no events in the next 2 days, report skip and do not invent events. If `publish-week-ahead` returns `action: skipped`, the night is held. Stop.
 10. NEVER publish or republish Reels / video episodes from this image job unless Founder explicitly asks.
 11. Summarize: event count, platforms (FB+IG+TT+Threads), image URL, publish results.
 ```
@@ -247,7 +249,7 @@ Dedicated Free Community Meditation posts every Tuesday (Facebook + Instagram + 
 
 **Holiday skips (Chicago local date only):** Christmas Eve, Christmas Day, New Year’s Eve, New Year’s Day. All other Tuesdays must publish — no fail.
 
-Image: rotate meditation pool (Om, silhouette, metaphysical journey, sg-morning-meditation) with 7-day no-repeat.
+Image: the approved date plate in `config/tuesday_meditation_plates.json` (December 29, January 5, 12, and 19). A Tuesday without an assigned plate is held.
 
 ## Weekly commands (Cloud Agent)
 
@@ -276,7 +278,7 @@ Hard rules:
    python3 -m marketing publish-tuesday-meditation
    Uses ZERNIO_API_KEY from Cloud Agent secrets. Do not call publish-today or publish-week-ahead.
 9. Caption is the dedicated meditation post (anonymous block only — Founder 2026-08-09: never name who leads): Free Community Meditation / Tuesday night 7:00–8:00 PM (`session_display`) / All are welcome / No sign-up needed / Doors close at 7:05pm (`doors_close_display`). `meditation_hosts.json` is ops-only, not for captions. No door/light goodnight closer. No o'clock. Not the morning Today lineup. Do not regenerate or republish an already-published Tuesday (e.g. leave Aug 4 2026 as-is).
-10. Image from the meditation pool only (Om / silhouette / metaphysical journey / sg-morning-meditation).
+10. Image is the approved date plate in `config/tuesday_meditation_plates.json`. If `publish-tuesday-meditation` returns `action: skipped`, stop.
 11. NEVER publish or republish Reels / video episodes from this image job unless Founder explicitly asks.
 12. Platforms must be **Facebook + Instagram + TikTok + Threads** (same plate). Do not MCP-publish FB+IG only.
 13. Summarize: platforms (FB+IG+TT+Threads), image URL, scheduledFor (should be 4:00 PM America/Chicago unless already past), Zernio post IDs/links.

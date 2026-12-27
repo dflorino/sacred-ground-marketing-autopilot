@@ -16,6 +16,10 @@ Before accepting cinematic shots or designing commercial sound, also read [`CHEC
 
 Before choosing a cinematic morning video model, also read [`CHECK-THIS-BEFORE-CINEMATIC-MODEL-SELECTION.md`](CHECK-THIS-BEFORE-CINEMATIC-MODEL-SELECTION.md). Grok Imagine Video 1.5 is not the exclusive model.
 
+Before creating, locking, scheduling, or publishing content, also read [`CHECK-THIS-BEFORE-CREATING-LOCKING-OR-PUBLISHING.md`](CHECK-THIS-BEFORE-CREATING-LOCKING-OR-PUBLISHING.md). A creative lock is not publishing authorization.
+
+Before designing, editing, or accepting a cinematic morning loop, also read [`CHECK-THIS-BEFORE-CINEMATIC-LOOP.md`](CHECK-THIS-BEFORE-CINEMATIC-LOOP.md). Playing a video repeatedly does not make it a cinematic loop. Design the ending when designing the beginning.
+
 ---
 
 # SACRED GROUND

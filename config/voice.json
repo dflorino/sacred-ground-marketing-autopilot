@@ -36,6 +36,22 @@
       "campaigns": ["afternoon_spotlight", "week_ahead"],
       "night_block": "And Saturday, October 10 — Holistic Fair, 12–6pm. Come wander the shop and stay a while.\nBook any 12–2pm slot ahead of time and get $5 off.\nCall Now To Book 847-749-3922\nhttps://shopsacredground.com/",
       "first_comment": "Holistic Fair — Saturday, October 10 · 12–6pm\nBook any 12–2pm slot ahead of time and get $5 off.\nCall Now To Book 847-749-3922\nhttps://shopsacredground.com/"
+    },
+    {
+      "id": "holistic_fair_2026_12_12_morning",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "campaigns": ["today", "visit"],
+      "night_block": "And Saturday, December 12 — Holistic Fair, 12–5:30pm. Come explore, experience, and discover something new.\nCall Now To Book 847-749-3922\nhttps://shopsacredground.com/event/holiday-fair/",
+      "first_comment": "Holistic Fair — Saturday, December 12 · 12–5:30pm\nTarot · Cards · Shaman · Medium · Akashic · Reiki · Angel Cards · Aura Imaging · more\nCall Now To Book 847-749-3922\nhttps://shopsacredground.com/event/holiday-fair/"
+    },
+    {
+      "id": "holistic_fair_2026_12_12_afternoon_night",
+      "start": "2026-12-07",
+      "end": "2026-12-11",
+      "campaigns": ["afternoon_spotlight", "week_ahead", "tuesday_meditation"],
+      "night_block": "And Saturday, December 12 — Holistic Fair, 12–5:30pm. Come explore, experience, and discover something new.\nCall Now To Book 847-749-3922\nhttps://shopsacredground.com/event/holiday-fair/",
+      "first_comment": "Holistic Fair — Saturday, December 12 · 12–5:30pm\nTarot · Cards · Shaman · Medium · Akashic · Reiki · Angel Cards · Aura Imaging · more\nCall Now To Book 847-749-3922\nhttps://shopsacredground.com/event/holiday-fair/"
     }
   ],
   "tomorrow_openers": [
