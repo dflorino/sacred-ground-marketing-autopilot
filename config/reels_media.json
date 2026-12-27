@@ -1,7 +1,12 @@
 {
   "timezone": "America/Chicago",
   "note": "Founder-confirmed WordPress Media Library IDs for Cursor / ML Social video posts. Use these \u2014 never 26546 or lowercase s01e01-store-quest.mp4 for S1E1.",
-  "updated": "2026-11-28",
+  "updated": "2026-12-27",
+  "permanent_exclusions": {
+    "episodes": ["s1e12"],
+    "rule": "S1E12 is permanently excluded from publication, restoration, and automated synchronization. Any feed or sync must read marketing.episode_exclusions.publishable_episodes().",
+    "locked_at": "2026-12-27"
+  },
   "galactic_first_frame_engine": {
     "locked_at": "2026-11-08",
     "founder": "S1E17 Actual Martians is the engine. Mute the first frame. If a stranger cannot name the punch in one glance, do not roll TopView.",
@@ -356,6 +361,11 @@
       "note": "NEVER PUBLISH. Founder Dec 26 2026: S1E12 was withdrawn because Benz does not want to appear in Galactic Explorers. Do not restore, recreate, publish, redistribute, re-upload, or put this episode or its poster on Library Adventures, the Sacred Ground app, or any future episode feed. Keep S1E13 and later on their original numbers.",
       "never_post": true,
       "never_publish": true,
+      "never_restore": true,
+      "exclude_from_sync": true,
+      "exclude_from_feeds": true,
+      "exclusion_enforced_by": "marketing/episode_exclusions.py",
+      "poster_token": "1790087734",
       "deleted_from_library": true,
       "deleted_ids": [28556, 28515, 28552, 28541, 28406, 28402, 28362, 28378, 28399, 28400, 28401, 28532, 28533, 28534, 28535, 28536],
       "ml_social_ids_cancelled": {

@@ -114,6 +114,10 @@ def is_banned_social_image_url(url: Optional[str]) -> bool:
         return False
     if u in banned_social_image_urls():
         return True
+    from .episode_exclusions import is_excluded_file
+
+    if is_excluded_file(u):
+        return True
     low = u.lower()
     for marker in _HARD_BANNED_SOCIAL_SUBSTRINGS:
         if marker in low:

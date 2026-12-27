@@ -13,6 +13,8 @@ GitHub: `dflorino/sacredground-maintenance` → `docs/BUILDING-THE-LIBRARY.md`
 
 Cursor built this Library. Do not wait for Claude HTML. Keep the live items, links, search, filters, leave-site modal, metrics, and Adventures playback. Locked stylesheet: `data/composites/library-sandbox/library-beige.css`.
 
+Approved live state: checkpoint `checkpoint/library-adventures-approved-2026-12-27`, documented in `docs/LIBRARY-ADVENTURES-CHECKPOINT-2026-12-27.md`. Live plugin is **1.4.10**.
+
 ## Locked look
 
 - Beige cards `#f5edd9`, black type, hover `#efe4c8`

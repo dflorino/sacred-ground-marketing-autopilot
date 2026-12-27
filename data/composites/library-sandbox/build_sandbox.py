@@ -135,6 +135,19 @@ S1E12_ARTICLE = re.compile(
 )
 
 
+S1E12_TOKEN = re.compile(
+    r"(?<![a-z0-9])s0*1[\s._-]*e0*12(?![0-9])|1790087734|everybody[\s._-]*act[\s._-]*normal",
+    re.I,
+)
+
+
+def assert_no_s1e12(html: str, where: str) -> None:
+    """Fail closed if any S1E12 file or title reached a finished page."""
+    match = S1E12_TOKEN.search(html)
+    if match:
+        raise SystemExit(f"S1E12 is NEVER PUBLISH; found {match.group(0)!r} in {where}")
+
+
 def exclude_s1e12(html: str) -> str:
     """S1E12 is NEVER PUBLISH. Keep every other episode number unchanged."""
     html = S1E12_ARTICLE.sub("", html)
@@ -239,6 +252,9 @@ SHELF_RANGE = "S1E1 through S1E11, then S1E13 through S1E23"
 
 
 def adventure_card(item: dict) -> str:
+    if int(item["episode"]) == 12:
+        raise SystemExit("S1E12 is NEVER PUBLISH and cannot be added to Adventures")
+    assert_no_s1e12(" ".join(str(v) for v in item.values()), "Adventures card")
     poster = item["poster"]
     video = item["video"]
     return (
@@ -409,6 +425,7 @@ def build_one(src_name: str, dest_name: str) -> None:
     html = rewrite_links(html)
     html = absolutize_site_paths(html)
     html = inject(html)
+    assert_no_s1e12(html, dest_name)
     (ROOT / dest_name).write_text(html, encoding="utf-8")
     print(dest_name, len(html))
 

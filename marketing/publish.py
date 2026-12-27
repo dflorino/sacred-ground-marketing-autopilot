@@ -10,12 +10,15 @@ from typing import Any, Dict, List, Optional
 from zoneinfo import ZoneInfo
 
 from . import control, store
+from .episode_exclusions import EXCLUDED_REASON, is_excluded_draft
 from .paths import accounts
 
 ZERNIO_API_BASE = os.environ.get("ZERNIO_API_BASE", "https://zernio.com/api/v1")
 
 
 def can_schedule(draft: Dict[str, Any]) -> tuple[bool, str]:
+    if is_excluded_draft(draft):
+        return False, EXCLUDED_REASON
     if control.is_paused():
         return False, "autopilot_paused"
     if control.phase() < 2:
@@ -116,6 +119,8 @@ def _threads_caption(caption_text: str, *, hook: str = "") -> str:
 
 def schedule_payload(draft: Dict[str, Any]) -> Dict[str, Any]:
     """Build Zernio / ML Social create-post body."""
+    if is_excluded_draft(draft):
+        raise ValueError(EXCLUDED_REASON)
     platform = draft["platform"]
     acct = accounts().get(platform) or {}
     account_id = acct.get("accountId")
@@ -269,6 +274,14 @@ def _http_json(
 
 def create_zernio_post(payload: Dict[str, Any]) -> Dict[str, Any]:
     """POST /posts — strips local-only keys."""
+    if is_excluded_draft(
+        {
+            "media": payload.get("mediaItems"),
+            "caption": payload.get("content"),
+            "fingerprint": payload.get("fingerprint"),
+        }
+    ):
+        raise ValueError(EXCLUDED_REASON)
     body = {
         k: v
         for k, v in payload.items()

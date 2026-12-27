@@ -59,6 +59,7 @@ Observatory **22806** stays shortcode-only. Do not paste Library HTML there.
 | Copy | Version | Where |
 |---|---|---|
 | Live | **1.4.10** | `wp-content/plugins/sacred-ground-library/` |
+| Approved live copy | **1.4.10** | maintenance `library/checkpoint-2026-12-27/sacred-ground-library-1.4.10/` |
 | Maintenance GitHub | **1.4.11** | `plugins/sacred-ground-library/` — adds reel type. Live Adventures page is still hardcoded HTML. |
 | Local product folder | **1.4.6** | `~/Projects/sacred-ground-library` — stale. No GitHub remote. Do not treat it as the record. |
 
@@ -72,7 +73,7 @@ CPT `sg_library_item`. Sacred Sounds artists, albums, playlists stay in that sib
 
 Live books, movies, articles, and podcasts render through `[sg_library type="..."]`. Cover art comes from each item's `_sg_lib_image`.
 
-## Look she is reviewing
+## Approved look
 
 Sandbox first. She reviews in Chrome at 100%.
 
@@ -95,7 +96,7 @@ Landing welcome copy sits on beige cards with black type.
 
 Guides sit on one beige card with black type and underlined links.
 
-Adventures episode cards are beige with black type. Videos keep controls. No autoplay.
+Adventures episode cards are beige with black type. Episode labels are black bars with beige text. Videos keep controls. No autoplay.
 
 Music landing hero file `6f2feffe-f733-4b4f-b8ea-1886f584a7e9.png` loads from `https://shopsacredground.com/wp-content/uploads/`. The URL is set in `includes/class-sg-sacred-sounds.php`.
 
@@ -156,3 +157,11 @@ Founder go at 11:15 PM CT. The beige Library and the later Adventures episodes a
 - Guide `h2` headings carry inline `color:#111111 !important` because the theme's Additional CSS paints `.entry-content h2` gold.
 - December 27, 2026: the Music hero in `includes/class-sg-sacred-sounds.php` was moved from the old Cloudways staging URL to the live upload.
 - Before and after copies: maintenance `library/live-2026-12-26/`.
+
+## Approved checkpoint — December 27, 2026
+
+The Founder approved this live state. Checkpoint tag: `checkpoint/library-adventures-approved-2026-12-27`.
+
+Full record of plugin **1.4.10**, the beige design, the 66 covers, and the 22 Adventures episodes: `docs/LIBRARY-ADVENTURES-CHECKPOINT-2026-12-27.md`.
+
+S1E12 is permanently excluded from publication, restoration, and automated synchronization. Do not weaken the guards in `build_sandbox.py`, marketing `marketing/episode_exclusions.py`, or maintenance `plugins/sacred-ground-library/includes/class-sg-library-reels.php`.

@@ -14,6 +14,14 @@ S1E12 **Everybody Act Normal** was intentionally withdrawn because Benz does not
 - Use plate **28515**, media **28556**, `s01e12-gen106-kobi-try.mp4`, or poster `1790087734`
 - Renumber S1E13 or any later episode to fill the gap
 
+## Permanent exclusion (Founder Dec 27, 2026)
+
+S1E12 is permanently excluded from publication, restoration, and future automated synchronization.
+
+- Do not restore S1E12 from a backup, page revision, host dump, or older rollback entry.
+- Any episode feed, sync, or seed must skip S1E12. Use marketing-autopilot `marketing/episode_exclusions.py` → `publishable_episodes()`.
+- Do not remove or weaken the exclusion guards in `marketing/episode_exclusions.py`, `marketing/publish.py`, `marketing/images.py`, `build_sandbox.py`, or `class-sg-library-reels.php`.
+
 ## Keep
 
 - Private original files stay private. Do not serve them from a public sandbox or live uploads folder.
