@@ -126,5 +126,33 @@
   "scheduling_hold": {
     "at": "2026-12-27T13:56:00-06:00",
     "reason": "Locked raw take has no campaign information, no branding, and no feed version. Not scheduled."
+  },
+  "review_film": {
+    "status": "awaiting_review",
+    "headline": "TODAY AT SACRED GROUND",
+    "watch_page": "assets/_look/january-2027/SEE-THESE/cinematic-jan7-reality-other-plans/WATCH.html",
+    "outputs": {
+      "vertical": {
+        "path": "assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan7-reality-review-vertical.mp4",
+        "sha256": "55e9b719caa120b5d2e5110944e89943493191fa6b9c435c2d4c8eddace7592e",
+        "width": 1080,
+        "height": 1920,
+        "duration_s": 10.38,
+        "has_audio": false,
+        "instagram_feed_safe": false
+      },
+      "feed": {
+        "path": "assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan7-reality-review-feed.mp4",
+        "sha256": "53e41338dfae8e09166344977850be52913a1d26fa371d17c11baf9ec348e5e6",
+        "width": 1080,
+        "height": 1350,
+        "duration_s": 10.38,
+        "has_audio": false,
+        "instagram_feed_safe": true
+      }
+    },
+    "additional_cost_usd": 0,
+    "audio": "silent",
+    "note": "Founder December 27, 2026, 2:21 PM CT asked to view January 7 with campaign information before scheduling. The locked raw take is unchanged."
   }
 }

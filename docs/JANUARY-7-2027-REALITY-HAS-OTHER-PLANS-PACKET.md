@@ -34,3 +34,7 @@ Do not remake this cut. Do not generate again. Do not add campaign information u
 ## Next
 
 Founder locked the raw take. Publication still needs a separate yes. January 6 stays with the Founder.
+
+## Review film — December 27, 2026, 2:21 PM CT
+
+The Founder asked to view a finished January 7 before scheduling it. This local cut uses the locked raw take. The eruption plays at original speed, then the rest slows gently while TODAY AT SACRED GROUND and the four offerings appear at the bottom. Vertical and feed versions. Nothing more was spent. The raw take is unchanged. Watch page: `assets/_look/january-2027/SEE-THESE/cinematic-jan7-reality-other-plans/WATCH.html`.
