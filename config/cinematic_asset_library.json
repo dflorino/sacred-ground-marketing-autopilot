@@ -983,8 +983,10 @@
       "visual_mechanism": "independent-reflection",
       "file_exists": true,
       "comparison_note": "usable_library",
-      "notes": "CMP-A comparison take. Silent. Not for publish. Preserve.",
-      "reuse_requires_search_before_paid_generation": true
+      "notes": "CMP-A comparison take. Silent. Not for publish. Preserve. WordPress review copy only. Not scheduled. Not published.",
+      "reuse_requires_search_before_paid_generation": true,
+      "review_url": "https://shopsacredground.com/wp-content/uploads/cmp-review-2026-12-a-grok-imagine-1.5.mp4",
+      "wp_media_id": 37163
     },
     {
       "asset_id": "cmp-a-grok-1.5-lite",
@@ -1002,8 +1004,10 @@
       "visual_mechanism": "independent-reflection",
       "file_exists": true,
       "comparison_note": "creative_fail_prompt",
-      "notes": "CMP-A comparison take. Silent. Not for publish. Preserve.",
-      "reuse_requires_search_before_paid_generation": true
+      "notes": "CMP-A comparison take. Silent. Not for publish. Preserve. WordPress review copy only. Not scheduled. Not published.",
+      "reuse_requires_search_before_paid_generation": true,
+      "review_url": "https://shopsacredground.com/wp-content/uploads/cmp-review-2026-12-a-grok-imagine-1.5-lite.mp4",
+      "wp_media_id": 37165
     },
     {
       "asset_id": "cmp-a-veo-lite",
@@ -1021,8 +1025,10 @@
       "visual_mechanism": "independent-reflection",
       "file_exists": true,
       "comparison_note": "creative_fail_continuity",
-      "notes": "CMP-A comparison take. Silent. Not for publish. Preserve.",
-      "reuse_requires_search_before_paid_generation": true
+      "notes": "CMP-A comparison take. Silent. Not for publish. Preserve. WordPress review copy only. Not scheduled. Not published.",
+      "reuse_requires_search_before_paid_generation": true,
+      "review_url": "https://shopsacredground.com/wp-content/uploads/cmp-review-2026-12-a-veo-3.1-lite.mp4",
+      "wp_media_id": 37173
     },
     {
       "asset_id": "cmp-b-grok-1.5",
@@ -1040,8 +1046,10 @@
       "visual_mechanism": "crystal-bird",
       "file_exists": true,
       "comparison_note": "usable_library",
-      "notes": "CMP-B comparison take. Silent. Not for publish. Preserve.",
-      "reuse_requires_search_before_paid_generation": true
+      "notes": "CMP-B comparison take. Silent. Not for publish. Preserve. WordPress review copy only. Not scheduled. Not published.",
+      "reuse_requires_search_before_paid_generation": true,
+      "review_url": "https://shopsacredground.com/wp-content/uploads/cmp-review-2026-12-b-grok-imagine-1.5.mp4",
+      "wp_media_id": 37169
     },
     {
       "asset_id": "cmp-b-grok-1.5-lite",
@@ -1059,8 +1067,10 @@
       "visual_mechanism": "crystal-bird",
       "file_exists": true,
       "comparison_note": "usable_partial",
-      "notes": "CMP-B comparison take. Silent. Not for publish. Preserve.",
-      "reuse_requires_search_before_paid_generation": true
+      "notes": "CMP-B comparison take. Silent. Not for publish. Preserve. WordPress review copy only. Not scheduled. Not published.",
+      "reuse_requires_search_before_paid_generation": true,
+      "review_url": "https://shopsacredground.com/wp-content/uploads/cmp-review-2026-12-b-grok-imagine-1.5-lite.mp4",
+      "wp_media_id": 37167
     },
     {
       "asset_id": "cmp-b-veo-lite",
@@ -1078,8 +1088,10 @@
       "visual_mechanism": "crystal-bird",
       "file_exists": true,
       "comparison_note": "creative_fail_form",
-      "notes": "CMP-B comparison take. Silent. Not for publish. Preserve.",
-      "reuse_requires_search_before_paid_generation": true
+      "notes": "CMP-B comparison take. Silent. Not for publish. Preserve. WordPress review copy only. Not scheduled. Not published.",
+      "reuse_requires_search_before_paid_generation": true,
+      "review_url": "https://shopsacredground.com/wp-content/uploads/cmp-review-2026-12-b-veo-3.1-lite.mp4",
+      "wp_media_id": 37174
     },
     {
       "asset_id": "cmp-c-grok-1.5",
@@ -1097,8 +1109,10 @@
       "visual_mechanism": "frost-landscape",
       "file_exists": true,
       "comparison_note": "usable_library",
-      "notes": "CMP-C comparison take. Silent. Not for publish. Preserve.",
-      "reuse_requires_search_before_paid_generation": true
+      "notes": "CMP-C comparison take. Silent. Not for publish. Preserve. WordPress review copy only. Not scheduled. Not published.",
+      "reuse_requires_search_before_paid_generation": true,
+      "review_url": "https://shopsacredground.com/wp-content/uploads/cmp-review-2026-12-c-grok-imagine-1.5.mp4",
+      "wp_media_id": 37175
     },
     {
       "asset_id": "cmp-c-grok-1.5-lite",
@@ -1116,8 +1130,10 @@
       "visual_mechanism": "frost-landscape",
       "file_exists": true,
       "comparison_note": "usable_partial",
-      "notes": "CMP-C comparison take. Silent. Not for publish. Preserve.",
-      "reuse_requires_search_before_paid_generation": true
+      "notes": "CMP-C comparison take. Silent. Not for publish. Preserve. WordPress review copy only. Not scheduled. Not published.",
+      "reuse_requires_search_before_paid_generation": true,
+      "review_url": "https://shopsacredground.com/wp-content/uploads/cmp-review-2026-12-c-grok-imagine-1.5-lite.mp4",
+      "wp_media_id": 37171
     },
     {
       "asset_id": "cmp-c-veo-lite",
@@ -1135,8 +1151,10 @@
       "visual_mechanism": "frost-landscape",
       "file_exists": true,
       "comparison_note": "usable_partial",
-      "notes": "CMP-C comparison take. Silent. Not for publish. Preserve.",
-      "reuse_requires_search_before_paid_generation": true
+      "notes": "CMP-C comparison take. Silent. Not for publish. Preserve. WordPress review copy only. Not scheduled. Not published.",
+      "reuse_requires_search_before_paid_generation": true,
+      "review_url": "https://shopsacredground.com/wp-content/uploads/cmp-review-2026-12-c-veo-3.1-lite.mp4",
+      "wp_media_id": 37177
     }
   ]
 }

@@ -53,14 +53,17 @@ Results: [`CINEMATIC-MODEL-COMPARISON-RESULTS.md`](CINEMATIC-MODEL-COMPARISON-RE
 
 ## Proposed monthly allocation, not locked
 
-- 15 premium Grok Imagine campaigns
-- 10 Grok Imagine Lite campaigns
-- 5 Veo 3.1 Lite campaigns
-- Planning stills
-- Local editing and visual effects
-- A substantial financial reserve for revisions
+Earlier 15 / 10 / 5 proposal is superseded as the operating lean. Founder December 26, 2026, 6:08 PM CT is leaning toward Premium Grok Imagine 1.5 as the primary cinematic production model. Grok Lite and Veo Lite stay available only where they can demonstrate comparable quality. Do not force cheaper models into the daily schedule to hit a cost mix.
 
-Adjust this distribution based on actual comparative testing.
+Proposed January allocation, not locked, pending her review of the comparative footage:
+
+- 25 premium Grok generations: about $37.75
+- 31 planning stills: about $2.48
+- Six creatively sophisticated locally animated or recomposed mornings
+- Estimated base: $40.23
+- Revision allowance: $9.77
+
+Evaluate actual cost per acceptable cinematic asset. A failed cheap generation is not more economical than a successful premium generation. Every January morning still requires genuine cinematic motion.
 
 Account for the actual number of days in each calendar month. January 2027 has 31 days. February 2027 has 28.
 
@@ -79,7 +82,7 @@ A list price is not a production allocation.
 ## Still closed
 
 - Paid retries of the comparison, until separately approved
-- Permanent 15 / 10 / 5 allocation
+- Permanent production model allocation, until the Founder reviews the comparative footage
 - Billable generation for a named morning, until that campaign and budget are approved
 - Publication without Founder approval
 - January 6 further generation

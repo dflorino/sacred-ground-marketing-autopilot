@@ -120,21 +120,23 @@ Before any paid request:
 5. Confirm remaining monthly funds after pending jobs.
 6. Stop if Founder spend is not named for that campaign.
 
-## Proposed model mix, pending comparison
+## Proposed model mix, pending Founder review of the footage
 
-Founder December 26, 2026, 4:41 PM CT: do not establish Grok Imagine Video 1.5 as the exclusive cinematic morning model. The machine must be model-aware and quality-aware. Permanent allocations wait for a controlled comparison of premium Grok Imagine, Grok Imagine Lite, and Veo 3.1 Lite. Read [`CHECK-THIS-BEFORE-CINEMATIC-MODEL-SELECTION.md`](CHECK-THIS-BEFORE-CINEMATIC-MODEL-SELECTION.md).
+Founder December 26, 2026, 4:41 PM CT: do not establish Grok Imagine Video 1.5 as the exclusive cinematic morning model. The machine must be model-aware and quality-aware. Permanent allocations wait for her review of the comparative footage. Read [`CHECK-THIS-BEFORE-CINEMATIC-MODEL-SELECTION.md`](CHECK-THIS-BEFORE-CINEMATIC-MODEL-SELECTION.md).
 
-Proposed, not locked:
+Founder December 26, 2026, 6:08 PM CT lean, not locked: Premium Grok Imagine 1.5 as the primary cinematic production model. Grok Lite and Veo Lite remain available only where they demonstrate comparable quality. Do not force cheaper models into the daily schedule to hit a predetermined cost allocation. Judge cost per acceptable cinematic asset.
 
-| Lane | Campaigns | Planning unit, 6s + still | Planning cost |
-|---|---|---|---|
-| Premium Grok Imagine 1.5 | 15 | $1.51 + $0.09 | $24.00 |
-| Grok Imagine 1.5 Lite | 10 | $0.85 + $0.09 | $9.40 |
-| Veo 3.1 Lite | 5 | $0.30 + $0.09 | $1.95 |
-| Subtotal | 30 | stills included | $35.35 |
-| Revision reserve | — | rejected takes, extra stills, comparison spill | $14.65 |
+Proposed January allocation, not a rigid schedule:
 
-This 30-campaign proposal leaves $14.65 under the $50 ceiling. January 2027 has 31 days. The extra day is assigned after the comparison: local finish, or the cheapest model that cleared that concept. February 2027 has 28 days. The ceiling does not rise or fall with the day count. The mix does.
+| Lane | Count | Planning cost |
+|---|---|---|
+| Premium Grok Imagine 1.5 generations | 25 | $37.75 |
+| Planning stills | 31 | $2.48 |
+| Locally animated or recomposed mornings | 6 | $0 paid video |
+| Estimated base | — | $40.23 |
+| Revision allowance | — | $9.77 |
+
+January 2027 has 31 days. 25 paid mornings plus 6 local mornings covers the month. Every morning still requires genuine cinematic motion. February 2027 has 28 days. The $50 ceiling does not rise or fall with the day count.
 
 The comparison itself is a named spend. Founder December 26, 2026, 4:46 PM CT approved the initial matrix at **$8.25**, including three planning stills. Actual comparison spend is **$8.22**. The retry allowance is not approved. Results: [`CINEMATIC-MODEL-COMPARISON-RESULTS.md`](CINEMATIC-MODEL-COMPARISON-RESULTS.md).
 

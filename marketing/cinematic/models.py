@@ -56,19 +56,25 @@ def six_second_planning_cost(model_key: str) -> float:
 def proposed_allocation_cost(allocation: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
     cfg = load_models()
     alloc = allocation or cfg.get("proposed_monthly_allocation") or {}
-    still = 0.09
+    still_unit = 0.08
     premium_n = int(alloc.get("premium_grok_imagine_campaigns") or 0)
     lite_n = int(alloc.get("grok_imagine_lite_campaigns") or 0)
     veo_n = int(alloc.get("veo_3_1_lite_campaigns") or 0)
-    premium = round(premium_n * (six_second_planning_cost("grok_imagine_1_5") + still), 2)
-    lite = round(lite_n * (six_second_planning_cost("grok_imagine_1_5_lite") + still), 2)
-    veo = round(veo_n * (six_second_planning_cost("veo_3_1_lite") + still), 2)
-    subtotal = round(premium + lite + veo, 2)
+    still_n = alloc.get("planning_stills")
+    if still_n is True:
+        still_n = premium_n + lite_n + veo_n
+    still_n = int(still_n or 0)
+    premium = round(premium_n * six_second_planning_cost("grok_imagine_1_5"), 2)
+    lite = round(lite_n * six_second_planning_cost("grok_imagine_1_5_lite"), 2)
+    veo = round(veo_n * six_second_planning_cost("veo_3_1_lite"), 2)
+    stills = round(still_n * still_unit, 2)
+    subtotal = round(premium + lite + veo + stills, 2)
     reserve = round(50.0 - subtotal, 2)
     return {
         "premium_usd": premium,
         "lite_usd": lite,
         "veo_lite_usd": veo,
+        "stills_usd": stills,
         "stills_included": True,
         "subtotal_usd": subtotal,
         "revision_reserve_usd": reserve,

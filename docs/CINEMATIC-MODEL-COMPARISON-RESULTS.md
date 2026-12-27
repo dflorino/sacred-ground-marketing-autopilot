@@ -6,7 +6,19 @@
 **Actual spend:** $8.22  
 **Retries:** none. Retry allowance remains unapproved.
 
-Review page: `assets/_look/december-2026/model-comparison/REVIEW.html`
+Review copies are experimental and unpublished. Press Play. These URLs are not approval.
+
+| Take | Media | Review URL |
+|---|---|---|
+| CMP-A Grok Imagine 1.5 | 37163 | https://shopsacredground.com/wp-content/uploads/cmp-review-2026-12-a-grok-imagine-1.5.mp4 |
+| CMP-A Grok Imagine 1.5 Lite | 37165 | https://shopsacredground.com/wp-content/uploads/cmp-review-2026-12-a-grok-imagine-1.5-lite.mp4 |
+| CMP-A Veo 3.1 Lite | 37173 | https://shopsacredground.com/wp-content/uploads/cmp-review-2026-12-a-veo-3.1-lite.mp4 |
+| CMP-B Grok Imagine 1.5 | 37169 | https://shopsacredground.com/wp-content/uploads/cmp-review-2026-12-b-grok-imagine-1.5.mp4 |
+| CMP-B Grok Imagine 1.5 Lite | 37167 | https://shopsacredground.com/wp-content/uploads/cmp-review-2026-12-b-grok-imagine-1.5-lite.mp4 |
+| CMP-B Veo 3.1 Lite | 37174 | https://shopsacredground.com/wp-content/uploads/cmp-review-2026-12-b-veo-3.1-lite.mp4 |
+| CMP-C Grok Imagine 1.5 | 37175 | https://shopsacredground.com/wp-content/uploads/cmp-review-2026-12-c-grok-imagine-1.5.mp4 |
+| CMP-C Grok Imagine 1.5 Lite | 37171 | https://shopsacredground.com/wp-content/uploads/cmp-review-2026-12-c-grok-imagine-1.5-lite.mp4 |
+| CMP-C Veo 3.1 Lite | 37177 | https://shopsacredground.com/wp-content/uploads/cmp-review-2026-12-c-veo-3.1-lite.mp4 |
 
 ## Actual costs
 
@@ -66,6 +78,29 @@ Grok Lite can attempt object transformation and frost imagery at $0.85, and it m
 
 Veo Lite delivered native 1080×1920 at $0.30 and did not clear these three briefs. The 30-cent price did not produce the extraordinary crystal bird or the living frost landscape.
 
-Permanent 15 / 10 / 5 allocation stays unlocked until the Founder judges the moving pictures.
+Permanent allocation stays unlocked until the Founder judges the moving pictures.
+
+Judge cost per acceptable cinematic asset, not advertised cost per generation. A failed $0.30 take that cannot be used is more expensive than a successful $1.51 take.
+
+Preliminary, pending Founder watch of the moving pictures:
+
+- Premium Grok: 3 takes, 3 preliminarily usable. About **$1.51** per acceptable video.
+- Grok Lite: $2.55 spent. CMP-A failed. CMP-B and CMP-C are partial. If none of those three is acceptable, there is no usable asset from that $2.55.
+- Veo Lite: $0.90 spent. None of the three preliminarily cleared the brief.
 
 No retry is recommended until she watches the nine takes. A failed take is already information.
+
+## Founder lean, December 26, 2026, 6:08 PM CT
+
+She is leaning toward Premium Grok Imagine 1.5 as the primary cinematic production model, with Grok Lite and Veo Lite available only where they can demonstrate comparable quality. Do not force cheaper models into the daily schedule to hit a predetermined cost allocation.
+
+Proposed January allocation, not locked:
+
+- 25 premium Grok generations: about $37.75
+- 31 planning stills: about $2.48
+- Six creatively sophisticated locally animated or recomposed mornings
+- Estimated base: $40.23
+- Revision allowance: $9.77
+- Ceiling remains $50
+
+Every January morning still requires genuine cinematic motion.

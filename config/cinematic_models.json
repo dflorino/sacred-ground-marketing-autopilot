@@ -65,13 +65,19 @@
     }
   },
   "proposed_monthly_allocation": {
-    "status": "proposal_pending_comparison",
-    "premium_grok_imagine_campaigns": 15,
-    "grok_imagine_lite_campaigns": 10,
-    "veo_3_1_lite_campaigns": 5,
-    "planning_stills": true,
+    "status": "proposal_pending_founder_review_of_footage",
+    "premium_grok_imagine_campaigns": 25,
+    "grok_imagine_lite_campaigns": 0,
+    "veo_3_1_lite_campaigns": 0,
+    "planning_stills": 31,
+    "local_or_recomposed_mornings": 6,
+    "estimated_base_usd": 40.23,
+    "revision_allowance_usd": 9.77,
+    "lite_models_available_when_comparable_quality": true,
+    "do_not_force_cheaper_models_for_cost_mix": true,
+    "cost_metric": "cost_per_acceptable_cinematic_asset",
     "local_editing_and_vfx": true,
-    "revision_reserve": true,
-    "account_for_actual_month_days": true
+    "account_for_actual_month_days": true,
+    "locked": false
   }
 }
