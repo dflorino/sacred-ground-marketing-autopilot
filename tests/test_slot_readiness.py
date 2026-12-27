@@ -56,3 +56,38 @@ class SlotReadinessTests(unittest.TestCase):
             main(["check-slot-readiness", "--start", "2026-09-23", "--days", "1"]),
             0,
         )
+
+
+class JanuaryFlyerRotationTests(unittest.TestCase):
+    """Dec 26 2026: the old 5pm flyers posted because the new set was never pushed."""
+
+    def test_january_rotation_uses_only_the_larger_type_flyers(self) -> None:
+        import os
+        from datetime import timedelta
+
+        from marketing import captions, images, schedule
+
+        root = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+        base = "https://shopsacredground.com/wp-content/uploads/sg-afternoon-spotlight-2027-01-"
+        expected = [
+            base + "special-events-room-v2.jpg",
+            base + "regular-classes-room.jpg",
+            base + "practitioners-adie-lisa-v2.jpg",
+            base + "practitioners-lita-tina-v2.jpg",
+        ]
+        images.afternoon_spotlight_plates.cache_clear()
+        day = date(2026, 12, 27)
+        index = 0
+        while day <= date(2027, 1, 31):
+            if not images.skip_afternoon_publish(day) and not schedule.should_run_tuesday_meditation(day):
+                plan = images.plan_image([], "afternoon_spotlight", day=day, platform="facebook")
+                self.assertEqual(plan.url, expected[index % 4], f"wrong 5pm flyer on {day}")
+                self.assertTrue(plan.prebranded)
+                plate = images._afternoon_plate_for_day(day)
+                self.assertTrue(os.path.isfile(os.path.join(root, plate["local"])))
+                text = captions.caption_afternoon_spotlight(None, "facebook", day)["text"]
+                self.assertIn(plate["caption_opener"], text)
+                self.assertNotIn("Moon Alchemy", text)
+                index += 1
+            day += timedelta(days=1)
+        self.assertGreater(index, 25)

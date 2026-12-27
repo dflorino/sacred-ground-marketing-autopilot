@@ -1,3 +1,7 @@
+## 2026-12-27 — Larger-type January 5pm flyers pushed to GitHub
+
+The Dec 26 larger-type flyers had only been wired on the Mac. The 5pm Automation reads GitHub `main`, so the old Regular Classes flyer **36821** went out Dec 26. The rotation is now on `main`: Special Events **37282**, Regular Classes **37085**, Adie–Lisa Maria **37283**, Lita–Tina **37284**. Same layout. Calendar fixes: Moon Alchemy and Lori Jan 5 removed, Lita Jan 4 and Rose Jan 27 added, Adie's past Dec 26 removed, Crafting with Intentions on the updated plates. Cycle unchanged through Jan 31. Rollback: restore the previous `repeat_windows` entry in `config/afternoon_spotlight_plates.json` from `7575ff2` and push.
+
 ## 2026-12-22 — January 5pm flyers refreshed and wired
 
 Founder approved the three refreshed 5pm flyers. Live rotation now uses Special Events **36820**, Regular Classes **36821**, Meet Our Practitioners **36822**. January 15 is Crafting with Intention. Practitioners includes Mary Hoyer and Kristie. Prior Dec 17 plates **36590 / 36592 / 36593** stay unused. Cycle unchanged through Jan 31; reminder still starts Jan 24.
