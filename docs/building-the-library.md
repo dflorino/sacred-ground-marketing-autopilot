@@ -165,3 +165,12 @@ The Founder approved this live state. Checkpoint tag: `checkpoint/library-advent
 Full record of plugin **1.4.10**, the beige design, the 66 covers, and the 22 Adventures episodes: `docs/LIBRARY-ADVENTURES-CHECKPOINT-2026-12-27.md`.
 
 S1E12 is permanently excluded from publication, restoration, and automated synchronization. Do not weaken the guards in `build_sandbox.py`, marketing `marketing/episode_exclusions.py`, or maintenance `plugins/sacred-ground-library/includes/class-sg-library-reels.php`.
+
+## Navigation update — December 27, 2026
+
+After the checkpoint, the Founder approved alphabetical Library buttons and a **Galactic Reels** button that opens `/library-adventures/`.
+
+- `render_cross_nav()` in live plugin **1.4.10** includes Galactic Reels and sorts the buttons alphabetically.
+- Landing page **24588** and Adventures page **28293** use the same order in their page HTML.
+- Each section page hides its own button.
+- Before and after copies: maintenance `library/live-2026-12-27-nav/`.
