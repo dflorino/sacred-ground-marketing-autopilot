@@ -72,6 +72,16 @@ assets/_look/december-2026/model-comparison/videos/*.mp4
 assets/_look/january-2027/cinematic-jan24-bird/*.mp4
 assets/_look/january-2027/cinematic-jan24-bird/frames-*/
 assets/_look/january-2027/cinematic-jan24-bird/src-*/
+assets/_look/january-2027/cinematic-jan24-bird/preserved/*.mp4
+assets/_look/january-2027/cinematic-jan24-bird/qa-loop-*/
+assets/_look/january-2027/cinematic-jan30-window/*.mp4
+assets/_look/january-2027/cinematic-jan30-window/frames-*/
+assets/_look/january-2027/cinematic-jan30-window/src-*/
+assets/_look/january-2027/cinematic-jan30-window/preserved/*.mp4
+assets/_look/january-2027/cinematic-jan30-window/qa-loop-*/
+assets/_look/january-2027/cinematic-jan25-storefront/*.mp4
+assets/_look/january-2027/cinematic-jan25-storefront/frames-*/
+assets/_look/january-2027/cinematic-jan25-storefront/qa-loop-*/
 assets/_look/january-2027/cinematic-jan4-reiki/*.mp4
 assets/_look/january-2027/cinematic-jan4-reiki/frames-*/
 assets/_look/january-2027/cinematic-jan4-reiki/src-*/
@@ -80,6 +90,15 @@ assets/_look/january-2027/cinematic-jan4-invisible-touch/*.mp4
 assets/_look/january-2027/cinematic-jan4-invisible-touch/frames-*/
 assets/_look/january-2027/cinematic-jan4-invisible-touch/qa-poc-*/
 assets/_look/january-2027/SEE-THESE/cinematic-jan4-invisible-touch/*.mp4
+assets/_look/january-2027/cinematic-jan5-body-mystery/*.mp4
+assets/_look/january-2027/cinematic-jan5-body-mystery/frames-*/
+assets/_look/january-2027/cinematic-jan5-body-mystery/qa-*/
+assets/_look/january-2027/SEE-THESE/cinematic-jan5-body-mystery/*.mp4
+assets/_look/january-2027/cinematic-jan8-mirror/*.mp4
+assets/_look/january-2027/cinematic-jan8-mirror/frames-*/
+assets/_look/january-2027/cinematic-jan8-mirror/src-*/
+assets/_look/january-2027/cinematic-jan8-mirror/preserved/*.mp4
+assets/_look/january-2027/cinematic-jan8-mirror/qa-loop-*/
 
 # Observatory sandbox card faces. Tarot art stays out of git.
 data/composites/sgobs-2.0.110/sg-observatory/assets/tarot-cards/

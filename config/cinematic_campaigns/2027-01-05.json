@@ -1,0 +1,97 @@
+{
+  "campaign_id": "2027-01-05",
+  "kind": "morning",
+  "status": "founder_locked",
+  "experimental": true,
+  "founder_keep": true,
+  "founder_keep_at": "2026-12-26T23:06:00-06:00",
+  "founder_lock": true,
+  "founder_lock_at": "2026-12-26T23:06:00-06:00",
+  "locked_cut": "tight_pace_review",
+  "founder_approved": false,
+  "publish": false,
+  "schedule": false,
+  "headline": "THE BODY. THE MYSTERY.",
+  "paid_generation_usd": 1.5,
+  "audio": "silent",
+  "loop_closed": true,
+  "loop_note": "Opening and ending are the same amber stone. Vertical open/end MAE 0.571. Feed open/end MAE 0.64. Type leaves before the return.",
+  "type": {
+    "color": "#FFC63F",
+    "font": "Avenir Next",
+    "shop_name": "Optima Regular",
+    "hold": "short readable beat, then the Ace turns"
+  },
+  "locked_files": {
+    "vertical": "assets/_look/january-2027/SEE-THESE/cinematic-jan5-body-mystery/jan5-body-mystery-locked-vertical.mp4",
+    "feed": "assets/_look/january-2027/SEE-THESE/cinematic-jan5-body-mystery/jan5-body-mystery-locked-feed.mp4",
+    "vertical_bytes": 11822763,
+    "feed_bytes": 6703503,
+    "vertical_sha256": "af23c185f509f9ceedaaa8aae512b5740dccba8f4da00b39e321a8ac7b955835",
+    "feed_sha256": "52f6395640759e613cec31c313bb368352a8d4ef396823d0d4df62e32dcff4d9",
+    "duration_s": 8.47,
+    "vertical_size": "1080x1920",
+    "feed_size": "1080x1350",
+    "source": "assets/_look/january-2027/cinematic-jan5-body-mystery/jan5-body-mystery-source.mp4",
+    "source_bytes": 17655115,
+    "source_sha256": "71a8372c9a038d77606458ef616e06e8627547d62eab8d160daf4aa29a74bd31",
+    "source_job": "gen-vid-1798346716-dgGzkirtkelJ0EuZ1wv7"
+  },
+  "preserved_review_cuts": {
+    "hold_v1_vertical": "jan5-body-mystery-review-vertical-hold-v1.mp4",
+    "hold_v1_feed": "jan5-body-mystery-review-feed-hold-v1.mp4",
+    "pace_v2_vertical": "jan5-body-mystery-review-vertical-pace-v2.mp4",
+    "pace_v2_feed": "jan5-body-mystery-review-feed-pace-v2.mp4"
+  },
+  "spend": {
+    "founder_spend_approved": true,
+    "further_generation_authorized": false,
+    "authorized_usd": 1.6,
+    "max_cost_per_video_usd": 1.6,
+    "max_cost_per_shot_usd": 1.6,
+    "max_generation_attempts": 1,
+    "max_concurrent_billable_jobs": 1,
+    "model": "x-ai/grok-imagine-video-1.5",
+    "resolution": "1080p",
+    "duration_s": 6,
+    "generate_audio": false,
+    "spent_usd_actual": 1.5,
+    "estimated_maximum_usd": 1.6,
+    "note": "Founder lock, December 26, 2026, 11:06 PM CT, on the tighter Ace cut. Not publish approval. Further generation stays closed."
+  },
+  "live_facts": {
+    "amber": {
+      "tec": 35129,
+      "hours": "12-5",
+      "booking": "/book/amber/",
+      "role": "Therapeutic Massage"
+    },
+    "robert": {
+      "tec": 32023,
+      "hours": "3-8",
+      "booking": "/book/robert/",
+      "role": "Keeper of the Cards"
+    },
+    "meditation": {
+      "tec": 31697,
+      "hours": "7-8",
+      "note": "Separate Tuesday evening post. Not a morning co-host card."
+    },
+    "checked_at": "2026-12-26T23:06:00-06:00"
+  },
+  "preproduction": {
+    "creative_concept": "THE BODY. THE MYSTERY. A luminous amber stone dissolves into golden filaments and weaves an Ace of Spades, then folds back into the opening stone.",
+    "storyboard": "Locked tight-pace cut: amber stone, Ace of Spades, short readable gold type, type exit, card turns, return to the opening stone. Vertical and feed. Silent.",
+    "character_references": "No person. No hands. No face.",
+    "visual_continuity": "One amber stone, one Ace of Spades, one locked camera, dark field, gold currents.",
+    "motion_instructions": "Use the approved 6-second premium take. Do not regenerate. Local finish only.",
+    "typography_treatment": "Local gold #FFC63F type. THE BODY. THE MYSTERY. Therapeutic Massage with Amber, 12-5 PM. Keeper of the Cards: Robert, 3-8 PM. SACRED GROUND in Optima Regular. Website and phone. Circular sun. Type leaves before the return.",
+    "sound_direction": "Silent.",
+    "character_continuity": true,
+    "visual_integrity": true,
+    "accurate_business_information": true,
+    "professional_execution": true,
+    "paid_creative_score": 95,
+    "paid_creative_score_note": "Internal screen of the approved plan. Not Founder approval to publish."
+  }
+}

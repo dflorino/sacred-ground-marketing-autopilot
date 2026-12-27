@@ -65,9 +65,11 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 ### January 5 — Amber 12–5, Robert Cards 3–8.
 
 - **Facts:** Amber TEC 35129. Robert TEC 32023. Tuesday Meditation 7–8 is its own night post, not a morning co-host card. Live calendar has no Lori on January 5.
-- **Concept:** **TWO TABLES. ONE AFTERNOON.** A massage table and a worn playing-card deck occupy the same impossible room. Amber’s hour and Robert’s hour keep their own light. Equal weight.
-- **Method:** single-shot cinematic, then local type for both names and times.
-- **Max cost:** $1.60.
+- **Concept:** **THE BODY. THE MYSTERY.** Amber stone, Ace of Spades, local gold type for Amber and Robert. The unused TWO TABLES concept was not the locked cut.
+- **Method:** one silent premium take, then local type, pacing, and loop. No paid retry.
+- **Max cost:** $1.60. This take billed $1.50.
+- **Take:** `assets/_look/january-2027/SEE-THESE/cinematic-jan5-body-mystery/jan5-body-mystery-locked-vertical.mp4`. Tight pace. Loop closed. Not scheduled.
+- **Development:** [`JANUARY-5-2027-AMBER-ROBERT-PACKET.md`](JANUARY-5-2027-AMBER-ROBERT-PACKET.md). Founder lock, December 26, 2026, 11:06 PM CT, on the tighter Ace cut. Not scheduled. Not published.
 
 ### January 6 — Tina, 12–5.
 
@@ -86,9 +88,10 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 ### January 8 — Lori 4–7, Lisa Maria class 7–8:30.
 
 - **Facts:** Lori TEC 36008. Lisa Maria TEC 28327, Awaken Your Intuition.
-- **Concept:** **THE EMPTY CHAIR ANSWERS FIRST.** Afternoon mediumship, then an evening class. A chair pulls itself out. Then a second chair arrives for the class. No ghost cliché. No glowing hands.
-- **Method:** single-shot cinematic.
-- **Max cost:** $1.60.
+- **Concept:** **YOUR REFLECTION ALREADY KNOWS.** Existing premium CMP-A footage. The woman stays still. Her reflection turns and lifts a hand. She is not Lori and not Lisa Maria.
+- **Method:** local finish of the existing CMP-A premium take. Do not regenerate this woman while that footage can carry the commercial.
+- **Max cost:** $0 new paid generation.
+- **Development:** [`JANUARY-8-2027-REFLECTION-PACKET.md`](JANUARY-8-2027-REFLECTION-PACKET.md). Founder lock, December 26, 2026, 7:50 PM CT, on the looping cut. Not scheduled. Not published. The earlier empty-chair line stays unused while this footage can carry the morning.
 
 ### January 9 — Adie, Lita Bend the Spoon, Robert, Lori, Andre sound bath.
 
@@ -201,7 +204,7 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 - **Concept:** **NOT EVERYTHING MADE OF STONE IS MEANT TO STAND STILL.** Existing premium crystalline-bird footage. Janel’s afternoon holds equal type.
 - **Method:** local finish of the existing CMP-B premium take. Do not regenerate this bird while that footage can carry the commercial.
 - **Max cost:** $0 new paid generation.
-- **Development:** [`JANUARY-24-2027-SELENITE-BIRD-PACKET.md`](JANUARY-24-2027-SELENITE-BIRD-PACKET.md). Founder keep, December 26, 2026, 6:27 PM CT. Not scheduled. Not published.
+- **Development:** [`JANUARY-24-2027-SELENITE-BIRD-PACKET.md`](JANUARY-24-2027-SELENITE-BIRD-PACKET.md). Founder lock, December 26, 2026, 7:38 PM CT, on the looping cut. Not scheduled. Not published.
 
 ### January 25 — no published events.
 
@@ -209,6 +212,7 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 - **Concept:** **COME IN ANYWAY.** Door 160. Storefront media 21718 only. Winter light. The shop is the event. No invented practitioner.
 - **Method:** local motion on the locked storefront, dressed for winter. Not a new facade.
 - **Max cost:** $0.00 if the locked photo can carry the motion; otherwise $0.09 only if a new still is truly required.
+- **Status:** the locked photo is nearly square. A vertical plate from it either cuts door 160 or invents sky and sidewalk. That local cut is not ready for review. A paid winter storefront would need a named approval. Not scheduled. Not published.
 
 ### January 26 — Amber, Robert, Meditation.
 
@@ -244,6 +248,7 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 - **Concept:** **THREE READINGS. ONE WINTER WINDOW.** Consider the existing premium winter-window footage before any new generation. Three readers, equal type.
 - **Method:** local finish of existing footage if it can carry an original morning. Otherwise local motion.
 - **Max cost:** $0 if existing footage carries it; otherwise $0.09 only if a new still is truly required.
+- **Status:** Founder lock, December 26, 2026, 7:38 PM CT, on the looping winter-window cut. Not scheduled. Not published.
 
 ### January 31 — Janel, 1–5.
 

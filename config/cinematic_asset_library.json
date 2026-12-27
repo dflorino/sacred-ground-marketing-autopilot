@@ -1183,6 +1183,27 @@
       "preserve": true,
       "sha256": "a04359dfd58fcd1e21c3d74a88b772f1350707395fdaf6111ac958e116f9eabb",
       "job_id": "gen-vid-1798342870-rkGI6cMNZpjcVwfXCFFp"
+    },
+    {
+      "asset_id": "jan5-body-mystery-grok-1.5",
+      "generation_provider": "openrouter",
+      "generation_model": "x-ai/grok-imagine-video-1.5",
+      "local_path": "assets/_look/january-2027/cinematic-jan5-body-mystery/jan5-body-mystery-source.mp4",
+      "media_kind": "video",
+      "resolution": "1088x1920",
+      "duration": 6.04,
+      "actual_generation_cost_usd": 1.5,
+      "approval_status": "founder_locked",
+      "associated_campaigns": [
+        "2027-01-05"
+      ],
+      "visual_mechanism": "amber-stone-ace-of-spades",
+      "file_exists": true,
+      "notes": "January 5 Body Mystery source. Silent. Founder lock December 26, 2026, 11:06 PM CT, on the tighter Ace cut. Loop closed. Preserve. Not scheduled. Not published.",
+      "reuse_requires_search_before_paid_generation": true,
+      "preserve": true,
+      "sha256": "71a8372c9a038d77606458ef616e06e8627547d62eab8d160daf4aa29a74bd31",
+      "job_id": "gen-vid-1798346716-dgGzkirtkelJ0EuZ1wv7"
     }
   ]
 }
