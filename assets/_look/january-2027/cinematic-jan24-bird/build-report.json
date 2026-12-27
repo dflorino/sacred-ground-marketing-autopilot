@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "built_at": "2026-12-26T18:21:07.342195-06:00",
+  "label": "FOUNDER REVIEW \u2014 NOT FOR PUBLISH",
+  "audio": "silent",
+  "paid_generation_usd": 0.0,
+  "source": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/december-2026/model-comparison/videos/cmp-b-x-ai-grok-imagine-video-1.5.mp4",
+  "source_media_id": 37169,
+  "headline": "NOT EVERYTHING MADE OF STONE IS MEANT TO STAND STILL.",
+  "vertical": {
+    "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan24-bird/jan24-crystalline-bird-vertical.mp4",
+    "frames": 277,
+    "inspect": {
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 9.23,
+      "has_audio": false,
+      "instagram_feed_safe": false
+    }
+  },
+  "feed": {
+    "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan24-bird/jan24-crystalline-bird-feed.mp4",
+    "frames": 277,
+    "inspect": {
+      "width": 1080,
+      "height": 1350,
+      "duration_s": 9.23,
+      "has_audio": false,
+      "instagram_feed_safe": true
+    }
+  },
+  "thumbs": {
+    "bird-wand": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan24-bird/jan24-crystalline-bird-bird-wand.jpg",
+    "bird-formed": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan24-bird/jan24-crystalline-bird-bird-formed.jpg",
+    "bird-flight": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan24-bird/jan24-crystalline-bird-bird-flight.jpg",
+    "bird-headline": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan24-bird/jan24-crystalline-bird-bird-headline.jpg",
+    "bird-facts": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan24-bird/jan24-crystalline-bird-bird-facts.jpg",
+    "bird-feed-flight": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan24-bird/jan24-crystalline-bird-bird-feed-flight.jpg",
+    "bird-feed-facts": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan24-bird/jan24-crystalline-bird-bird-feed-facts.jpg"
+  },
+  "mobile": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan24-bird/jan24-crystalline-bird-facts-mobile.jpg",
+  "note": "Existing premium CMP-B footage. Local type and logo only. Not scheduled. Not published. Not Founder-approved."
+}

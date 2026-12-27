@@ -1,0 +1,52 @@
+{
+  "campaign_id": "2027-01-24",
+  "kind": "morning",
+  "status": "review_ready",
+  "experimental": true,
+  "founder_approved": false,
+  "publish": false,
+  "schedule": false,
+  "headline": "NOT EVERYTHING MADE OF STONE IS MEANT TO STAND STILL.",
+  "source_asset": "cmp-b-grok-1.5",
+  "source_media_id": 37169,
+  "paid_generation_usd": 0,
+  "audio": "silent",
+  "review_urls": {
+    "vertical": "https://shopsacredground.com/wp-content/uploads/jan24-cinematic-bird-review-vertical.mp4",
+    "feed": "https://shopsacredground.com/wp-content/uploads/jan24-cinematic-bird-review-feed.mp4",
+    "vertical_media_id": 37181,
+    "feed_media_id": 37182
+  },
+  "spend": {
+    "founder_spend_approved": false,
+    "further_generation_authorized": false,
+    "authorized_usd": 0,
+    "spent_usd_actual": 0,
+    "note": "Founder Dec 26 2026 6:17pm CT: develop this existing footage without additional paid generation. Not publish approval."
+  },
+  "live_facts": {
+    "janel": {
+      "tec": 34883,
+      "hours": "1-5",
+      "booking": "/book/janel/"
+    },
+    "selenite_workshop": {
+      "tec": 36393,
+      "hours": "3-5",
+      "booking": "https://shopsacredground.com/book/selenite-wand/"
+    }
+  },
+  "preproduction": {
+    "creative_concept": "A selenite wand becomes a crystalline bird and takes flight. Headline: NOT EVERYTHING MADE OF STONE IS MEANT TO STAND STILL.",
+    "storyboard": "0-5s existing transformation and flight with no headline. Then the line lands on the dark field. Then equal type for Janel 1-5 and the Selenite Wand Workshop 3-5.",
+    "character_references": "No person in this cut.",
+    "visual_continuity": "One continuous existing take. Do not regenerate the bird while this footage remains usable.",
+    "motion_instructions": "Use the existing premium CMP-B take. Hold the last frames so the headline can be read.",
+    "typography_treatment": "Independent Avenir Next gold type on the dark field. Equal weight for both names. Website and phone on the photo. Circular sun bottom-left. No beige footer.",
+    "sound_direction": "Silent.",
+    "character_continuity": true,
+    "visual_integrity": true,
+    "accurate_business_information": true,
+    "professional_execution": true
+  }
+}

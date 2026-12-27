@@ -1,7 +1,12 @@
 {
-  "status": "comparison_matrix_complete",
+  "status": "comparison_reviewed",
   "exclusive_video_model": null,
+  "preferred_video_model": "x-ai/grok-imagine-video-1.5",
+  "secondary_video_model": "x-ai/grok-imagine-video-1.5-lite",
+  "specific_assignment_video_model": "google/veo-3.1-lite",
   "permanent_allocation_locked": false,
+  "founder_review_at": "2026-12-26T18:17:00-06:00",
+  "comparison_retries_closed": true,
   "quality_standard": "extraordinary cinematic morning, whichever technology created it",
   "selection_rule": "least expensive model that can execute this concept exceptionally well",
   "comparison_campaign": "cinematic-model-comparison-2026-12",
@@ -65,7 +70,7 @@
     }
   },
   "proposed_monthly_allocation": {
-    "status": "proposal_pending_founder_review_of_footage",
+    "status": "adopted_flexible_january_operating_plan",
     "premium_grok_imagine_campaigns": 25,
     "grok_imagine_lite_campaigns": 0,
     "veo_3_1_lite_campaigns": 0,

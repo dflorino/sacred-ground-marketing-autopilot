@@ -1,0 +1,41 @@
+# January 24, 2027 — crystalline bird packet
+
+**Status:** Founder review. Not approved. Not scheduled. Not published.  
+**Paid generation this cut:** $0. Existing premium footage only.  
+**Facts, live TEC December 26, 2026:**
+- Divine Insight with Janel, 1:00–5:00 PM America/Chicago. TEC 34883. `/book/janel/`
+- Selenite Wand Workshop: Create, Cleanse, Clear, 3:00–5:00 PM America/Chicago. TEC 36393. `https://shopsacredground.com/book/selenite-wand/`
+
+## Headline
+
+**NOT EVERYTHING MADE OF STONE IS MEANT TO STAND STILL.**
+
+## Concept
+
+A selenite wand lies still on walnut. It becomes a crystalline bird and takes flight toward the window. The extraordinary interrupts an ordinary stone.
+
+Janel’s afternoon and the workshop hold equal type.
+
+## Method and cost
+
+- Source: premium Grok Imagine 1.5 CMP-B take, media 37169
+- Local type, logo, hold, vertical 1080×1920, feed 1080×1350
+- Silent
+- New paid generation: **$0**
+- Do not regenerate this bird while this footage can carry the commercial
+
+## Review copies
+
+Local:
+- `assets/_look/january-2027/cinematic-jan24-bird/jan24-crystalline-bird-vertical.mp4`
+- `assets/_look/january-2027/cinematic-jan24-bird/jan24-crystalline-bird-feed.mp4`
+
+WordPress review copies, unpublished:
+- Vertical media 37181: https://shopsacredground.com/wp-content/uploads/jan24-cinematic-bird-review-vertical.mp4
+- Feed media 37182: https://shopsacredground.com/wp-content/uploads/jan24-cinematic-bird-review-feed.mp4
+
+Press Play. Nothing autoplays.
+
+## Next
+
+Wait for Founder keep / fix / remake. Publication still needs a separate yes.

@@ -1,7 +1,8 @@
 """Model-aware cinematic morning routing.
 
-No exclusive video model. Permanent allocations wait for a Founder-approved
-three-model comparison. Until then, selection returns comparison_required.
+No exclusive video model. After the Founder review, Premium Grok Imagine 1.5
+is preferred. Lite and Veo Lite stay available for secondary or specific work.
+Permanent monthly counts stay flexible. Existing footage is searched first.
 """
 
 from __future__ import annotations
@@ -101,7 +102,8 @@ def recommend_model(concept_class: str) -> Dict[str, Any]:
             "reason": "exclusive_video_model_forbidden",
             "model": None,
         }
-    if not cfg.get("permanent_allocation_locked") or cfg.get("status") != "comparison_complete":
+    reviewed = cfg.get("status") in ("comparison_reviewed", "comparison_complete")
+    if not reviewed:
         return {
             "ok": False,
             "reason": "comparison_required",
@@ -110,27 +112,18 @@ def recommend_model(concept_class: str) -> Dict[str, Any]:
             "model": None,
             "rule": cfg.get("selection_rule"),
         }
-    passed = []
-    for key, model in (cfg.get("models") or {}).items():
-        results = (model.get("comparison_results") or {}).get(concept_class) or {}
-        if results.get("clears_standard"):
-            passed.append((six_second_planning_cost(key), key, model.get("id")))
-    if not passed:
-        return {
-            "ok": False,
-            "reason": "no_model_cleared_standard",
-            "concept_class": concept_class,
-            "model": None,
-        }
-    passed.sort()
-    cost, key, model_id = passed[0]
+    preferred = cfg.get("preferred_video_model") or "x-ai/grok-imagine-video-1.5"
     return {
         "ok": True,
-        "reason": "least_expensive_model_that_clears_standard",
+        "reason": "preferred_premium_after_founder_review",
         "concept_class": concept_class,
-        "model_key": key,
-        "model": model_id,
-        "planning_usd": cost,
+        "model": preferred,
+        "exclusive": False,
+        "secondary_model": cfg.get("secondary_video_model"),
+        "specific_assignment_model": cfg.get("specific_assignment_video_model"),
+        "search_existing_footage_first": True,
+        "permanent_allocation_locked": bool(cfg.get("permanent_allocation_locked")),
+        "rule": cfg.get("selection_rule"),
     }
 
 
@@ -139,6 +132,7 @@ def comparison_status() -> Dict[str, Any]:
     return {
         "status": cfg.get("status"),
         "exclusive_video_model": cfg.get("exclusive_video_model"),
+        "preferred_video_model": cfg.get("preferred_video_model"),
         "permanent_allocation_locked": bool(cfg.get("permanent_allocation_locked")),
         "comparison_authorized": bool(cfg.get("comparison_authorized")),
         "comparison_primary_usd": cfg.get("comparison_primary_usd"),

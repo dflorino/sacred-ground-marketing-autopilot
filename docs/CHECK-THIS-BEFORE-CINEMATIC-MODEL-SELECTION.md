@@ -46,16 +46,18 @@ Evaluate:
 
 The named tests and maximum combined cost must be approved before any comparison generation.
 
-Founder December 26, 2026, 4:46 PM CT approved the initial matrix at **$8.25**, including three planning stills. The retry allowance is not approved. The nine takes exist. Actual comparison spend is **$8.22**. Permanent allocation stays unlocked until the Founder judges the moving pictures.
+Founder December 26, 2026, 4:46 PM CT approved the initial matrix at **$8.25**, including three planning stills. The retry allowance is not approved. The nine takes exist. Actual comparison spend is **$8.22**.
+
+Founder December 26, 2026, 6:17 PM CT completed the independent visual review. Premium Grok Imagine Video 1.5 is the preferred cinematic production model. It is not exclusive. Grok Lite stays secondary. Veo Lite stays available for specifically appropriate assignments and is not the default. Permanent monthly counts stay flexible.
 
 Comparison packet: [`CINEMATIC-MODEL-COMPARISON-REQUEST.md`](CINEMATIC-MODEL-COMPARISON-REQUEST.md).  
 Results: [`CINEMATIC-MODEL-COMPARISON-RESULTS.md`](CINEMATIC-MODEL-COMPARISON-RESULTS.md).
 
-## Proposed monthly allocation, not locked
+## January operating plan, flexible
 
-Earlier 15 / 10 / 5 proposal is superseded as the operating lean. Founder December 26, 2026, 6:08 PM CT is leaning toward Premium Grok Imagine 1.5 as the primary cinematic production model. Grok Lite and Veo Lite stay available only where they can demonstrate comparable quality. Do not force cheaper models into the daily schedule to hit a cost mix.
+Earlier 15 / 10 / 5 proposal is superseded. Do not force cheaper models into the daily schedule to hit a cost mix. Use existing footage whenever it creates an exceptional original campaign. Do not spend money regenerating footage already possessed.
 
-Proposed January allocation, not locked, pending her review of the comparative footage:
+January operating plan:
 
 - 25 premium Grok generations: about $37.75
 - 31 planning stills: about $2.48
@@ -81,8 +83,9 @@ A list price is not a production allocation.
 
 ## Still closed
 
-- Paid retries of the comparison, until separately approved
-- Permanent production model allocation, until the Founder reviews the comparative footage
+- Paid retries of the comparison
+- Additional comparative tests
+- Exclusive lock of one video model
 - Billable generation for a named morning, until that campaign and budget are approved
 - Publication without Founder approval
 - January 6 further generation

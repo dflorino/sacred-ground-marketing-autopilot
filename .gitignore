@@ -69,6 +69,9 @@ assets/_look/january-2027/cinematic-jan6/v4.1/src-*/
 assets/_look/january-2027/cinematic-jan6/v4.1/_inspect/
 assets/_look/january-2027/cinematic-poc/*.mp4
 assets/_look/december-2026/model-comparison/videos/*.mp4
+assets/_look/january-2027/cinematic-jan24-bird/*.mp4
+assets/_look/january-2027/cinematic-jan24-bird/frames-*/
+assets/_look/january-2027/cinematic-jan24-bird/src-*/
 
 # Observatory sandbox card faces. Tarot art stays out of git.
 data/composites/sgobs-2.0.110/sg-observatory/assets/tarot-cards/

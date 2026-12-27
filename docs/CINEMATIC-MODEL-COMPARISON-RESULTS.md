@@ -1,7 +1,7 @@
 # Cinematic model comparison results
 
 **Date:** December 26, 2026  
-**Status:** nine initial takes complete. Not scheduled. Not published.  
+**Status:** Founder independent review complete, December 26, 2026, 6:17 PM CT. Nine takes preserved. Not scheduled. Not published.  
 **Approved maximum:** $8.25  
 **Actual spend:** $8.22  
 **Retries:** none. Retry allowance remains unapproved.
@@ -90,17 +90,29 @@ Preliminary, pending Founder watch of the moving pictures:
 
 No retry is recommended until she watches the nine takes. A failed take is already information.
 
-## Founder lean, December 26, 2026, 6:08 PM CT
+## Founder review, December 26, 2026, 6:17 PM CT
 
-She is leaning toward Premium Grok Imagine 1.5 as the primary cinematic production model, with Grok Lite and Veo Lite available only where they can demonstrate comparable quality. Do not force cheaper models into the daily schedule to hit a predetermined cost allocation.
+Premium Grok Imagine Video 1.5 is the preferred cinematic production model. It is not exclusive.
 
-Proposed January allocation, not locked:
+Grok Imagine Lite remains a secondary production tool. Its crystalline bird and winter window footage may contain usable material.
 
-- 25 premium Grok generations: about $37.75
-- 31 planning stills: about $2.48
-- Six creatively sophisticated locally animated or recomposed mornings
-- Estimated base: $40.23
-- Revision allowance: $9.77
-- Ceiling remains $50
+Veo Lite remains available for specifically appropriate assignments. It is not the default cinematic production model.
 
-Every January morning still requires genuine cinematic motion.
+All nine experimental assets and their generation records stay preserved.
+
+The premium crystalline bird is a valuable reusable cinematic asset. The January 24 commercial uses that existing footage with the headline **NOT EVERYTHING MADE OF STONE IS MEANT TO STAND STILL.** No additional paid generation for that cut.
+
+Premium human reflection and winter window footage stay available for appropriate future campaigns.
+
+Preliminary model testing is sufficient. No additional comparative tests or retries.
+
+January operating plan, flexible:
+
+- About 25 premium Grok video generations
+- Up to 31 planning stills
+- Six sophisticated locally animated or intelligently recomposed mornings
+- Estimated base $40.23
+- About $9.77 reserved for necessary revisions
+- Absolute monthly ceiling $50
+
+Use existing footage whenever it creates an exceptional original campaign. Every morning still requires genuine cinematic motion.

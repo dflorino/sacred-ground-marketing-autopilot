@@ -14,7 +14,7 @@ After a campaign and its budget are approved, production steps inside that scope
 
 Animated flyers, Ken Burns zooms, and cheap filler motion are not the method.
 
-Grok Imagine Video 1.5 is not the exclusive model. January model assignment waits for the approved three-model comparison. The max costs below remain campaign ceilings, not a lock to one video model.
+Premium Grok Imagine Video 1.5 is the preferred cinematic production model after the Founder review. It is not exclusive. Grok Lite stays secondary. Veo Lite stays available for specifically appropriate assignments. Existing footage is used first. The max costs below remain campaign ceilings.
 
 ## Proposed January maximums
 
@@ -196,9 +196,10 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 ### January 24 — Janel 1–5, Selenite Wand Workshop 3–5.
 
 - **Facts:** Janel TEC 34883. Selenite workshop TEC 36393.
-- **Concept:** **A WAND OF LIGHT LEARNS ITS OWN WEIGHT.** Selenite is the day. The wand is lifted by light, cleaned by air, set down heavier and clearer. Janel’s afternoon holds equal type.
-- **Method:** premium multi-shot. Object continuity.
-- **Max cost:** $6.00.
+- **Concept:** **NOT EVERYTHING MADE OF STONE IS MEANT TO STAND STILL.** Existing premium crystalline-bird footage. Janel’s afternoon holds equal type.
+- **Method:** local finish of the existing CMP-B premium take. Do not regenerate this bird while that footage can carry the commercial.
+- **Max cost:** $0 new paid generation.
+- **Development:** [`JANUARY-24-2027-SELENITE-BIRD-PACKET.md`](JANUARY-24-2027-SELENITE-BIRD-PACKET.md). Founder review. Not approved.
 
 ### January 25 — no published events.
 
@@ -238,9 +239,9 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 ### January 30 — Adie, Rose, Robert.
 
 - **Facts:** Adie 11–3. Rose 11–3. Robert 3–7:30.
-- **Concept:** **THREE READINGS. ONE WINTER WINDOW.** Frost on glass. Three clear circles melt, one for each reader, same size.
-- **Method:** local motion.
-- **Max cost:** $0.09.
+- **Concept:** **THREE READINGS. ONE WINTER WINDOW.** Consider the existing premium winter-window footage before any new generation. Three readers, equal type.
+- **Method:** local finish of existing footage if it can carry an original morning. Otherwise local motion.
+- **Max cost:** $0 if existing footage carries it; otherwise $0.09 only if a new still is truly required.
 
 ### January 31 — Janel, 1–5.
 
