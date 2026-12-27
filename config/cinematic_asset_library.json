@@ -1162,6 +1162,27 @@
       "reuse_requires_search_before_paid_generation": true,
       "review_url": "https://shopsacredground.com/wp-content/uploads/cmp-review-2026-12-c-veo-3.1-lite.mp4",
       "wp_media_id": 37177
+    },
+    {
+      "asset_id": "jan4-invisible-touch-grok-1.5",
+      "generation_provider": "openrouter",
+      "generation_model": "x-ai/grok-imagine-video-1.5",
+      "local_path": "assets/_look/january-2027/cinematic-jan4-invisible-touch/jan4-invisible-touch-source.mp4",
+      "media_kind": "video",
+      "resolution": "1088x1920",
+      "duration": 6.04,
+      "actual_generation_cost_usd": 1.5,
+      "approval_status": "founder_locked",
+      "associated_campaigns": [
+        "2027-01-04"
+      ],
+      "visual_mechanism": "invisible-touch-water",
+      "file_exists": true,
+      "notes": "January 4 Invisible Touch source. Silent. Founder lock December 26, 2026, 10:31 PM CT, on the white-type review cut. Loop is not closed. Preserve. Not scheduled. Not published.",
+      "reuse_requires_search_before_paid_generation": true,
+      "preserve": true,
+      "sha256": "a04359dfd58fcd1e21c3d74a88b772f1350707395fdaf6111ac958e116f9eabb",
+      "job_id": "gen-vid-1798342870-rkGI6cMNZpjcVwfXCFFp"
     }
   ]
 }

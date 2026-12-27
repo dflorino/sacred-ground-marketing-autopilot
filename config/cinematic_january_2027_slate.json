@@ -10,7 +10,7 @@
     {"date": "2027-01-01", "status": "preserved", "max_cost_usd": 0, "method": "preserved_fireworks"},
     {"date": "2027-01-02", "status": "stay", "max_cost_usd": 0, "method": "stay_unless_authorized"},
     {"date": "2027-01-03", "status": "stay", "max_cost_usd": 0, "method": "stay_unless_authorized"},
-    {"date": "2027-01-04", "status": "development_started", "max_cost_usd": 1.6, "method": "single_shot", "concept": "THE ROOM HOLDS ITS BREATH"},
+    {"date": "2027-01-04", "status": "founder_locked", "max_cost_usd": 1.6, "spent_usd": 3.09, "method": "local_proof_then_one_premium", "concept": "THE INVISIBLE TOUCH", "rejected_concept": "THE ROOM HOLDS ITS BREATH", "locked_cut": "white_type_review", "loop_closed": false},
     {"date": "2027-01-05", "status": "concept", "max_cost_usd": 1.6, "method": "single_shot", "concept": "TWO TABLES. ONE AFTERNOON."},
     {"date": "2027-01-06", "status": "experimental_generation_closed", "max_cost_usd": 0, "method": "existing_silent_review"},
     {"date": "2027-01-07", "status": "concept", "max_cost_usd": 1.6, "method": "single_shot", "concept": "FOUR DOORS OPEN AT ONCE"},

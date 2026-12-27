@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Watch January 4 — The Invisible Touch</title>
+  <style>
+    html, body { margin: 0; min-height: 100%; background: #120e0c; color: #f4e8ce; font-family: "Avenir Next", sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 22px 18px 40px; }
+    h1 { font-size: 26px; margin: 0 0 8px; }
+    p { margin: 0 0 16px; color: #e8c470; }
+    button { display: block; width: 100%; padding: 22px 18px; font: 700 32px "Avenir Next", sans-serif; color: #120e0c; background: #e8c470; border: 0; cursor: pointer; }
+    video { display: block; width: auto; height: min(72vh, 780px); max-width: 100%; margin: 16px auto 0; background: #000; }
+    .error { color: #ffb4a8; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>January 4 — The Invisible Touch</h1>
+    <p>Press the gold Play button. The cut is 6 seconds, from the opening water through the white words, then the end.</p>
+    <button type="button" id="play">Play</button>
+    <video id="cut" controls playsinline muted preload="none" poster="jan4-type-open.jpg" src="jan4-invisible-touch-locked-vertical.mp4?v=lock"></video>
+    <p class="error" id="error" hidden></p>
+  </main>
+  <script>
+    var video = document.getElementById("cut");
+    var button = document.getElementById("play");
+    var error = document.getElementById("error");
+    function holdStill() {
+      video.pause();
+      video.currentTime = 0;
+      button.textContent = "Play";
+    }
+    holdStill();
+    window.addEventListener("pageshow", holdStill);
+    video.addEventListener("play", function () { button.textContent = "Pause"; });
+    video.addEventListener("pause", function () { button.textContent = "Play"; });
+    video.addEventListener("ended", function () { button.textContent = "Play"; });
+    button.addEventListener("click", function () {
+      error.hidden = true;
+      if (video.paused) {
+        if (video.ended || video.currentTime > 0) video.currentTime = 0;
+        var started = video.play();
+        if (started && started.catch) {
+          started.catch(function () {
+            error.hidden = false;
+            error.textContent = "Play did not start.";
+          });
+        }
+      } else {
+        video.pause();
+      }
+    });
+  </script>
+</body>
+</html>

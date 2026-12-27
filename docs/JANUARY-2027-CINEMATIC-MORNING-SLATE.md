@@ -55,10 +55,12 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 ### January 4 — Reiki with Lita, 1–4.
 
 - **Facts:** TEC 36905. `/book/lita-reiki/`. Moon Alchemy stays off this morning.
-- **Concept:** **THE ROOM HOLDS ITS BREATH.** An ordinary winter morning outside door 160. Inside, the air itself goes still, then one warm current moves across an empty table. No hands. No spa stock room. No galaxy. No tarot.
-- **Method:** single-shot cinematic. Storefront only if the store appears: media 21718. Local type after the take.
-- **Max cost:** $1.60.
-- **Development started:** [`JANUARY-4-2027-LITA-REIKI-PACKET.md`](JANUARY-4-2027-LITA-REIKI-PACKET.md). Paid generation waits for approval.
+- **Rejected concept:** **THE ROOM HOLDS ITS BREATH.** Founder December 26, 2026, 9:22 PM CT: too passive, no compelling visual payoff. Spent $1.59. Preserved. Not scheduled.
+- **Replacement concept:** **THE INVISIBLE TOUCH.** Still dark water. An unseen touch. A golden ripple lights the water from within, then the surface returns.
+- **Method:** zero-cost local proof first. If she approves that proof and the cost, one silent premium take, then local type, lighting, and loop. No reverse. No crossfade.
+- **Max cost:** $1.60 additional. Approved December 26, 2026, 9:39 PM CT. This take billed $1.50. January 4 total $3.09.
+- **Take:** `assets/_look/january-2027/SEE-THESE/cinematic-jan4-invisible-touch/jan4-invisible-touch-locked-vertical.mp4`. White type. Loop not closed. Not scheduled.
+- **Development:** [`JANUARY-4-2027-LITA-REIKI-PACKET.md`](JANUARY-4-2027-LITA-REIKI-PACKET.md). Founder lock, December 26, 2026, 10:31 PM CT, on the white-type cut. Not scheduled. Not published.
 
 ### January 5 — Amber 12–5, Robert Cards 3–8.
 

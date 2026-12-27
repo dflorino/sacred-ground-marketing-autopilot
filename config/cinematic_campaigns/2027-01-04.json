@@ -1,0 +1,94 @@
+{
+  "campaign_id": "2027-01-04",
+  "kind": "morning",
+  "status": "founder_locked",
+  "experimental": true,
+  "founder_keep": true,
+  "founder_keep_at": "2026-12-26T22:31:00-06:00",
+  "founder_lock": true,
+  "founder_lock_at": "2026-12-26T22:31:00-06:00",
+  "locked_cut": "white_type_review",
+  "founder_approved": false,
+  "publish": false,
+  "schedule": false,
+  "headline": "THE INVISIBLE TOUCH",
+  "rejected_concept": "THE ROOM HOLDS ITS BREATH.",
+  "rejected_at": "2026-12-26T21:22:00-06:00",
+  "rejected_reason": "Too passive. Lacks a compelling visual payoff.",
+  "paid_generation_usd": 3.09,
+  "audio": "silent",
+  "loop_closed": false,
+  "loop_note": "Opening frame is already rippled. Ending frame does not match the opening. MAE 33.8. Reverse and visible crossfade stay banned. The Founder locked the white-type cut she watched. This is not a closed loop.",
+  "type": {
+    "color": "white",
+    "font": "Avenir Next",
+    "vertical_band": "dark top",
+    "feed_band": "quieter lower rings",
+    "gold_review_preserved": true
+  },
+  "locked_files": {
+    "vertical": "assets/_look/january-2027/SEE-THESE/cinematic-jan4-invisible-touch/jan4-invisible-touch-locked-vertical.mp4",
+    "feed": "assets/_look/january-2027/SEE-THESE/cinematic-jan4-invisible-touch/jan4-invisible-touch-locked-feed.mp4",
+    "vertical_bytes": 13744774,
+    "feed_bytes": 14184947,
+    "vertical_sha256": "03aa971a58e96743e64d0378539901d6ee13eb84201dee123f5e6a0c10a21f54",
+    "feed_sha256": "4a79472c04f3395df181544e8c704a79f4f097b67d649d976735535c122c03aa",
+    "duration_s": 6.03,
+    "vertical_size": "1080x1920",
+    "feed_size": "1080x1350",
+    "source": "assets/_look/january-2027/cinematic-jan4-invisible-touch/jan4-invisible-touch-source.mp4",
+    "source_bytes": 19099196,
+    "source_sha256": "a04359dfd58fcd1e21c3d74a88b772f1350707395fdaf6111ac958e116f9eabb",
+    "source_job": "gen-vid-1798342870-rkGI6cMNZpjcVwfXCFFp"
+  },
+  "preserved_rejected_cuts": {
+    "vertical": "assets/_look/january-2027/cinematic-jan4-reiki/jan4-room-holds-breath-loop-vertical.mp4",
+    "feed": "assets/_look/january-2027/cinematic-jan4-reiki/jan4-room-holds-breath-loop-feed.mp4",
+    "source": "assets/_look/january-2027/cinematic-jan4-reiki/jan4-room-source.mp4"
+  },
+  "preserved_gold_type_reviews": {
+    "vertical": "assets/_look/january-2027/SEE-THESE/cinematic-jan4-invisible-touch/jan4-invisible-touch-type-review-vertical-gold.mp4",
+    "feed": "assets/_look/january-2027/SEE-THESE/cinematic-jan4-invisible-touch/jan4-invisible-touch-type-review-feed-gold.mp4"
+  },
+  "spend": {
+    "founder_spend_approved": true,
+    "further_generation_authorized": false,
+    "authorized_usd": 3.19,
+    "max_cost_per_video_usd": 1.6,
+    "max_cost_per_shot_usd": 1.6,
+    "max_generation_attempts": 3,
+    "max_concurrent_billable_jobs": 1,
+    "model": "x-ai/grok-imagine-video-1.5",
+    "resolution": "1080p",
+    "duration_s": 6,
+    "generate_audio": false,
+    "spent_usd_actual": 3.09,
+    "estimated_maximum_usd": 1.6,
+    "replacement_spend_approved": true,
+    "note": "Founder lock, December 26, 2026, 10:31 PM CT, on the white-type Invisible Touch cut. Not publish approval. Further generation stays closed. Loop is not closed."
+  },
+  "live_facts": {
+    "lita": {
+      "tec": 36905,
+      "hours": "1-4",
+      "booking": "/book/lita-reiki/",
+      "role": "Reiki",
+      "checked_at": "2026-12-26T22:32:00-06:00"
+    }
+  },
+  "preproduction": {
+    "creative_concept": "THE INVISIBLE TOUCH. Still dark water. An unseen touch. A golden ripple lights the water from within, then the surface returns.",
+    "storyboard": "Locked white-type review cut: gold ripple, liquid light, white type, type exit. Opening is already rippled. Ending does not match the opening. Loop is not closed.",
+    "character_references": "No person. No hands.",
+    "visual_continuity": "One water surface, one camera, deep black and warm gold.",
+    "motion_instructions": "Use the approved 6-second premium take. Do not regenerate. Do not reverse. Do not crossfade.",
+    "typography_treatment": "Local white Avenir Next type. Vertical type on the dark top. Feed type on the quieter lower rings. Website and phone with the facts card. Circular sun on the plate.",
+    "sound_direction": "Silent.",
+    "character_continuity": true,
+    "visual_integrity": true,
+    "accurate_business_information": true,
+    "professional_execution": true,
+    "paid_creative_score": 95,
+    "paid_creative_score_note": "Internal screen of the replacement plan. Not Founder approval and not permission to generate or publish."
+  }
+}

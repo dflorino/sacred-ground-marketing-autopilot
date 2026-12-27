@@ -359,8 +359,9 @@ class OpenRouterVideoProvider:
             "resolution": request.get("resolution") or "1080p",
             "aspect_ratio": request.get("aspect_ratio") or "9:16",
             "generate_audio": False,
-            "frame_images": frames,
         }
+        if frames:
+            payload["frame_images"] = frames
         if self.spec["size"]:
             payload["size"] = request.get("size") or "1080x1920"
         return payload
