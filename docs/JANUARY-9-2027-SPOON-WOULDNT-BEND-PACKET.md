@@ -1,6 +1,6 @@
 # January 9, 2027 — The Spoon Wouldn't Bend
 
-**Status:** Concept approved by the Founder on December 27, 2026. Storyboard creatively approved the same day at 12:50 PM CT with the refinements below. Four reference stills were approved at 12:52 PM CT with a $0.36 maximum and were generated for $0.35. They are awaiting review. No video until she approves the reference stills. The $5.40 production estimate is acknowledged and not authorized. Not scheduled. Not published.
+**Status:** Concept approved by the Founder on December 27, 2026. Storyboard creatively approved the same day at 12:50 PM CT with the refinements below. Four reference stills were approved at 12:52 PM CT with a $0.36 maximum and were generated for $0.35. She reviewed them at 1:02 PM CT and asked for corrections. The correction estimate below is not approved. No video until she approves the reference stills. The $5.40 production estimate is acknowledged and not authorized. Not scheduled. Not published.
 
 **Facts, live TEC December 27, 2026, America/Chicago:**
 - Tarot with Adie, 11:00 AM–3:00 PM. TEC 31770. `/book/adie/`. On the morning plate Adie is Cards.
@@ -131,3 +131,45 @@ Known issues for review:
 - The woman shares the spoon and cup area with the customer behind her.
 - The lamppost outside the window did not bow in the woman's still.
 - In the bending town, the lampposts and trees stay mostly upright.
+
+## Founder review of the reference stills — December 27, 2026, 1:02 PM CT
+
+Essential details:
+
+- The woman has her own coffee cup and teaspoon directly in front of her.
+- Her concentration is clearly directed at her own spoon.
+- The view through the diner window is geographically consistent with the exterior street.
+- Lampposts, trees, traffic lights, and surrounding architecture bend toward her, as if reality itself is responding to her concentration.
+- The spoon stays perfectly straight until the final humorous reveal.
+- Preserve the photographic realism, winter morning lighting, and architectural identity.
+- Preserve the dramatic architectural bending in image four.
+
+Interior direction: an independent short film. The woman is unmistakably the central character. A tighter three-quarter angle shows her expression, hands, cup, and spoon. Her concentration is intense but understated. The straight spoon is prominent. Cinematic depth of field and natural winter morning light.
+
+| Still | Decision |
+|---|---|
+| 1 The woman | Replace. Keep only as the reference for her face, hair, and sweater. |
+| 2 The diner | Retire. The corrected opening frame establishes the diner. |
+| 3 The town | Retain unchanged. |
+| 4 The town bends | Retain the architecture. Correct the lampposts, trees, and traffic light. |
+
+## Proposed corrections — not approved
+
+1. Corrected interior opening frame, $0.10. Two references: a crop of the woman and a crop of the street's brick facades that leaves out the diner exterior. The window looks back up the same street from the diner's end. Her own cup and straight spoon sit in the foreground, with her eyes on the spoon. The waitress pouring coffee stays soft in the background, and the coat rests at the edge of the frame. Face, hands, cup, spoon, and window stay inside the feed crop.
+2. Corrected bending town, $0.09. An edit of image four that keeps the brick vault and rising road and bends the lampposts, trees, and traffic light toward the diner.
+
+The town take ends on the corrected bending town, so the street objects have to be bent in that still. The original image four is kept.
+
+## Revised production estimate — not approved
+
+| Item | Cost |
+|---|---|
+| Reference stills already spent | $0.35 |
+| Two corrected stills | $0.19 |
+| Interior bend, 6 seconds | $1.51 |
+| Town bend, 4 seconds, from the town to the corrected bending town | $1.02 |
+| Release and spoon, 6 seconds | $1.51 |
+| Return, 4 seconds, ending on the corrected opening frame | $1.02 |
+| **Total** | **$5.60** |
+
+The two takes with a fixed ending frame are billed $0.01 for each input image. The estimate includes no retakes. If the spoon drifts during the locked interior take, the straight spoon from the opening frame can be composited back locally.

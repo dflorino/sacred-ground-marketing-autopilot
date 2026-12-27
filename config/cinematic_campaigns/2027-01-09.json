@@ -123,7 +123,7 @@
   "storyboard_approved_at": "2026-12-27T12:50:00-06:00",
   "video_generation_authorized": false,
   "reference_stills": {
-    "status": "awaiting_review",
+    "status": "reviewed_corrections_proposed",
     "founder_approved": false,
     "review_page": "assets/_look/january-2027/SEE-THESE/cinematic-jan9-spoon/REVIEW.html",
     "stills": [
@@ -139,7 +139,8 @@
         "model": "x-ai/grok-imagine-image-2.0",
         "reference": "02-diner",
         "job_id": "1798397790",
-        "actual_cost_usd": 0.09
+        "actual_cost_usd": 0.09,
+        "disposition": "replace_keep_as_character_reference"
       },
       {
         "id": "02-diner",
@@ -153,7 +154,8 @@
         "model": "x-ai/grok-imagine-image-2.0",
         "reference": "03-town",
         "job_id": "1798397740",
-        "actual_cost_usd": 0.09
+        "actual_cost_usd": 0.09,
+        "disposition": "retire"
       },
       {
         "id": "03-town",
@@ -167,7 +169,8 @@
         "model": "x-ai/grok-imagine-image-2.0",
         "reference": null,
         "job_id": "1798397701",
-        "actual_cost_usd": 0.08
+        "actual_cost_usd": 0.08,
+        "disposition": "retain"
       },
       {
         "id": "04-bending-town",
@@ -181,7 +184,8 @@
         "model": "x-ai/grok-imagine-image-2.0",
         "reference": "03-town",
         "job_id": "1798397831",
-        "actual_cost_usd": 0.09
+        "actual_cost_usd": 0.09,
+        "disposition": "retain_architecture_correct_street_objects"
       }
     ],
     "known_issues": [
@@ -189,6 +193,36 @@
       "The woman shares the spoon and cup area with the customer behind her.",
       "The lamppost outside the window did not bow in the woman's still.",
       "In the bending town, the lampposts and trees stay mostly upright."
-    ]
+    ],
+    "reviewed_at": "2026-12-27T13:02:00-06:00"
+  },
+  "correction_proposal": {
+    "authorized": false,
+    "stills": [
+      {
+        "id": "05-woman-v2",
+        "references": [
+          "01-woman",
+          "03-town"
+        ],
+        "estimated_cost_usd": 0.1
+      },
+      {
+        "id": "06-bending-town-v2",
+        "references": [
+          "04-bending-town"
+        ],
+        "estimated_cost_usd": 0.09
+      }
+    ],
+    "correction_total_usd": 0.19,
+    "video_takes_usd": {
+      "interior_bend_6s": 1.51,
+      "town_bend_4s": 1.02,
+      "release_and_spoon_6s": 1.51,
+      "return_4s": 1.02
+    },
+    "revised_total_usd": 5.6,
+    "includes_spent_usd": 0.35
   }
 }
