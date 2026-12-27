@@ -1,0 +1,36 @@
+# January 7, 2027 — Reality Has Other Plans packet
+
+**Status:** Founder lock, December 26, 2026, 11:21 PM CT, on the raw take she watched. Not scheduled. Not published. Publication still needs a separate yes.  
+**Spend:** still $0.08, plus one premium take $1.51. January 7 total $1.59. Further generation is closed.  
+**Facts, live TEC December 26, 2026, 11:11 PM CT:**
+- Tarot with Adie, 12:00–5:00 PM America/Chicago. TEC 31768. `/book/adie/`. On the morning plate Adie is Cards.
+- Tai Chi Gung with Sherry Gurley, 12:00–1:00 PM America/Chicago. TEC 36324. `https://shopsacredground.com/sherry/`
+- Beyond the Physical: Intuitive Mediumship With Lori, 4:30–7:00 PM America/Chicago. TEC 35880. `/book/lori-medium/`
+- Reiki with Renee Free Community Appointments, 5:00–8:00 PM America/Chicago. TEC 35462. `https://shopsacredground.com/book/renee/`. Do not invent a morning Renee hour.
+**Loop:** not closed. Opening and ending do not match. Open/end MAE 20.446. Reverse and visible crossfade stay banned.  
+**Type:** not added. She locked the raw animation before campaign information.
+
+## Concept
+
+**REALITY HAS OTHER PLANS.**
+
+An ordinary downtown winter street in daylight. Gravity reverses. One calm person keeps moving while coffee, snow, and playing cards behave impossibly.
+
+This replaces the unused FOUR DOORS concept.
+
+## Founder lock, December 26, 2026, 11:21 PM CT
+
+She approved the master still, then the single premium take. She watched the raw animation and said lock that one.
+
+Locked file, silent, 6.04 seconds, 1088×1920:
+
+- `assets/_look/january-2027/SEE-THESE/cinematic-jan7-reality-other-plans/jan7-reality-locked.mp4` — 18149610 bytes — SHA-256 `5b8ba91a4594846aa3a19b7c9cb8259d321d12932342448353264a24d2d30344`
+- Source: `assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan7-reality-source.mp4` — same bytes and hash
+- Job `gen-vid-1798348745-bSY5IbZLkQx00A5JuI73`
+- Master still job `1798348582`
+
+Do not remake this cut. Do not generate again. Do not add campaign information unless she separately asks.
+
+## Next
+
+Founder locked the raw take. Publication still needs a separate yes. January 6 stays with the Founder.

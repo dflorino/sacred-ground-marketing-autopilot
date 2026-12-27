@@ -80,10 +80,11 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 
 ### January 7 — Adie, Sherry, Lori, Renee.
 
-- **Facts:** Adie 12–5. Sherry Tai Chi 12–1. Lori 4:30–7. Renee Reiki 5–8, free community appointments. Renee morning placement A/B is still unresolved; do not invent a morning Renee hour.
-- **Concept:** **FOUR DOORS OPEN AT ONCE.** One ordinary hallway. Four doors breathe open in turn: cards, a slow Tai Chi sleeve, a medium’s empty chair, a Reiki threshold. Equal presence. No stacked flyer.
-- **Method:** single-shot cinematic if one continuous camera can carry four beats; otherwise stop and recast. Do not fake four faces.
-- **Max cost:** $1.60.
+- **Facts:** Adie TEC 31768, 12–5. Sherry Tai Chi TEC 36324, 12–1. Lori TEC 35880, 4:30–7. Renee TEC 35462, 5–8, free community appointments. Do not invent a morning Renee hour.
+- **Concept:** **REALITY HAS OTHER PLANS.** Ordinary downtown winter street. Gravity reverses. Unused FOUR DOORS stays unused.
+- **Method:** one master still, then one premium take. She locked the raw animation before campaign information.
+- **Max cost:** $1.60. Spent $1.59.
+- **Development:** [`JANUARY-7-2027-REALITY-HAS-OTHER-PLANS-PACKET.md`](JANUARY-7-2027-REALITY-HAS-OTHER-PLANS-PACKET.md). Founder lock, December 26, 2026, 11:21 PM CT, on the raw take. Loop not closed. Not scheduled. Not published.
 
 ### January 8 — Lori 4–7, Lisa Maria class 7–8:30.
 

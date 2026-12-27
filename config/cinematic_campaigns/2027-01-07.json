@@ -1,0 +1,126 @@
+{
+  "campaign_id": "2027-01-07",
+  "kind": "morning",
+  "status": "founder_locked",
+  "experimental": true,
+  "founder_keep": true,
+  "founder_keep_at": "2026-12-26T23:21:00-06:00",
+  "founder_lock": true,
+  "founder_lock_at": "2026-12-26T23:21:00-06:00",
+  "locked_cut": "raw_take",
+  "founder_approved": false,
+  "publish": false,
+  "schedule": false,
+  "headline": "REALITY HAS OTHER PLANS.",
+  "paid_generation_usd": 1.59,
+  "audio": "silent",
+  "loop_closed": false,
+  "loop_note": "The Founder locked the raw take she watched. Opening and ending do not match. Open/end MAE 20.446. Reverse and visible crossfade stay banned. Campaign information was not added. This is not a closed loop.",
+  "type": {
+    "color": "#FFC63F",
+    "font": "Avenir Next",
+    "shop_name": "Optima Regular",
+    "added": false,
+    "note": "She locked the raw animation before campaign information."
+  },
+  "locked_files": {
+    "raw": "assets/_look/january-2027/SEE-THESE/cinematic-jan7-reality-other-plans/jan7-reality-locked.mp4",
+    "raw_bytes": 18149610,
+    "raw_sha256": "5b8ba91a4594846aa3a19b7c9cb8259d321d12932342448353264a24d2d30344",
+    "duration_s": 6.04,
+    "size": "1088x1920",
+    "source": "assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan7-reality-source.mp4",
+    "source_bytes": 18149610,
+    "source_sha256": "5b8ba91a4594846aa3a19b7c9cb8259d321d12932342448353264a24d2d30344",
+    "source_job": "gen-vid-1798348745-bSY5IbZLkQx00A5JuI73",
+    "feed": null,
+    "campaign_information_added": false
+  },
+  "spend": {
+    "founder_spend_approved": true,
+    "further_generation_authorized": false,
+    "authorized_usd": 1.6,
+    "max_cost_per_video_usd": 1.6,
+    "max_cost_per_shot_usd": 1.6,
+    "max_generation_attempts": 2,
+    "max_concurrent_billable_jobs": 1,
+    "model": "x-ai/grok-imagine-video-1.5",
+    "image_model": "x-ai/grok-imagine-image-2.0",
+    "resolution": "1080p",
+    "duration_s": 6,
+    "generate_audio": false,
+    "spent_usd_actual": 1.59,
+    "estimated_maximum_usd": 1.6,
+    "note": "Founder lock, December 26, 2026, 11:21 PM CT, on the raw January 7 take. Still $0.08 plus video $1.51 = $1.59. Not publish approval. Further generation stays closed."
+  },
+  "master_still": {
+    "native": "assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan7-master-still-native.png",
+    "frame_1080": "assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan7-master-still-1080.jpg",
+    "see": "assets/_look/january-2027/SEE-THESE/cinematic-jan7-reality-other-plans/jan7-master-still-1080.jpg",
+    "job_id": "1798348582",
+    "model": "x-ai/grok-imagine-image-2.0",
+    "actual_cost_usd": 0.08,
+    "width": 1584,
+    "height": 2816,
+    "awaiting_visual_approval": false,
+    "founder_approved_at": "2026-12-26T23:18:00-06:00"
+  },
+  "raw_video": {
+    "source": "assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan7-reality-source.mp4",
+    "see": "assets/_look/january-2027/SEE-THESE/cinematic-jan7-reality-other-plans/jan7-reality-source.mp4",
+    "job_id": "gen-vid-1798348745-bSY5IbZLkQx00A5JuI73",
+    "model": "x-ai/grok-imagine-video-1.5",
+    "actual_cost_usd": 1.51,
+    "duration_s": 6.04,
+    "width": 1088,
+    "height": 1920,
+    "bytes": 18149610,
+    "sha256": "5b8ba91a4594846aa3a19b7c9cb8259d321d12932342448353264a24d2d30344",
+    "has_audio": false,
+    "open_end_mae": 20.446,
+    "loop_closed": false,
+    "campaign_information_added": false
+  },
+  "live_facts": {
+    "checked_at": "2026-12-26T23:13:00-06:00",
+    "adie": {
+      "tec": 31768,
+      "hours": "12-5",
+      "booking": "/book/adie/",
+      "role": "Cards"
+    },
+    "sherry": {
+      "tec": 36324,
+      "hours": "12-1",
+      "booking": "https://shopsacredground.com/sherry/",
+      "role": "Tai Chi Gung"
+    },
+    "lori": {
+      "tec": 35880,
+      "hours": "4:30-7",
+      "booking": "/book/lori-medium/",
+      "role": "Mediumship"
+    },
+    "renee": {
+      "tec": 35462,
+      "hours": "5-8",
+      "booking": "https://shopsacredground.com/book/renee/",
+      "role": "Free Community Reiki"
+    }
+  },
+  "preproduction": {
+    "creative_concept": "REALITY HAS OTHER PLANS. Ordinary downtown winter street in daylight. Gravity reverses in the first second. One calm person keeps a flowing Tai Chi movement while coffee rises, snow falls upward, and playing cards hang in the air.",
+    "storyboard": "Locked raw take: ordinary winter street, coffee erupts, cards leave the hand, snow lifts, the man keeps moving. No campaign information. Loop is not closed.",
+    "character_references": "One man from the approved master still. Not a portrait of Sherry, Adie, Lori, or Renee.",
+    "visual_continuity": "One street, one man, one locked camera, natural winter daylight.",
+    "motion_instructions": "Use the approved 6-second premium take. Do not regenerate. Do not reverse. Do not crossfade.",
+    "typography_treatment": "Not added. She locked the raw animation before campaign information.",
+    "sound_direction": "Silent.",
+    "character_continuity": true,
+    "visual_integrity": true,
+    "accurate_business_information": true,
+    "professional_execution": true,
+    "paid_creative_score": 95,
+    "paid_creative_score_note": "Internal screen of the approved plan. Not Founder approval to publish."
+  }
+}

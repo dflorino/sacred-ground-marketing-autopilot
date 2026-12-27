@@ -1204,6 +1204,27 @@
       "preserve": true,
       "sha256": "71a8372c9a038d77606458ef616e06e8627547d62eab8d160daf4aa29a74bd31",
       "job_id": "gen-vid-1798346716-dgGzkirtkelJ0EuZ1wv7"
+    },
+    {
+      "asset_id": "jan7-reality-other-plans-grok-1.5",
+      "generation_provider": "openrouter",
+      "generation_model": "x-ai/grok-imagine-video-1.5",
+      "local_path": "assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan7-reality-source.mp4",
+      "media_kind": "video",
+      "resolution": "1088x1920",
+      "duration": 6.04,
+      "actual_generation_cost_usd": 1.51,
+      "approval_status": "founder_locked",
+      "associated_campaigns": [
+        "2027-01-07"
+      ],
+      "visual_mechanism": "downtown-gravity-reverse",
+      "file_exists": true,
+      "notes": "January 7 Reality Has Other Plans raw source. Silent. Founder lock December 26, 2026, 11:21 PM CT, on the raw take she watched. Campaign information not added. Loop not closed. Preserve. Not scheduled. Not published.",
+      "reuse_requires_search_before_paid_generation": true,
+      "preserve": true,
+      "sha256": "5b8ba91a4594846aa3a19b7c9cb8259d321d12932342448353264a24d2d30344",
+      "job_id": "gen-vid-1798348745-bSY5IbZLkQx00A5JuI73"
     }
   ]
 }

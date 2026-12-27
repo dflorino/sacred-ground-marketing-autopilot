@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>January 7 — locked raw take</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #120e0c; color: #f4e8ce; font-family: "Avenir Next", sans-serif; }
+    main { min-height: 100%; padding: 16px 20px 28px; box-sizing: border-box; }
+    h1 { font-size: 26px; font-weight: 600; margin: 0 0 6px; }
+    .lead { margin: 0 0 14px; color: #e8c470; }
+    .player { display: flex; flex-direction: column; gap: 10px; }
+    button { align-self: flex-start; padding: 14px 28px; font: 700 22px "Avenir Next", sans-serif; color: #120e0c; background: #FFC63F; border: 0; cursor: pointer; }
+    video { display: block; height: calc(100vh - 180px); width: auto; max-width: 100%; background: #000; }
+    .error { color: #ffb4a8; margin: 8px 0 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>January 7 — locked raw take</h1>
+    <p class="lead">The take you locked. No campaign information. Nothing plays until you press Play.</p>
+    <div class="player">
+      <button type="button" data-play="raw">Play</button>
+      <video id="raw" controls playsinline muted preload="none" poster="jan7-raw-t0.00.jpg" src="jan7-reality-locked.mp4?v=lock"></video>
+      <p class="error" id="raw-error" hidden></p>
+    </div>
+  </main>
+  <script>
+    function holdStill() {
+      document.querySelectorAll("video").forEach(function (video) {
+        video.pause();
+      });
+      document.querySelectorAll("button[data-play]").forEach(function (button) {
+        button.textContent = "Play";
+      });
+    }
+    holdStill();
+    window.addEventListener("pageshow", holdStill);
+
+    document.querySelectorAll("video").forEach(function (video) {
+      video.addEventListener("play", function () {
+        var button = document.querySelector('button[data-play="' + video.id + '"]');
+        if (button) button.textContent = "Pause";
+      });
+      video.addEventListener("pause", function () {
+        var button = document.querySelector('button[data-play="' + video.id + '"]');
+        if (button) button.textContent = "Play";
+      });
+      video.addEventListener("ended", function () {
+        var button = document.querySelector('button[data-play="' + video.id + '"]');
+        if (button) button.textContent = "Play";
+      });
+    });
+
+    document.querySelectorAll("button[data-play]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        var video = document.getElementById(button.getAttribute("data-play"));
+        var error = document.getElementById(video.id + "-error");
+        document.querySelectorAll("video").forEach(function (other) {
+          if (other !== video) other.pause();
+        });
+        if (video.paused) {
+          var started = video.play();
+          if (started && started.catch) {
+            started.catch(function () {
+              if (error) {
+                error.hidden = false;
+                error.textContent = "Play did not start.";
+              }
+            });
+          }
+        } else {
+          video.pause();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
