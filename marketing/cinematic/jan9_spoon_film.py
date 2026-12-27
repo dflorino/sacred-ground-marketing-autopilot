@@ -37,6 +37,8 @@ OFFERINGS = (
     ("ANDRE", "Sonic Fusion  ·  7–8:30"),
 )
 CONTACT = "shopsacredground.com  ·  847-749-3922"
+HEADLINE = "SPOON BENDING CLASS"
+SUBHEAD = "with Lita  ·  Today 1–2:30"
 
 SEG_SWIFT = r'''
 import Foundation
@@ -281,12 +283,14 @@ def font(path, size, idx=0):
     return ImageFont.truetype(path, size, index=idx)
 
 
-def type_layer(profile_id):
+def type_layer(profile_id, headline=False):
     w, h = (1080, 1920) if profile_id == "vertical" else (1080, 1350)
     if profile_id == "vertical":
         top, date_s, name_s, gap, brand_s, contact_s = 520, 34, 46, 74, 44, 32
     else:
         top, date_s, name_s, gap, brand_s, contact_s = 230, 32, 44, 68, 40, 30
+    if headline:
+        top -= 90 if profile_id == "vertical" else 110
     layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(layer)
 
@@ -294,8 +298,14 @@ def type_layer(profile_id):
         tw = d.textlength(text, font=f)
         d.text(((w - tw) / 2, y), text, font=f, fill=fill + (255,))
 
-    center(DATE, top, font(AVENIR, date_s, 2), GOLD)
-    y = top + date_s + 34
+    if headline:
+        hs = 64 if profile_id == "vertical" else 58
+        center(HEADLINE, top, font(AVENIR, hs, 0), GOLD)
+        top_date = top + hs + 22
+    else:
+        top_date = top
+    center(DATE, top_date, font(AVENIR, date_s, 2), GOLD)
+    y = top_date + date_s + 34
     fn, fr = font(AVENIR, name_s, 0), font(AVENIR, name_s, 5)
     for name, rest in OFFERINGS:
         sep = "  ·  "
@@ -333,6 +343,27 @@ def apply_type(frame, layer, op):
     f = frame.astype(np.float32) * (1 - shade * op)
     al = a * op
     return np.clip(f * (1 - al) + rgb * al, 0, 255).astype(np.uint8)
+
+
+def intro_layer(profile_id):
+    """Early label naming the class, so the opening action reads at once."""
+    w, h = (1080, 1920) if profile_id == "vertical" else (1080, 1350)
+    top, hs, ss = (1020, 62, 38) if profile_id == "vertical" else (640, 56, 34)
+    layer = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    d = ImageDraw.Draw(layer)
+    for text, y, f, fill in ((HEADLINE, top, font(AVENIR, hs, 0), GOLD),
+                             (SUBHEAD, top + hs + 14, font(AVENIR, ss, 2), IVORY)):
+        d.text(((w - d.textlength(text, font=f)) / 2, y), text, font=f, fill=fill + (255,))
+    bottom = top + hs + 14 + ss + 16
+    shadow = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    shadow.putalpha(layer.split()[-1].filter(ImageFilter.GaussianBlur(6)).point(lambda p: int(p * 0.8)))
+    text = Image.alpha_composite(shadow, layer)
+    yy = np.arange(h, dtype=np.float32)
+    mid, half = (top + bottom) / 2, (bottom - top) / 2
+    dist = np.clip((np.abs(yy - mid) - half * 0.7) / (half * 1.2), 0, 1)
+    shade = (1 - dist * dist * (3 - 2 * dist)) * 0.6
+    arr = np.asarray(text).astype(np.float32) / 255
+    return arr[..., :3][..., ::-1] * 255, arr[..., 3:4], shade[:, None, None]
 
 
 # ---------- build ----------
@@ -414,7 +445,7 @@ def prepare():
     return t1, t3, t4
 
 
-def build() -> Dict:
+def build(version: int = 1) -> Dict:
     refuse_locked_rebuild(CAMPAIGN)
     t1, t3, t4 = prepare()
     t2 = read("t2-town")
@@ -479,14 +510,19 @@ def build() -> Dict:
         timeline[idx] = (cv2.addWeighted(f, 1 - t, opening, t, 0), s, dg, op)
     timeline.pop()  # the final frame equals the opening frame
 
-    vpath = os.path.join(OUT, "jan9-spoon-review-vertical.mp4")
-    fpath = os.path.join(OUT, "jan9-spoon-review-feed.mp4")
+    tag = "" if version == 1 else f"-v{version}"
+    vpath = os.path.join(OUT, f"jan9-spoon-review{tag}-vertical.mp4")
+    fpath = os.path.join(OUT, f"jan9-spoon-review{tag}-feed.mp4")
     ev, ef = encoder(vpath, 1080, 1920), encoder(fpath, 1080, 1350)
-    lv, lf = type_layer("vertical"), type_layer("feed")
-    for f, shot, _, op in timeline:
+    lv, lf = type_layer("vertical", version >= 2), type_layer("feed", version >= 2)
+    iv, ifd = intro_layer("vertical"), intro_layer("feed")
+    for n, (f, shot, _, op) in enumerate(timeline):
         v = cv2.resize(f, (1080, 1920), interpolation=cv2.INTER_LANCZOS4)
         top = 380 if shot == "in" else 140
         fd = v[top:top + 1350]
+        if version >= 2:
+            io = smooth((n - 18) / 10) * (1 - smooth((n - 84) / 10))
+            v, fd = apply_type(v, iv, io), apply_type(fd, ifd, io)
         ev.stdin.write(apply_type(v, lv, op).tobytes())
         ef.stdin.write(apply_type(fd, lf, op).tobytes())
     for e in (ev, ef):
@@ -508,11 +544,12 @@ def build() -> Dict:
             digest = hashlib.sha256(fh.read()).hexdigest()
         report["outputs"][key] = {"path": os.path.relpath(path, ROOT), "sha256": digest,
                                   **{k: info.get(k) for k in ("width", "height", "duration_s", "has_audio", "instagram_feed_safe")}}
-    with open(os.path.join(OUT, "film-build-report.json"), "w") as fh:
+    with open(os.path.join(OUT, f"film-build-report{tag}.json"), "w") as fh:
         json.dump(report, fh, indent=2)
         fh.write("\n")
     return report
 
 
 if __name__ == "__main__":
-    print(json.dumps(build(), indent=2))
+    import sys
+    print(json.dumps(build(int(sys.argv[1]) if len(sys.argv) > 1 else 1), indent=2))

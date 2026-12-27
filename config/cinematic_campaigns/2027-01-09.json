@@ -346,5 +346,32 @@
         "actual_cost_usd": 0.72
       }
     ]
+  },
+  "review_film_v2": {
+    "status": "awaiting_review",
+    "headline": "SPOON BENDING CLASS",
+    "watch_page": "assets/_look/january-2027/SEE-THESE/cinematic-jan9-spoon/WATCH-v2.html",
+    "outputs": {
+      "vertical": {
+        "path": "assets/_look/january-2027/cinematic-jan9-spoon/jan9-spoon-review-v2-vertical.mp4",
+        "sha256": "cefd970023482fc1cbf0fd981f32fba2bd921935ebeeeea48fe901019b6a2593",
+        "width": 1080,
+        "height": 1920,
+        "duration_s": 22.75,
+        "has_audio": false,
+        "instagram_feed_safe": false
+      },
+      "feed": {
+        "path": "assets/_look/january-2027/cinematic-jan9-spoon/jan9-spoon-review-v2-feed.mp4",
+        "sha256": "dd5095dee6a92e826b2ceb403b8fce8c2feda6972d71aabae6f0d9380ff5915b",
+        "width": 1080,
+        "height": 1350,
+        "duration_s": 22.75,
+        "has_audio": false,
+        "instagram_feed_safe": true
+      }
+    },
+    "additional_cost_usd": 0,
+    "note": "Founder December 27, 2026, 1:50 PM CT asked to make clear that this is a spoon bending class. v1 is preserved."
   }
 }

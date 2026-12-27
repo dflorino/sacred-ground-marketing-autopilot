@@ -216,3 +216,7 @@ Production notes:
 - The moment she faces away is slowed so the offerings can be read. Type fades out before she turns back.
 - The loop join was checked across three consecutive cycles in both formats.
 - The MP4 files stay on this Mac.
+
+## Review film v2 — December 27, 2026, 1:50 PM CT
+
+The Founder liked the film and asked to make clear that this is a spoon bending class. v2 adds SPOON BENDING CLASS with Lita · Today 1–2:30 early in the opening, and the same headline above the five offerings. The footage is unchanged and nothing more was spent. v1 is preserved. Watch page: `assets/_look/january-2027/SEE-THESE/cinematic-jan9-spoon/WATCH-v2.html`.
