@@ -28,10 +28,9 @@ Premium Grok Imagine Video 1.5 is the preferred cinematic production model after
 | Premium multi-shot | Jan 9, 16, 24 | $6.00 | $18.00 |
 | Single-shot AI | Jan 4, 5, 8, 11, 12, 13, 14, 17, 20, 22, 27, 29 | $1.60 | $19.20 |
 | Local / interactive | Jan 15, 18, 19, 21, 23, 26, 28, 30, 31 | $0.09 if a new still is required | $0.81 |
-| Rush Hour | Jan 7 | $3.41 | $3.41 |
-| Awaiting budget | Jan 10 | estimated $3.41 | $0.00 |
+| Premium three-take | Jan 7, 10 | $3.41 | $6.82 |
 | Local storefront visit day | Jan 25 | $0.00 if media 21718 can carry the motion | $0.00 |
-| **Proposed January maximum** | **31 mornings** | | **$41.42** |
+| **Proposed January maximum** | **31 mornings** | | **$44.83** |
 
 Keep the rest of the $50 unspent unless a named morning needs it. December remaining room is a different month. A January film produced in December is a December expense.
 
@@ -112,8 +111,8 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 
 - **Facts:** Divine Insight. Akashic Records or Angel Card Readings.
 - **Concept:** **THE ENDLESS ARCHIVE.** A woman opens a ledger and the library shelves rise into an endless archive. A librarian hands down the book meant for her. Linked to Janel's Akashic Records readings. A BOOK THAT OPENS ITSELF TO YOUR PAGE is unused.
-- **Method:** premium, three takes from one locked camera.
-- **Max cost:** estimated $3.41. Not authorized.
+- **Method:** premium, three continuous takes.
+- **Max cost:** $3.41. Spent $3.40. Silent review film awaiting review.
 - **Development:** [`JANUARY-10-2027-ENDLESS-ARCHIVE-PACKET.md`](JANUARY-10-2027-ENDLESS-ARCHIVE-PACKET.md).
 
 ### January 11 — Lisa Maria, 12–5.

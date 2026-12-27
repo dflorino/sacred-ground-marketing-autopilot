@@ -175,7 +175,7 @@
   ],
   "video_approved_at": "2026-12-27T15:45:00-06:00",
   "review_film": {
-    "status": "awaiting_review",
+    "status": "superseded",
     "headline": "TAI CHI GUNG",
     "watch_page": "assets/_look/january-2027/SEE-THESE/cinematic-jan7-rush-hour/WATCH.html",
     "audio": "silent",
@@ -222,6 +222,40 @@
         "actual_cost_usd": 0.72
       }
     ],
-    "assembly_note": "The street is held on frame 36 of t1-slow. The latecomer is cut out of t2-latecomer and composited onto that held street. He walks in and stands still; he does not straighten his jacket. t3-return is upscaled from 720p."
+    "assembly_note": "The street is held on frame 36 of t1-slow. The latecomer is cut out of t2-latecomer and composited onto that held street. He walks in and stands still; he does not straighten his jacket. t3-return is upscaled from 720p.",
+    "founder_feedback": "The pauses in the middle are way too long. Never more than 2 seconds."
+  },
+  "review_film_v2": {
+    "status": "awaiting_review",
+    "headline": "TAI CHI GUNG",
+    "watch_page": "assets/_look/january-2027/SEE-THESE/cinematic-jan7-rush-hour/WATCH-v2.html",
+    "audio": "silent",
+    "outputs": {
+      "vertical": {
+        "path": "assets/_look/january-2027/cinematic-jan7-rush-hour/jan7-rush-hour-review-v2-vertical.mp4",
+        "sha256": "ed1cb665e00faa0d0d393a3d438bfd07d178c0701471731b0862718918653a7f",
+        "width": 1080,
+        "height": 1920,
+        "duration_s": 11.25,
+        "has_audio": false,
+        "instagram_feed_safe": false
+      },
+      "feed": {
+        "path": "assets/_look/january-2027/cinematic-jan7-rush-hour/jan7-rush-hour-review-v2-feed.mp4",
+        "sha256": "65139feb49747985407d311ebe4fe7f996a904c5b2a28ccfe32b2d8bf1115354",
+        "width": 1080,
+        "height": 1350,
+        "duration_s": 11.25,
+        "has_audio": false,
+        "instagram_feed_safe": true
+      }
+    },
+    "marks_s": {
+      "type_in": 3.0833333333333335,
+      "type_out": 10.625,
+      "offerings_readable": 6.875
+    },
+    "loop_closed": true,
+    "note": "Local recut of the same takes. Pauses are under 2 seconds and the offerings sit over continuing motion."
   }
 }

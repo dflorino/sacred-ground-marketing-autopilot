@@ -1,0 +1,26 @@
+{
+  "frames": 432,
+  "type_in_s": 7.708333333333333,
+  "type_out_s": 14.958333333333334,
+  "offerings_readable_s": 6.583333333333333,
+  "outputs": {
+    "vertical": {
+      "path": "assets/_look/january-2027/cinematic-jan10-archive/jan10-archive-review-vertical.mp4",
+      "sha256": "de45047f0e12d37f49e4789a6778b61e2eada812d5f81e6792ef01e2508e4299",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 18.0,
+      "has_audio": false,
+      "instagram_feed_safe": false
+    },
+    "feed": {
+      "path": "assets/_look/january-2027/cinematic-jan10-archive/jan10-archive-review-feed.mp4",
+      "sha256": "d6f81a29563b06cf47ac08dcf5d98f48e89a76ee5d7bcdb566e1ad0253cfd4f9",
+      "width": 1080,
+      "height": 1350,
+      "duration_s": 18.0,
+      "has_audio": false,
+      "instagram_feed_safe": true
+    }
+  }
+}

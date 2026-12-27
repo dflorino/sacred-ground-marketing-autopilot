@@ -2,10 +2,10 @@
   "campaign_id": "2027-01-10",
   "campaign_date": "2027-01-10",
   "kind": "morning",
-  "status": "concept_approved",
-  "content_status": "concept_approved",
+  "status": "created",
+  "content_status": "created",
   "concept_approved_at": "2026-12-27T15:45:00-06:00",
-  "storyboard_status": "awaiting_review",
+  "storyboard_status": "creatively_approved",
   "experimental": true,
   "founder_lock": false,
   "founder_approved": false,
@@ -15,18 +15,29 @@
   "video_generation_authorized": false,
   "title": "The Endless Archive",
   "headline": "AKASHIC RECORDS READING",
-  "paid_generation_usd": 0,
+  "paid_generation_usd": 3.4,
   "audio": "silent",
   "packet": "docs/JANUARY-10-2027-ENDLESS-ARCHIVE-PACKET.md",
   "practitioner_link": "Janel, Divine Insight Sessions: Akashic Records or Angel Card Readings",
   "spend": {
-    "founder_spend_approved": false,
+    "founder_spend_approved": true,
     "further_generation_authorized": false,
-    "authorized_usd": 0,
-    "spent_usd_actual": 0,
+    "authorized_usd": 3.41,
+    "spent_usd_actual": 3.4,
     "estimated_usd": 3.41,
     "reference_stills_estimate_usd": 0.17,
-    "note": "Concept approved. Storyboard and budget awaiting review. No spending authorized."
+    "note": "Founder December 27, 2026 approved making the whole Endless Archive film for about $3.41.",
+    "absolute_maximum_usd": 3.41,
+    "max_cost_per_video_usd": 1.51,
+    "max_cost_per_shot_usd": 1.51,
+    "max_generation_attempts": 5,
+    "max_concurrent_billable_jobs": 1,
+    "image_model": "x-ai/grok-imagine-image-2.0",
+    "scope": "approved_video_production",
+    "total_production_budget_authorized": true,
+    "model": "x-ai/grok-imagine-video-1.5",
+    "resolution": "1080p",
+    "generate_audio": false
   },
   "live_facts": {
     "checked_at": "2026-12-27T15:59:00-06:00",
@@ -39,12 +50,60 @@
   },
   "preproduction": {
     "creative_concept": "A woman opens an old ledger at a library desk. The shelves around her stretch upward into an endless archive, and a librarian on a rolling ladder hands down the one book meant for her. She closes the ledger and the library shrinks back to normal.",
-    "storyboard": "See docs/JANUARY-10-2027-ENDLESS-ARCHIVE-PACKET.md.",
-    "character_references": "One fictional reader and one fictional librarian. Master reference stills to be approved before any video.",
+    "storyboard": "See docs/JANUARY-10-2027-ENDLESS-ARCHIVE-PACKET.md. Motion continues under the offerings.",
+    "character_references": "01-reader is the master reference for the reader and the room. 02-archive is built from it and fixes the librarian.",
     "visual_continuity": "One reading room, one locked camera, warm lamplight.",
     "motion_instructions": "The shelves rise physically like a moving building. No glow or particles.",
-    "typography_treatment": "AKASHIC RECORDS READING above her head, then Janel's session large at the bottom for about 10 seconds.",
-    "sound_direction": "Silent master."
+    "typography_treatment": "AKASHIC RECORDS READING above her head, then Janel's session large at the bottom over continuing motion. No still pause longer than 2 seconds.",
+    "sound_direction": "Silent master.",
+    "character_continuity": true,
+    "visual_integrity": true,
+    "accurate_business_information": true,
+    "professional_execution": true,
+    "paid_creative_score": 95,
+    "paid_creative_score_detail": {
+      "originality": [
+        9,
+        "A small reading room becomes an endless archive with a working librarian."
+      ],
+      "scroll_stopping": [
+        9,
+        "Shelves rising out of sight is a strong, immediate image."
+      ],
+      "visual_sophistication": [
+        9,
+        "Photoreal wood-paneled library with warm lamps and colorful spines."
+      ],
+      "motion_potential": [
+        10,
+        "Rising shelves, a gliding ladder, and the handoff."
+      ],
+      "emotional_or_humorous_impact": [
+        9,
+        "The librarian treats the impossible as an ordinary errand."
+      ],
+      "brand_relevance": [
+        10,
+        "The extraordinary interrupting the ordinary."
+      ],
+      "practitioner_relevance": [
+        10,
+        "Directly tied to Janel's Akashic Records readings."
+      ],
+      "shareability": [
+        9,
+        "The idea that a book exists just for you."
+      ],
+      "replay_potential": [
+        10,
+        "Closing the ledger returns the room to the opening."
+      ],
+      "readability": [
+        10,
+        "Large type over the dark lower part of the frame."
+      ]
+    },
+    "paid_creative_score_note": "Internal screen of the storyboard. Not Founder approval of the film or publication."
   },
   "publishing": {
     "eligible": false,
@@ -56,5 +115,90 @@
     ],
     "note": "Generated, rendered, validated, reviewed, approved and published stay separate."
   },
-  "publishing_eligible": false
+  "publishing_eligible": false,
+  "storyboard_approved_at": "2026-12-27T16:09:29-06:00",
+  "video_approved_at": "2026-12-27T16:09:29-06:00",
+  "reference_stills": {
+    "status": "used_in_approved_production",
+    "stills": [
+      {
+        "id": "01-reader",
+        "native": "assets/_look/january-2027/cinematic-jan10-archive/jan10-archive-01-reader-native.png",
+        "review": "assets/_look/january-2027/SEE-THESE/cinematic-jan10-archive/jan10-archive-01-reader.jpg",
+        "sha256": "b20f6b716e5962d532245ce65cfe8dca8d69c4ab931501fba4eb851fc60e3fa2",
+        "size": [
+          1584,
+          2816
+        ],
+        "model": "x-ai/grok-imagine-image-2.0",
+        "reference": null,
+        "job_id": "1798409454",
+        "actual_cost_usd": 0.08
+      },
+      {
+        "id": "02-archive",
+        "native": "assets/_look/january-2027/cinematic-jan10-archive/jan10-archive-02-archive-native.png",
+        "review": "assets/_look/january-2027/SEE-THESE/cinematic-jan10-archive/jan10-archive-02-archive.jpg",
+        "sha256": "4a3469b18b72f7bce657d8b02fcacdff7fc4e4a45cc6990c3154b7f9ee146928",
+        "size": [
+          1584,
+          2816
+        ],
+        "model": "x-ai/grok-imagine-image-2.0",
+        "reference": "01-reader",
+        "job_id": "1798409488",
+        "actual_cost_usd": 0.09
+      }
+    ]
+  },
+  "review_film": {
+    "status": "awaiting_review",
+    "headline": "AKASHIC RECORDS READING",
+    "watch_page": "assets/_look/january-2027/SEE-THESE/cinematic-jan10-archive/WATCH.html",
+    "audio": "silent",
+    "outputs": {
+      "vertical": {
+        "path": "assets/_look/january-2027/cinematic-jan10-archive/jan10-archive-review-vertical.mp4",
+        "sha256": "de45047f0e12d37f49e4789a6778b61e2eada812d5f81e6792ef01e2508e4299",
+        "width": 1080,
+        "height": 1920,
+        "duration_s": 18.0,
+        "has_audio": false,
+        "instagram_feed_safe": false
+      },
+      "feed": {
+        "path": "assets/_look/january-2027/cinematic-jan10-archive/jan10-archive-review-feed.mp4",
+        "sha256": "d6f81a29563b06cf47ac08dcf5d98f48e89a76ee5d7bcdb566e1ad0253cfd4f9",
+        "width": 1080,
+        "height": 1350,
+        "duration_s": 18.0,
+        "has_audio": false,
+        "instagram_feed_safe": true
+      }
+    },
+    "marks_s": {
+      "type_in": 7.708333333333333,
+      "type_out": 14.958333333333334,
+      "offerings_readable": 6.583333333333333
+    },
+    "loop_closed": true,
+    "takes": [
+      {
+        "shot": "t1-rise",
+        "job_id": "gen-vid-1798409502-T9Z3M5i4mwpXvkKZrRdT",
+        "actual_cost_usd": 0.86
+      },
+      {
+        "shot": "t2-book",
+        "job_id": "gen-vid-1798409505-fAqzxKDxxTbP3BxGf0o3",
+        "actual_cost_usd": 1.51
+      },
+      {
+        "shot": "t3-return",
+        "job_id": "gen-vid-1798409566-wU9UEuchdb3aAxF0UlWi",
+        "actual_cost_usd": 0.86
+      }
+    ],
+    "assembly_note": "Three continuous takes with no held frames. t1-rise and t3-return are upscaled from 720p."
+  }
 }

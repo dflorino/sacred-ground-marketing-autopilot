@@ -42,6 +42,8 @@ Cinematic mornings are little stories: a beginning, an unexpected discovery, a m
 
 The story is always linked to a practitioner or offering on that day, so it fits the energy of the day (Founder, December 27, 2026, 3:18 PM CT). Each proposed concept names that link.
 
+Keep the picture moving. A still pause in the middle of a film lasts no more than 2 seconds (Founder, December 27, 2026). A longer freeze looks like the video stopped, and people scrolling will not wait. Show the day's offerings over continuing motion.
+
 ### 5. Genuine seamless loops
 
 Design the ending with the beginning. The final frame reconnects with the opening frame, and typography leaves before the return. Review vertical and feed through three consecutive cycles. Full standard: [`CHECK-THIS-BEFORE-CINEMATIC-LOOP.md`](CHECK-THIS-BEFORE-CINEMATIC-LOOP.md).

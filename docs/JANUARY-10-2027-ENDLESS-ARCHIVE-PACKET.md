@@ -1,6 +1,6 @@
 # January 10, 2027 — The Endless Archive
 
-**Status:** Concept approved by the Founder on December 27, 2026. Storyboard and budget awaiting review. No spending authorized. Not scheduled.
+**Status:** Concept approved by the Founder on December 27, 2026. Film production approved for about $3.41. Created. Silent review film awaiting review. Not locked or scheduled.
 
 **Facts, live TEC December 27, 2026, America/Chicago:**
 - Divine Insight Sessions with Janel: Akashic Records or Angel Card Readings, Sunday, 1:00–5:00 PM. TEC 34882. `/book/janel/`
@@ -26,7 +26,7 @@ The link is Janel's Akashic Records readings.
 
 ## Storyboard
 
-One locked camera for the whole film. About 25 seconds.
+One continuous scene. About 18 seconds.
 
 ### 1. The ledger (0.0–2.0s)
 
@@ -40,11 +40,11 @@ The ceiling lifts away and the shelves climb floor after floor until they vanish
 
 A rolling ladder glides down the shelves. The librarian pulls out the burgundy book and hands it down to her. She takes it and smiles.
 
-### 4. The signature (10.0–20.0s)
+### 4. The signature (from 8.0s)
 
-She reads beneath the endless archive while Janel's session is on screen at the bottom, large and readable for about 10 seconds.
+Janel's session appears large at the bottom while the handoff and reading continue. There is no still pause.
 
-### 5. Closing time (20.0–25.0s)
+### 5. Closing time (12.0–18.0s)
 
 The type fades. She hands the book back and closes the ledger. The ladder rolls away and the shelves settle back down into the small reading room. The film returns to its opening frame.
 
@@ -77,7 +77,7 @@ Silent master. Vertical 1080 × 1920 and feed 1080 × 1350, each typeset separat
 
 ## Proposed production
 
-Estimates use the December 26 prices. Nothing is authorized yet.
+Estimates use the December 26 prices. The Founder approved this budget on December 27, 2026. The actual takes are listed below.
 
 1. Two reference stills: the reader in the small library, then the endless archive. About $0.17.
 2. The archive rises, 6 seconds, Premium Grok Imagine Video 1.5 at 1080p. About $1.51.
@@ -85,3 +85,19 @@ Estimates use the December 26 prices. Nothing is authorized yet.
 4. Closing time, 5 seconds at 720p, ending on the opening frame. About $0.72.
 
 Estimated total about $3.41. Type, timing, and both formats are finished locally.
+
+## Review film — December 27, 2026
+
+Watch page: `assets/_look/january-2027/SEE-THESE/cinematic-jan10-archive/WATCH.html`. Prompts are in `marketing/cinematic/jan10_archive_stills.py` and `marketing/cinematic/jan10_archive_takes.py`. Assembly is `marketing/cinematic/jan10_archive_film.py`.
+
+| Item | Length | Cost |
+|---|---|---|
+| Reader still | | $0.08 |
+| Archive still | | $0.09 |
+| The archive rises | 6s, 720p | $0.86 |
+| Her book | 6s, 1080p | $1.51 |
+| Closing time | 6s, 720p | $0.86 |
+
+Total $3.40. Further generation is closed.
+
+The first take was made at 720p so it could end exactly on the archive still and keep the same librarian. The film runs 18 seconds without a still pause. Janel's session is readable for about 6.5 seconds over the continuing action. The return is new forward action and ends on the opening frame.

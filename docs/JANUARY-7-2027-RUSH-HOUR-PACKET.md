@@ -122,3 +122,9 @@ Watch page: `assets/_look/january-2027/SEE-THESE/cinematic-jan7-rush-hour/WATCH.
 Total with stills $3.41. Further generation is closed.
 
 The film runs about 26 seconds. The offerings are fully readable for 10 seconds. The street is held on frame 36 of the first take. The man is cut out of the second take and placed on that held street, because the background in his take kept moving. He walks in and stands still. He does not straighten his jacket. The return is new forward action and ends on the opening frame.
+
+## Review film v2 — December 27, 2026
+
+The Founder found the pauses in the middle too long. v2 is a local recut of the same takes at no added cost. It runs about 11 seconds, no pause lasts more than 2 seconds, and the offerings stay readable for about 7 seconds over the continuing action. v1 is preserved.
+
+Watch page: `assets/_look/january-2027/SEE-THESE/cinematic-jan7-rush-hour/WATCH-v2.html`.
