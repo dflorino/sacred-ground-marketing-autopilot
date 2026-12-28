@@ -135,7 +135,7 @@ def fetch_tec_events(
     start: Optional[date] = None,
     end: Optional[date] = None,
     per_page: int = 50,
-    timeout: int = 30,
+    timeout: int = 90,
 ) -> List[Event]:
     """Pull upcoming events from The Events Calendar REST API."""
     cfg = settings()
@@ -163,6 +163,31 @@ def fetch_tec_events(
         raise RuntimeError("Unexpected TEC response shape")
 
     return [normalize_tec_event(e) for e in raw_events if e.get("id")]
+
+
+def fetch_tec_event(event_id: int, timeout: int = 90) -> Optional[Event]:
+    """Fetch one TEC event by id. Past occurrences may 404 after they end."""
+    cfg = settings()
+    base = str(cfg.get("tec_events_url") or "").rstrip("/")
+    if not base:
+        return None
+    url = f"{base}/{int(event_id)}"
+    req = urllib.request.Request(
+        url,
+        headers={"Accept": "application/json", "User-Agent": "SG-Marketing-Autopilot/1.0"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            payload = json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        if exc.code == 404:
+            return None
+        raise RuntimeError(f"TEC event {event_id} fetch failed: {exc}") from exc
+    except urllib.error.URLError as exc:
+        raise RuntimeError(f"TEC event {event_id} fetch failed: {exc}") from exc
+    if not isinstance(payload, dict) or not payload.get("id"):
+        return None
+    return normalize_tec_event(payload)
 
 
 def load_fixture_events(name: str = "sample_events.json") -> List[Event]:
