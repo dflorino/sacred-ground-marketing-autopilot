@@ -1,0 +1,98 @@
+{
+  "ok": true,
+  "built_at": "2026-12-26T19:42:18.611770-06:00",
+  "label": "RETIRED \u2014 COME IN ANYWAY. January 25 now has Linn 1\u20136. Do not schedule. Do not publish.",
+  "retired": true,
+  "retired_reason": "Founder December 29, 2026: remove the outdated COME IN ANYWAY concept. Live TEC 37384 is Astrology or Angel Communication With Linn, 1:00\u20136:00 PM.",
+  "retired_at": "2026-12-29",
+  "audio": "silent",
+  "paid_generation_usd": 0.0,
+  "source": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/refs/sacred-ground-storefront-lock.png",
+  "source_media_id": 21718,
+  "headline": "COME IN ANYWAY.",
+  "loop": {
+    "opening_frame": "Locked Sacred Ground storefront, door 160.",
+    "visual_transformation": "Winter light and snow arrive on the same building.",
+    "creative_payoff": "The windows warm. The door is the invitation.",
+    "promotional_reveal": "COME IN ANYWAY.",
+    "typography_exit": "Type fades out before the winter leaves.",
+    "return_mechanism": "Snow and winter light withdraw until the opening storefront returns.",
+    "final_frame": "The same locked storefront as the opening.",
+    "opening_final_relationship": "Same building, framing, door 160, and awning."
+  },
+  "vertical": {
+    "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan25-storefront/jan25-come-in-anyway-loop-vertical.mp4",
+    "frames": 360,
+    "raw_first_last_mae": 0.0,
+    "inspect": {
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 12.0,
+      "has_audio": false,
+      "instagram_feed_safe": false
+    }
+  },
+  "feed": {
+    "video": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan25-storefront/jan25-come-in-anyway-loop-feed.mp4",
+    "frames": 360,
+    "raw_first_last_mae": 0.0,
+    "inspect": {
+      "width": 1080,
+      "height": 1350,
+      "duration_s": 12.0,
+      "has_audio": false,
+      "instagram_feed_safe": true
+    }
+  },
+  "thumbs": {
+    "open": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan25-storefront/jan25-come-in-anyway-open.jpg",
+    "winter": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan25-storefront/jan25-come-in-anyway-winter.jpg",
+    "type": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan25-storefront/jan25-come-in-anyway-type.jpg",
+    "type-gone": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan25-storefront/jan25-come-in-anyway-type-gone.jpg",
+    "return": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan25-storefront/jan25-come-in-anyway-return.jpg",
+    "final": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan25-storefront/jan25-come-in-anyway-final.jpg",
+    "feed-open": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan25-storefront/jan25-come-in-anyway-feed-open.jpg",
+    "feed-type": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan25-storefront/jan25-come-in-anyway-feed-type.jpg",
+    "feed-final": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan25-storefront/jan25-come-in-anyway-feed-final.jpg"
+  },
+  "mobile": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/SEE-THESE/cinematic-jan25-storefront/jan25-come-in-anyway-facts-mobile.jpg",
+  "qa": {
+    "vertical": {
+      "open_final_mae": 1.791,
+      "three_cycle": {
+        "concat": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan25-storefront/qa-loop-vertical/three-cycles.mp4",
+        "joins": {
+          "cycle_1": {
+            "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan25-storefront/qa-loop-vertical/join-1-before.jpg",
+            "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan25-storefront/qa-loop-vertical/join-1-after.jpg",
+            "mae": 1.791
+          },
+          "cycle_2": {
+            "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan25-storefront/qa-loop-vertical/join-2-before.jpg",
+            "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan25-storefront/qa-loop-vertical/join-2-after.jpg",
+            "mae": 1.791
+          }
+        }
+      }
+    },
+    "feed": {
+      "open_final_mae": 1.987,
+      "three_cycle": {
+        "concat": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan25-storefront/qa-loop-feed/three-cycles.mp4",
+        "joins": {
+          "cycle_1": {
+            "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan25-storefront/qa-loop-feed/join-1-before.jpg",
+            "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan25-storefront/qa-loop-feed/join-1-after.jpg",
+            "mae": 1.987
+          },
+          "cycle_2": {
+            "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan25-storefront/qa-loop-feed/join-2-before.jpg",
+            "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan25-storefront/qa-loop-feed/join-2-after.jpg",
+            "mae": 1.987
+          }
+        }
+      }
+    }
+  },
+  "note": "Local loop from media 21718. No paid generation. Not scheduled. Not published. Not Founder-approved."
+}

@@ -1,0 +1,54 @@
+{
+  "campaign": "2027-01-12",
+  "cut": "loop-v2",
+  "status": "created_awaiting_review",
+  "scheduled_files_unchanged": true,
+  "paid_generation_usd": 0,
+  "method": "local return of the locked January 12 cut",
+  "outputs": {
+    "vertical": {
+      "path": "assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan12-reality-loop-v2-vertical.mp4",
+      "sha256": "d7c65a41c4da29607c2df8cc7fcdc069a34f920964dcc6b09ad91fdc46b0412e",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 18.0,
+      "has_audio": false,
+      "open_end_mae": 4.624,
+      "joins": {
+        "cycle_1": {
+          "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan12-reality-loop-v2-vertical-joins/join-1-before.jpg",
+          "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan12-reality-loop-v2-vertical-joins/join-1-after.jpg",
+          "mae": 4.326
+        },
+        "cycle_2": {
+          "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan12-reality-loop-v2-vertical-joins/join-2-before.jpg",
+          "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan12-reality-loop-v2-vertical-joins/join-2-after.jpg",
+          "mae": 4.326
+        }
+      },
+      "locked_source_sha256": "8aa42de22e3638f9ab8eb06ecfcf7d299a18fc6da8348dd062d1b65f783f0695"
+    },
+    "feed": {
+      "path": "assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan12-reality-loop-v2-feed.mp4",
+      "sha256": "b24ad865cde3c2b8b016d5a71195bae1ca787bbc7d5d82827f0ce0592aa45584",
+      "width": 1080,
+      "height": 1350,
+      "duration_s": 18.0,
+      "has_audio": false,
+      "open_end_mae": 5.115,
+      "joins": {
+        "cycle_1": {
+          "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan12-reality-loop-v2-feed-joins/join-1-before.jpg",
+          "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan12-reality-loop-v2-feed-joins/join-1-after.jpg",
+          "mae": 4.764
+        },
+        "cycle_2": {
+          "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan12-reality-loop-v2-feed-joins/join-2-before.jpg",
+          "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan7-reality-other-plans/jan12-reality-loop-v2-feed-joins/join-2-after.jpg",
+          "mae": 4.764
+        }
+      },
+      "locked_source_sha256": "b91c600947a38346e032dd9a1d6f030a24d211c569c56ae603dd633bde9065af"
+    }
+  }
+}

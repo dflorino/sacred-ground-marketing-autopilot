@@ -18,7 +18,15 @@
   "paid_generation_usd": 3.09,
   "audio": "silent",
   "loop_closed": false,
-  "loop_note": "Opening frame is already rippled. Ending frame does not match the opening. MAE 33.8. Reverse and visible crossfade stay banned. The Founder locked the white-type cut she watched. This is not a closed loop.",
+  "loop_note": "Scheduled locked files stay unchanged. Loop v2 is a local review cut awaiting Founder keep / fix / remake. Reverse and visible crossfade stay banned. Do not classify this film as finished until she reviews loop v2.",
+  "loop_review_cut": {
+    "cut": "loop-v2",
+    "status": "created_awaiting_review",
+    "vertical": "assets/_look/january-2027/SEE-THESE/cinematic-jan4-invisible-touch/jan4-invisible-touch-loop-v2-vertical.mp4",
+    "feed": "assets/_look/january-2027/SEE-THESE/cinematic-jan4-invisible-touch/jan4-invisible-touch-loop-v2-feed.mp4",
+    "paid_generation_usd": 0,
+    "scheduled_files_unchanged": true
+  },
   "type": {
     "color": "white",
     "font": "Avenir Next",

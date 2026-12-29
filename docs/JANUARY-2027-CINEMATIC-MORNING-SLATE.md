@@ -4,7 +4,7 @@
 **Month:** January 2027, first full cinematic production and performance evaluation month.  
 **Ceiling:** $50. Ceiling, not a spending target.  
 **Billable generation:** $0 until a named campaign and its budget are approved.  
-**Live calendar:** TEC, December 26, 2026. Live facts win.
+**Live calendar:** TEC, December 29, 2026. Live facts win. Linn is now on January 15 and January 25.
 
 January 1 fireworks stay. January 2 and January 3 stay unless separately authorized. January 6 further generation stays closed.
 
@@ -27,10 +27,9 @@ Premium Grok Imagine Video 1.5 is the preferred cinematic production model after
 | Preserved / closed | Jan 1, 2, 3, 6 | $0 new | $0.00 |
 | Premium multi-shot | Jan 9, 16, 24 | $6.00 | $18.00 |
 | Single-shot AI | Jan 4, 5, 8, 11, 12, 13, 14, 17, 20, 22, 27, 29 | $1.60 | $19.20 |
-| Local / interactive | Jan 15, 18, 19, 21, 23, 26, 28, 30, 31 | $0.09 if a new still is required | $0.81 |
+| Local / interactive | Jan 15, 18, 19, 21, 23, 25, 26, 28, 30, 31 | $0.09 if a new still is required | $0.90 |
 | Premium three-take | Jan 7, 10 | $3.41 | $6.82 |
-| Local storefront visit day | Jan 25 | $0.00 if media 21718 can carry the motion | $0.00 |
-| **Proposed January maximum** | **31 mornings** | | **$44.83** |
+| **Proposed January maximum** | **31 mornings** | | **$44.92** |
 
 Keep the rest of the $50 unspent unless a named morning needs it. December remaining room is a different month. A January film produced in December is a December expense.
 
@@ -64,7 +63,7 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 - **Replacement concept:** **THE INVISIBLE TOUCH.** Still dark water. An unseen touch. A golden ripple lights the water from within, then the surface returns.
 - **Method:** zero-cost local proof first. If she approves that proof and the cost, one silent premium take, then local type, lighting, and loop. No reverse. No crossfade.
 - **Max cost:** $1.60 additional. Approved December 26, 2026, 9:39 PM CT. This take billed $1.50. January 4 total $3.09.
-- **Take:** `assets/_look/january-2027/SEE-THESE/cinematic-jan4-invisible-touch/jan4-invisible-touch-locked-vertical.mp4`. White type. Loop not closed. Scheduled.
+- **Take:** `assets/_look/january-2027/SEE-THESE/cinematic-jan4-invisible-touch/jan4-invisible-touch-locked-vertical.mp4`. White type. Scheduled locked files unchanged. Loop v2 review cut awaits keep / fix. Not finished.
 - **Development:** [`JANUARY-4-2027-LITA-REIKI-PACKET.md`](JANUARY-4-2027-LITA-REIKI-PACKET.md). Founder lock, December 26, 2026, 10:31 PM CT, on the white-type cut. Scheduled for 9:00 AM CT. Not published.
 
 ### January 5 — Amber 12–5, Robert Cards 3–8.
@@ -128,7 +127,7 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 - **Concept:** **REALITY HAS OTHER PLANS.** Ordinary downtown winter street. Gravity reverses and playing cards rise. Moved here from January 7 because Robert is the only one who reads with a regular deck of playing cards. THE KNOT IN THE SHEET LETS GO is unused. Evening meditation stays in the caption.
 - **Method:** one master still, then one premium take, with local type.
 - **Max cost:** $1.60. Spent $1.59.
-- **Development:** [`JANUARY-7-2027-REALITY-HAS-OTHER-PLANS-PACKET.md`](JANUARY-7-2027-REALITY-HAS-OTHER-PLANS-PACKET.md). Scheduled for 9:00 AM CT.
+- **Development:** [`JANUARY-7-2027-REALITY-HAS-OTHER-PLANS-PACKET.md`](JANUARY-7-2027-REALITY-HAS-OTHER-PLANS-PACKET.md). Scheduled for 9:00 AM CT. Scheduled locked files unchanged. Loop v2 review cut awaits keep / fix. Not finished.
 
 ### January 13 — Tina, 12–5.
 
@@ -144,12 +143,13 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 - **Method:** single-shot cinematic.
 - **Max cost:** $1.60.
 
-### January 15 — Lisa Maria, Renee, Crafting with Intentions.
+### January 15 — Linn, Lisa Maria, Renee, Crafting with Intentions.
 
-- **Facts:** Lisa Maria 4–7. Renee 5–8. Crafting with Intentions 7–8:30.
-- **Concept:** **THE THREAD TIES ITSELF.** An ordinary spool pays out a gold thread that writes a circle, then a knot. Evening making, not a craft-fair flyer.
+- **Facts, live December 29, 2026:** Linn TEC 37383, 1–6. Lisa Maria 4–7. Renee 5–8. Crafting with Intentions 7–8:30. Public name Linn.
+- **Concept:** **THE SKY SITS DOWN AT THE TABLE.** Stars lower onto a paper chart. Then the evening gold thread writes one circle. Four names, equal type. THE THREAD TIES ITSELF is no longer the whole day.
 - **Method:** local motion.
 - **Max cost:** $0.09.
+- **Development:** [`JANUARY-2027-REMAINING-MORNING-CONCEPTS.md`](JANUARY-2027-REMAINING-MORNING-CONCEPTS.md). Awaiting concept approval. Not generated.
 
 ### January 16 — Adie, Rose, Cheryl, Robert.
 
@@ -215,13 +215,14 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 - **Max cost:** $0 new paid generation.
 - **Development:** [`JANUARY-24-2027-SELENITE-BIRD-PACKET.md`](JANUARY-24-2027-SELENITE-BIRD-PACKET.md). Founder lock, December 26, 2026, 7:38 PM CT, on the looping cut. Scheduled for 9:00 AM CT. Not published.
 
-### January 25 — no published events.
+### January 25 — Linn, 1–6.
 
-- **Facts:** live TEC returned 0 events.
-- **Concept:** **COME IN ANYWAY.** Door 160. Storefront media 21718 only. Winter light. The shop is the event. No invented practitioner.
-- **Method:** local motion on the locked storefront, dressed for winter. Not a new facade.
-- **Max cost:** $0.00 if the locked photo can carry the motion; otherwise $0.09 only if a new still is truly required.
-- **Status:** the locked photo is nearly square. A vertical plate from it either cuts door 160 or invents sky and sidewalk. That local cut is not ready for review. A paid winter storefront would need a named approval. Not scheduled. Not published.
+- **Facts, live December 29, 2026:** Astrology or Angel Communication With Linn. TEC 37384. 1:00–6:00 PM. Only published event that day.
+- **Retired:** **COME IN ANYWAY.** January 25 is no longer empty. Do not schedule or publish that storefront cut.
+- **Concept:** **THE CHART LEAVES THE PAGE.** A paper birth chart. One constellation lifts off the page as a small moving light, then returns.
+- **Method:** local motion.
+- **Max cost:** $0.09 if a new still is required.
+- **Development:** [`JANUARY-2027-REMAINING-MORNING-CONCEPTS.md`](JANUARY-2027-REMAINING-MORNING-CONCEPTS.md). Awaiting concept approval. Not generated. Not scheduled.
 
 ### January 26 — Amber, Robert, Meditation.
 
@@ -265,6 +266,8 @@ Keep the rest of the $50 unspent unless a named morning needs it. December remai
 - **Concept:** **THE MONTH CLOSES THE BOOK.** The January 10 book returns as a different object and a different motion: it closes, and the last page stays lit. Not a reused January 10 film.
 - **Method:** local recomposition only if the January 10 source can become a new morning. Otherwise a new local still.
 - **Max cost:** $0.09.
+
+Remaining morning storyboards: [`JANUARY-2027-REMAINING-MORNING-CONCEPTS.md`](JANUARY-2027-REMAINING-MORNING-CONCEPTS.md). Consolidated status: [`JANUARY-2027-CONSOLIDATED-SCHEDULE.md`](JANUARY-2027-CONSOLIDATED-SCHEDULE.md).
 
 ## Do not
 

@@ -1,6 +1,6 @@
 # 2027 night schedule — proposed
 
-**Status:** prepared December 27, 2026 for Founder review. **Not active.** The plates are approved and locked. None is uploaded or scheduled.
+**Status:** prepared December 27, 2026 for Founder review. **Not active.** The plates are approved and locked. None is uploaded or scheduled. Activation review, December 29, 2026: [`NIGHT-SCHEDULE-2027-ACTIVATION-REVIEW.md`](NIGHT-SCHEDULE-2027-ACTIVATION-REVIEW.md).
 
 Each plate publishes at 8:00 PM America/Chicago the night before its occasion, on Facebook, Instagram, TikTok, and Threads. The caption opens with a tomorrow line.
 

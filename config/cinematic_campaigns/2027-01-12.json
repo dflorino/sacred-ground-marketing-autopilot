@@ -15,7 +15,15 @@
   "paid_generation_usd": 1.59,
   "audio": "silent",
   "loop_closed": false,
-  "loop_note": "Opening and ending do not match. Open/end MAE 20.446. Reverse and visible crossfade stay banned. The Founder approved scheduling this film.",
+  "loop_note": "Scheduled locked files stay unchanged. Loop v2 is a local review cut awaiting Founder keep / fix / remake. Reverse and visible crossfade stay banned. Do not classify this film as finished until she reviews loop v2.",
+  "loop_review_cut": {
+    "cut": "loop-v2",
+    "status": "created_awaiting_review",
+    "vertical": "assets/_look/january-2027/SEE-THESE/cinematic-jan7-reality-other-plans/jan12-reality-loop-v2-vertical.mp4",
+    "feed": "assets/_look/january-2027/SEE-THESE/cinematic-jan7-reality-other-plans/jan12-reality-loop-v2-feed.mp4",
+    "paid_generation_usd": 0,
+    "scheduled_files_unchanged": true
+  },
   "type": {
     "color": "#FFC63F",
     "font": "Avenir Next",

@@ -1,0 +1,54 @@
+{
+  "campaign": "2027-01-04",
+  "cut": "loop-v2",
+  "status": "created_awaiting_review",
+  "scheduled_files_unchanged": true,
+  "paid_generation_usd": 0,
+  "method": "local return of the locked white-type cut",
+  "outputs": {
+    "vertical": {
+      "path": "assets/_look/january-2027/cinematic-jan4-invisible-touch/jan4-invisible-touch-loop-v2-vertical.mp4",
+      "sha256": "ab2f0ee3518b66cd5934b1d4dc2342cc56849815273982dd02b6b4342168af71",
+      "width": 1080,
+      "height": 1920,
+      "duration_s": 7.73,
+      "has_audio": false,
+      "open_end_mae": 14.271,
+      "joins": {
+        "cycle_1": {
+          "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan4-invisible-touch/jan4-invisible-touch-loop-v2-vertical-joins/join-1-before.jpg",
+          "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan4-invisible-touch/jan4-invisible-touch-loop-v2-vertical-joins/join-1-after.jpg",
+          "mae": 14.332
+        },
+        "cycle_2": {
+          "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan4-invisible-touch/jan4-invisible-touch-loop-v2-vertical-joins/join-2-before.jpg",
+          "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan4-invisible-touch/jan4-invisible-touch-loop-v2-vertical-joins/join-2-after.jpg",
+          "mae": 14.255
+        }
+      },
+      "locked_source_sha256": "03aa971a58e96743e64d0378539901d6ee13eb84201dee123f5e6a0c10a21f54"
+    },
+    "feed": {
+      "path": "assets/_look/january-2027/cinematic-jan4-invisible-touch/jan4-invisible-touch-loop-v2-feed.mp4",
+      "sha256": "c4d2cae4f5df3689280cb76b1c256989510d0057a57a0ab596790223fa784b43",
+      "width": 1080,
+      "height": 1350,
+      "duration_s": 7.73,
+      "has_audio": false,
+      "open_end_mae": 19.936,
+      "joins": {
+        "cycle_1": {
+          "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan4-invisible-touch/jan4-invisible-touch-loop-v2-feed-joins/join-1-before.jpg",
+          "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan4-invisible-touch/jan4-invisible-touch-loop-v2-feed-joins/join-1-after.jpg",
+          "mae": 19.936
+        },
+        "cycle_2": {
+          "before": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan4-invisible-touch/jan4-invisible-touch-loop-v2-feed-joins/join-2-before.jpg",
+          "after": "/Users/deneene/Projects/sacred-ground-marketing-autopilot/assets/_look/january-2027/cinematic-jan4-invisible-touch/jan4-invisible-touch-loop-v2-feed-joins/join-2-after.jpg",
+          "mae": 19.91
+        }
+      },
+      "locked_source_sha256": "4a79472c04f3395df181544e8c704a79f4f097b67d649d976735535c122c03aa"
+    }
+  }
+}
