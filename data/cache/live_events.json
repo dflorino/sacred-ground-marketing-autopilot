@@ -3,711 +3,18 @@
   "site": "https://shopsacredground.com",
   "events": [
     {
-      "id": 25389,
-      "title": "Angel & Quick Astrology Readings with Lin Bufelli",
-      "description": "Connect with uplifting, heart-centered guidance through Angel Readings and Quick Astrology Readings with Lin Bufelli. Whether you’re seeking clarity, encouragement, or insight into the energies shaping your life, Lin offers supportive messages that are easy to receive and act on. Choose an Angel Card Reading, a Quick Astrology Reading, or blend both to explore your questions from more than one perspective. Each session is warm, intuitive, and tailored to what you need in the moment.",
+      "id": 34867,
+      "title": "Tina’s Intuitive Tarot, Runes & Reiki Experience",
+      "description": "Every session with Tina is uniquely guided by your needs, intentions, and the energy of the moment. Whether you are seeking clarity through Tarot, insight from the ancient wisdom of the Runes, healing through Reiki, or a personalized blend of all three, Tina creates a customized experience designed to support your journey. Some clients come with specific questions and receive intuitive guidance through Tarot and Rune readings. Others seek relaxation, energetic balance, and renewal through Reiki. Many choose a combination of modalities, allowing insight and healing to work together in a deeply meaningful way. Available in 30 or 60-minute sessions, each appointment is thoughtfully tailored to provide the guidance, perspective, and energetic support that best serves you. Whether you’re navigating a life transition, seeking answers, or simply looking to reconnect with yourself, Tina offers a welcoming space for exploration, healing, and discovery.",
       "excerpt": "",
-      "url": "https://shopsacredground.com/book/linn/",
-      "start_date": "2026-08-16 12:00:00",
-      "end_date": "2026-08-16 17:00:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "America/New_York",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_blend-these-angel-card-readin_1765490396.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$55 – $99",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 23838,
-      "title": "Reiki Share Free Community Event",
-      "description": "Reiki Share Join our Reiki Share gathering, a welcoming space for both experienced practitioners and those curious about energy healing. This community-centered event offers an opportunity to give and receive Reiki in a supportive, heart-centered environment while connecting with others on a healing path. Whether you are a Reiki Master, newly certified practitioner, or simply interested in experiencing Reiki energy, all are welcome. Participants will have the chance to practice, exchange healing energy, ask questions, and deepen their understanding of Reiki in a relaxed and nurturing setting. Come recharge, connect, and experience the power of collective healing energy within a compassionate community. Join our Reiki Share gathering, a welcoming space for both experienced practitioners and those curious about energy healing. This community-centered event offers an opportunity to give and receive Reiki in a supportive, heart-centered environment while connecting with others on a healing path. Whether you are a Reiki Master, newly certified practitioner, or simply interested in experiencing Reiki energy, all are welcome. Participants will have the chance to practice, exchange healing energy, ask questions, and deepen their understanding of Reiki in a relaxed and nurturing setting. Come recharge, connect, and experience the power of collective healing energy within a compassionate community.",
-      "excerpt": "",
-      "url": "https://shopsacredground.com/event/reiki-share-free-community-event-3/",
-      "start_date": "2026-08-16 15:00:00",
-      "end_date": "2026-08-16 17:00:00",
-      "all_day": false,
-      "featured": true,
-      "timezone": "America/New_York",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_mystical-reiki-share-with-a-gl_1767925832.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "Free",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 23853,
-      "title": "Lisa Maria Intuitive Tarot",
-      "description": "Step into a calm, intuitive space where the cards help you better understand what you’re moving through. Lisa Maria’s readings bring clarity, reassurance, and meaningful insight. Choose 30 or 60 minutes.",
-      "excerpt": "",
-      "url": "/book/lisa-maria/",
-      "start_date": "2026-08-17 12:00:00",
-      "end_date": "2026-08-17 17:00:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "America/New_York",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/tarot-9.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$55 – $99",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 24594,
-      "title": "Astrology & Tarot With Lisa",
-      "description": "Astrology & Tarot with Lisa Enjoy a personalized session that blends the wisdom of astrology with the insight of tarot. Choose a full hour and divide your time between both modalities, exploring your birth chart, current planetary influences, and the guidance the cards have to offer. A beautiful way to gain clarity, confirmation, and perspective on your path.",
-      "excerpt": "",
-      "url": "/book/lisa/",
-      "start_date": "2026-08-18 12:00:00",
-      "end_date": "2026-08-18 17:00:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "UTC-5",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Celestial-astrology-chart-with_1762837314.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 24179,
-      "title": "Amber | Customized Therapeutic Massage Sessions",
-      "description": "Give your body the reset it deserves. Amber offers personalized therapeutic massage designed to release tension, restore balance, and support your overall well-being.",
-      "excerpt": "",
-      "url": "/book/amber/",
-      "start_date": "2026-08-18 12:00:00",
-      "end_date": "2026-08-18 17:00:00",
+      "url": "/tina-3/",
+      "start_date": "2026-12-30 12:00:00",
+      "end_date": "2026-12-30 17:00:00",
       "all_day": false,
       "featured": false,
       "timezone": "America/Chicago",
       "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Restorative-Touch-Abstract-Bo_1766408817.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$2 – $166",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 19980,
-      "title": "Meditation Free Community Event",
-      "description": "Step away from the noise and into shared stillness. Each week, a different skilled practitioner brings a unique tone, intention, and insight to our meditation experience. To honor the peaceful environment, doors close promptly at 7:05 p.m. Please arrive early and allow extra time for parking. Our practitioners graciously take love donations and they are warmly appreciated. If you would like to shop, we invite you to do so before or after the session. Thank you for honoring our shared space.",
-      "excerpt": "",
-      "url": "https://shopsacredground.com/event/meditation-free-community-event-2/",
-      "start_date": "2026-08-18 19:00:00",
-      "end_date": "2026-08-18 20:00:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "UTC-5",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Close-up-intimate-view-of-a-sm_1762732993.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "Free",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 24247,
-      "title": "Tina’s Tarot & Rune Sessions",
-      "description": "Receive guidance through the wisdom of Tarot and the ancient symbols of the Runes. Tina blends intuition with time-honored divination tools to help bring clarity, perspective, and insight to your questions. Available in 30 or 60-minute sessions.",
-      "excerpt": "",
-      "url": "https://shopsacredground.com/tina/",
-      "start_date": "2026-08-19 12:00:00",
-      "end_date": "2026-08-19 18:00:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "America/New_York",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/d9804f91-3cae-4125-8b3d-39db0437237a.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$55",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 24225,
-      "title": "Free Community Educational Night",
-      "description": "Join us for our Free Community Educational Night an evening of learning, connection, and spiritual growth. Each month features a different topic and guide, offering fresh insight into the practices and tools that support your journey. These gatherings are free and open to all. Come with an open heart and a curious mind no experience necessary. This month’s topic will be announced soon check back for details.",
-      "excerpt": "",
-      "url": "https://shopsacredground.com/event/free-community-educational-night-2/",
-      "start_date": "2026-08-19 19:00:00",
-      "end_date": "2026-08-19 20:30:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "America/New_York",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/sg-educational-night-generic.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "Free",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 23983,
-      "title": "Tarot with Adie",
-      "description": "In a Tarot session with Adie, the cards become a mirror—revealing patterns, possibilities, and the deeper truths beneath the surface. Clients often leave with a clearer understanding of what they are feeling and where they are meant to go next.",
-      "excerpt": "",
-      "url": "/book/adie/",
-      "start_date": "2026-08-20 12:00:00",
-      "end_date": "2026-08-20 17:00:00",
-      "all_day": false,
-      "featured": true,
-      "timezone": "America/New_York",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Beautiful-tarot-and-oracle-car_1763320027.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$55 – $99",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 24139,
-      "title": "Tai Chi Gung with Sherry Gurley",
-      "description": "Move, breathe, and reconnect with Tai Chi Gung. Sherry Gurley guides this gentle, flowing practice that builds strength, eases tension, and cultivates a calm, centered mind—no experience needed.",
-      "excerpt": "",
-      "url": "https://shopsacredground.com/sherry/",
-      "start_date": "2026-08-20 12:00:00",
-      "end_date": "2026-08-20 13:00:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "America/New_York",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/4070F231-3AB2-455E-BD7F-551A261CDF52.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$20",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 22827,
-      "title": "TarotHeads With Andre Free Community Event",
-      "description": "TarotHeads with Andre is a free monthly community night for anyone curious about tarot, intuition, symbolism, and spiritual exploration. Gather with fellow seekers for an engaging evening of conversation, card discussion, shared insight, and deeper connection in a welcoming, judgment-free space.",
-      "excerpt": "",
-      "url": "https://shopsacredground.com/event/tarotheads-with-andre-free-community-event-2/",
-      "start_date": "2026-08-20 19:00:00",
-      "end_date": "2026-08-20 21:00:00",
-      "all_day": false,
-      "featured": true,
-      "timezone": "UTC-5",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/Screenshot-2026-05-17-at-8.22.18-AM.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "Free",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 23897,
-      "title": "Keeper of the Cards: Robert",
-      "description": "There’s something captivating about the way Robert works. Using only a traditional deck of playing cards, he draws on a gift that has been passed down through three generations—translating symbols, patterns, and timing into clear, grounded insight.",
-      "excerpt": "",
-      "url": "/book/robert/",
-      "start_date": "2026-08-21 13:00:00",
-      "end_date": "2026-08-21 18:30:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "America/New_York",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/Screenshot-2025-12-20-at-5.00.19-PM.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$55 – $99",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 22000,
-      "title": "Vibrational Chakra Healing With Kate",
-      "description": "Vibrational Chakra Healing with Kate Realign your energy centers in a session that blends sound, vibration, and intuitive energy work. Kate helps clear what’s stagnant so you can feel balanced, grounded, and clear.",
-      "excerpt": "",
-      "url": "/book/kate-chakra/",
-      "start_date": "2026-08-21 14:00:00",
-      "end_date": "2026-08-21 17:00:00",
-      "all_day": false,
-      "featured": true,
-      "timezone": "UTC-5",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Seven-glowing-chakra-energy-ce_1764775438.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$99.00",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 22219,
-      "title": "Sacred Creations – A Monthly Creative & Spiritual Gathering",
-      "description": "Sacred Creations – A Monthly Creative & Spiritual Gathering Come to one event or come to all Join us for Sacred Creations , a heart-centered monthly Friday evening series devoted to creativity, connection, and soulful inspiration. Designed as a peaceful and uplifting experience, each gathering invites you to slow down, reconnect with your inner wisdom, and express your spirit through intentional, hands-on creation. During these special evenings, participants will craft meaningful pieces infused with purpose — whether for personal reflection, energetic support, or simply the joy of creating in a welcoming community space. No experience is necessary. Just bring your curiosity, an open heart, and perhaps a friend to share in the experience. Sacred Creations is more than an art night — it is a gentle ritual of self-care, mindfulness, and spiritual nourishment. Surrounded by the calming energy of Sacred Ground, you’ll enjoy a relaxing atmosphere where creativity flows naturally and inspiration unfolds in beautiful and unexpected ways. First Gathering: Friday, March 27 • 7:00–8:30 PM 2026 Schedule: March 27 April 24 May 22 June 26 July 24 August 21 Come create, connect, and leave feeling renewed, inspired, and energetically aligned.",
-      "excerpt": "",
-      "url": "/book/karen-creations/",
-      "start_date": "2026-08-21 19:00:00",
-      "end_date": "2026-08-21 20:30:00",
-      "all_day": false,
-      "featured": true,
-      "timezone": "UTC-5",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/d42573b8-b256-4564-995a-e9c284b50526.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$33.00",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 24029,
-      "title": "Tarot with Adie",
-      "description": "Tarot with Adie With over 40 years of experience reading tarot, Adie offers thoughtful and intuitive guidance to help bring clarity, insight, and a deeper understanding of life’s questions and possibilities.",
-      "excerpt": "",
-      "url": "/book/adie/",
-      "start_date": "2026-08-22 11:00:00",
-      "end_date": "2026-08-22 15:00:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "America/New_York",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/tarot-13.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$55 – $99",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 24265,
-      "title": "Shaman Medium Melissa",
-      "description": "Melissa – Shamanic Medium If you’ve been feeling stuck, disconnected, or searching for clarity, Melissa offers a space where things begin to make sense again. Through her work as a shamanic medium, she connects with Spirit and your energy field to bring forward messages, release what’s heavy, and help you feel more balanced and clear. Her sessions are calm, supportive, and deeply insightful—meeting you exactly where you are.",
-      "excerpt": "",
-      "url": "/book/melissa/",
-      "start_date": "2026-08-22 11:00:00",
-      "end_date": "2026-08-22 14:00:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "UTC-5",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Andean-mountain-peaks-with-con_1764776305.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$99",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 23941,
-      "title": "Keeper of the Cards: Robert",
-      "description": "Working with a traditional 52-card oracle deck, Robert offers grounded and insightful readings that look ahead to the energies unfolding in your life. His readings explore patterns and possibilities across three distinct timelines — 3 days, 3 weeks, and 3 months",
-      "excerpt": "",
-      "url": "/book/robert/",
-      "start_date": "2026-08-22 15:00:00",
-      "end_date": "2026-08-22 19:30:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "America/New_York",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Standard-52-card-playing-deck_1764775808.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$55 – $99",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 24612,
-      "title": "Soul Guidance Through Channeled Poetry with Lisa Seyring",
-      "description": "We warmly welcome Lisa Seyring as a new practitioner at Sacred Ground, now offering 30-minute intuitive poem readings. Step into a gentle, heart-centered experience where divine guidance is shared through the healing power of spontaneous poetry. In these 30-minute sessions, Lisa channels insightful messages in the form of a personalized poem, created in the moment just for you. These sacred words carry a unique energetic vibration designed to help you reconnect with your inner truth, align with the wisdom of your heart, and experience a deeper sense of coherence with Love. Each reading offers clarity, comfort, and soulful perspective — a beautiful invitation to listen beyond the mind and receive guidance from within. BIO: Lisa Seyring is devoted to giving voice to the profound wisdom of the heart. With a natural gift for insight, she supports individuals in moving beyond mental noise and into expanded heart awareness. Through intuitive perception and soul-centered guidance, Lisa helps clients shift perspective and see life through a more compassionate and empowered lens. Her sessions often include channeled poetic messages and vocal healing transmissions that gently illuminate emotional patterns and long-held beliefs. Drawing on her studies in metaphysics and various healing modalities, Lisa meets both the analytical mind and the emotional body with sensitivity and depth. By guiding clients through an inner “archeological” exploration of emotions, Lisa helps release stagnant energy and create space for new foundations rooted in truth and self-love. As an intuitive poet, she crafts healing medicine through words — offering insight, freedom, and renewed joy. It is her honor to support others in awakening to the infinite wisdom that lives within their own hearts.",
-      "excerpt": "",
-      "url": "https://shopsacredground.com/lisa-poetry/",
-      "start_date": "2026-08-23 12:00:00",
-      "end_date": "2026-08-23 17:00:00",
-      "all_day": false,
-      "featured": true,
-      "timezone": "UTC-5",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/71b020f7-5503-4e03-8b2a-6a0716510305.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 23855,
-      "title": "Lisa Maria Intuitive Tarot",
-      "description": "Need clarity? Lisa Maria’s Tarot readings provide intuitive guidance that helps you see your situation more clearly and move forward with confidence. 30 min = quick insight | 60 min = deeper dive",
-      "excerpt": "",
-      "url": "/book/lisa-maria/",
-      "start_date": "2026-08-24 12:00:00",
-      "end_date": "2026-08-24 17:00:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "America/New_York",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/tarot-7.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$55 – $99",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 24181,
-      "title": "Amber | Customized Therapeutic Massage Sessions",
-      "description": "Amber offers a deeply restorative, results-driven massage experience tailored to meet your body exactly where it is. Blending Swedish, Thai, Deep Tissue, and Warm Bamboo techniques, each session is intuitively customized—designed to release tension, improve mobility, and bring your body back into balance. Amber offers a range of healing touch therapies within each session, including Deep Tissue for releasing chronic tension and stubborn knots, Thai Massage for assisted stretching, energy flow, and full-body reset, Swedish Massage for gentle relaxation and nervous system support, and restorative bodywork that helps the body unwind on a deeper level. Warm bamboo tools may be incorporated to enhance circulation and deliver more effective muscle release. Her work not only addresses physical tension, but can also support the release of stored stress and trauma held within the body—helping clients feel more grounded, at ease, and reconnected. Each session is created with care, skill, and presence—leaving clients feeling restored, lighter, and profoundly relieved. 30-minute chair sessions ($60) are ideal for quick relief—perfect for neck, shoulders, and upper back tension. 45-minute sessions ($90) allow for more focused therapeutic work, addressing specific areas of tightness or stress. 60-minute sessions ($125) offer a full-body experience, combining relaxation and targeted muscle release. 90-minute sessions ($166) provide the most comprehensive treatment—supporting deeper release, full-body integration, and lasting results. When booking, please select your session length. Your massage style and focus will be customized during your appointment.",
-      "excerpt": "",
-      "url": "/book/amber/",
-      "start_date": "2026-08-25 12:00:00",
-      "end_date": "2026-08-25 17:00:00",
-      "all_day": false,
-      "featured": true,
-      "timezone": "America/New_York",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Restorative-Touch-Abstract-Bo_1766408767.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$2 – $166",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 24596,
-      "title": "Astrology & Tarot With Lisa",
-      "description": "Looking for both cosmic insight and intuitive guidance? In a one-hour session, Lisa can combine astrology and tarot, tailoring the experience to your interests and questions. Spend part of your time exploring astrological themes and part receiving a tarot reading for a well-rounded look at the energies shaping your journey.",
-      "excerpt": "",
-      "url": "/book/lisa/",
-      "start_date": "2026-08-25 12:00:00",
-      "end_date": "2026-08-25 17:00:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "UTC-5",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Intuitive-tarot-cards-floating_1762837337.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 19978,
-      "title": "Meditation Free Community Event",
-      "description": "Step away from the noise and into shared stillness. Each week, a different skilled practitioner brings a unique tone, intention, and insight to our meditation experience. To honor the peaceful environment, doors close promptly at 7:05 p.m. Please arrive early and allow extra time for parking. Our practitioners graciously take love donations and they are warmly appreciated. If you would like to shop, we invite you to do so before or after the session. Thank you for honoring our shared space.",
-      "excerpt": "",
-      "url": "https://shopsacredground.com/event/meditation-free-community-event/",
-      "start_date": "2026-08-25 19:00:00",
-      "end_date": "2026-08-25 20:00:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "UTC-5",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Close-up-intimate-view-of-a-sm_1762732993.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "Free",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 24249,
-      "title": "Tina’s Tarot & Rune Sessions",
-      "description": "Step into the wisdom of the cards and the ancient language of the runes. Tina’s Tarot & Rune Sessions provide a sacred space for reflection, guidance, and deeper understanding. Whether seeking answers, confirmation, or a fresh perspective, these personalized sessions combine intuition and timeless symbolism to help illuminate your path. Available in 30 or 60-minute sessions.",
-      "excerpt": "",
-      "url": "https://shopsacredground.com/tina/",
-      "start_date": "2026-08-26 12:00:00",
-      "end_date": "2026-08-26 18:00:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "America/New_York",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/7347a0c3-962d-4a9f-b568-4b831db9a7e2.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$55",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 24620,
-      "title": "Soul Alignment w/ Karen: Intuitive Energy Reiki or Akashic Record Reading",
-      "description": "Step into a personalized experience of balance, clarity, and renewal with Soul Alignment. Karen offers a selection of powerful modalities—Reiki for deep energetic restoration, Akashic Record Readings for soul-level insight, and Aura Imaging for a visual reflection of your energy field and chakra balance. There’s no need to decide in advance. Karen intuitively guides each session based on what you need in the moment, creating a deeply customized and aligned experience. If you choose Aura Imaging, you’ll receive a before-and-after comparison that captures your energetic shift, offering both insight and validation. Grounded yet highly intuitive, Karen’s work blends ancient wisdom with modern energy practices—helping you reconnect, realign, and move forward with greater clarity and ease. Please select your session length when booking: 30 or 60 minutes. Your modality will be chosen and tailored during your appointment.",
-      "excerpt": "",
-      "url": "https://shopsacredground.com/karen/",
-      "start_date": "2026-08-26 19:00:00",
-      "end_date": "2026-08-26 22:00:00",
-      "all_day": false,
-      "featured": true,
-      "timezone": "UTC-5",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Mystical-Akashic-Records-libra_1763937124.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$55 – $99",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 23985,
-      "title": "Tarot with Adie",
-      "description": "With over 40 years of experience, Adie offers intuitive Tarot readings that bring clarity, perspective, and meaningful insight. 30 minutes for focused guidance | 60 minutes for deeper exploration.",
-      "excerpt": "",
-      "url": "/book/adie/",
-      "start_date": "2026-08-27 12:00:00",
-      "end_date": "2026-08-27 17:00:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "America/New_York",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/98e11e87-adaa-4088-ba84-29d26f0069eb.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$55 – $99",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 24141,
-      "title": "Tai Chi Gung with Sherry Gurley",
-      "description": "Join Sherry Gurley for Tai Chi Gung, an accessible energy-movement practice that improves balance, mobility, and inner calm. Come as you are and leave feeling grounded and refreshed.",
-      "excerpt": "",
-      "url": "https://shopsacredground.com/sherry/",
-      "start_date": "2026-08-27 12:00:00",
-      "end_date": "2026-08-27 13:00:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "America/New_York",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/4070F231-3AB2-455E-BD7F-551A261CDF52.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$20",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 22656,
-      "title": "Quantum Alignment Series With Eve",
-      "description": "8/27 – Quantum Flow: Living in Alignment The final session in the Quantum Alignment Series brings everything together. This class focuses on integration—helping you apply what you’ve learned and move through life with greater ease, clarity, and flow. Whether you’ve attended one session or the full series, this experience supports a deeper sense of alignment and forward movement.",
-      "excerpt": "",
-      "url": "/book/eve-quantum-class/",
-      "start_date": "2026-08-27 19:00:00",
-      "end_date": "2026-08-27 21:00:00",
-      "all_day": false,
-      "featured": true,
-      "timezone": "UTC-5",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/f8b3d068-4500-4950-b8ff-acafaa9904fe.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$55.00",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 24608,
-      "title": "The Reflexology Reset: Restorative Wellness w/ Cheryl",
-      "description": "Restore balance, reduce stress, and support your body’s natural healing through the relaxing practice of reflexology. Cheryl’s nurturing approach helps promote relaxation, improve energy flow, and leave you feeling refreshed, grounded, and renewed.",
-      "excerpt": "",
-      "url": "https://shopsacredground.com/cheryl-2/",
-      "start_date": "2026-08-28 11:00:00",
-      "end_date": "2026-08-28 15:00:00",
-      "all_day": false,
-      "featured": true,
-      "timezone": "UTC-5",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Reflexology-foot-chart-showing_1763319843.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$99",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 23899,
-      "title": "Keeper of the Cards: Robert",
-      "description": "If you’re looking for clarity without having to explain your situation, Robert offers a truly unique approach. Using a regular deck of playing cards, he reads what’s already present in your energy and what’s beginning to unfold.",
-      "excerpt": "",
-      "url": "/book/robert/",
-      "start_date": "2026-08-28 13:00:00",
-      "end_date": "2026-08-28 18:30:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "America/New_York",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/832C7C83-B4AA-4EAD-8CD7-8682D0162DEA.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$55 – $99",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 25557,
-      "title": "Tarot With Andre",
-      "description": "Night Tarot with Andre offers a quieter, more intuitive reading experience designed for reflection, clarity, and insight. As the evening settles in, the cards often reveal deeper patterns and perspectives that are easier to access in stillness. Available in 30 or 60 minute sessions.",
-      "excerpt": "",
-      "url": "/book/andre-tarot/",
-      "start_date": "2026-08-28 18:00:00",
-      "end_date": "2026-08-28 22:00:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "America/Chicago",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/8D1780CA-4611-4790-90F1-88F161D8A839.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$55",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 24031,
-      "title": "Tarot with Adie",
-      "description": "Tarot with Adie Drawing on more than four decades of tarot experience, Adie provides compassionate readings that can illuminate challenges, confirm feelings, and reveal new perspectives on your path.",
-      "excerpt": "",
-      "url": "/book/adie/",
-      "start_date": "2026-08-29 11:00:00",
-      "end_date": "2026-08-29 15:00:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "America/New_York",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/0da21043-ae5b-4008-aba0-935762cffb12.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$55 – $99",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 24267,
-      "title": "Shaman Medium Melissa",
-      "description": "Melissa walks between worlds, carrying the wisdom of the ancients and the voice of Spirit. As a shaman and medium, she weaves together sacred medicine and divine connection, guiding you into the realms where healing and insight await. Her sessions open the doorway to messages from guides and loved ones, dissolve energetic blockages, and restore balance to the soul.",
-      "excerpt": "",
-      "url": "/book/melissa/",
-      "start_date": "2026-08-29 11:00:00",
-      "end_date": "2026-08-29 14:00:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "UTC-5",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Andean-mountain-peaks-with-con_1764776305.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$99",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 23943,
-      "title": "Keeper of the Cards: Robert",
-      "description": "Keeper of the Cards: Robert A third-generation card reader, Robert interprets a traditional deck of playing cards while you shuffle. Explore insights into the next 3 days, 3 weeks, and 3 months.",
-      "excerpt": "",
-      "url": "/book/robert/",
-      "start_date": "2026-08-29 15:00:00",
-      "end_date": "2026-08-29 19:30:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "America/New_York",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Classic-playing-cards-fanned-o_1764775825.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$55 – $99",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 25482,
-      "title": "Oracle of the Stones: A Reading with Diane",
-      "description": "Diane’s Oracle Stone Readings offer clear, intuitive insight through the use of sacred stones, each chosen to reflect what’s happening beneath the surface. This session helps you gain perspective, direction, and a better understanding of your current situation. 30 minutes – quick, focused clarity 60 minutes – deeper exploration and guidance Select your session length at booking.",
-      "excerpt": "",
-      "url": "/book/diane/",
-      "start_date": "2026-08-30 12:00:00",
-      "end_date": "2026-08-30 17:00:00",
-      "all_day": false,
-      "featured": true,
-      "timezone": "America/New_York",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/77814afa-b3e0-40d9-9f09-6eac1983179d.png"
+        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Array-of-mystical-oracle-stone_1763319955.jpg"
       },
       "categories": [],
       "tags": [],
@@ -717,18 +24,102 @@
       }
     },
     {
-      "id": 26068,
-      "title": "Integrated Energy Healing with Mary: Reiki • Cranial Sacral • Intuitive Guidance",
-      "description": "Experience a rare fusion of science, spirit, and subtle energy in Mary’s transformative healing sessions. Blending the restorative flow of Reiki, the gentle precision of Cranial Sacral Therapy, and the clarity of Intuitive Readings, Mary creates a deeply attuned experience that addresses the whole person—body, mind, and soul. Each session begins with energetic calibration and gentle cranial touch to release physical tension and nervous system strain. As balance returns, Mary channels intuitive insight to illuminate patterns and emotions held beneath the surface, offering clarity and direction for your next steps.",
+      "id": 30297,
+      "title": "We’re Closed — Happy New Year",
+      "description": "Sacred Ground is closed Friday, January 1 for New Year’s Day. We’re closed. Happy New Year. shopsacredground.com · 847-749-3922",
       "excerpt": "",
-      "url": "https://shopsacredground.com/mary/",
-      "start_date": "2026-08-30 11:00:00",
-      "end_date": "2026-08-30 14:00:00",
-      "all_day": false,
+      "url": "https://shopsacredground.com/event/were-closed-happy-new-year-2027/",
+      "start_date": "2027-01-01 00:00:00",
+      "end_date": "2027-01-01 23:59:59",
+      "all_day": true,
       "featured": false,
       "timezone": "America/Chicago",
       "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Reiki-healing-hands-hovering-o_1764776353.png"
+        "url": "https://shopsacredground.com/wp-content/uploads/sg-morning-flyer-2027-01-01-newyear-closed.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 31765,
+      "title": "Tarot with Adie",
+      "description": "Adie’s Tarot sessions offer a space to pause, reflect, and reconnect with your path. Her intuitive guidance brings clarity and a deeper understanding of your next steps. Available in 30 or 60 minutes. Leave with a clearer perspective and renewed sense of direction.",
+      "excerpt": "",
+      "url": "/book/adie/",
+      "start_date": "2027-01-02 11:00:00",
+      "end_date": "2027-01-02 15:00:00",
+      "all_day": false,
+      "featured": true,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/ai-generated-Sacred-Ground-Tarot-THE-STAR-1788890729.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$55 – $99",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 28975,
+      "title": "New Year Vision Quest & Burning Bowl Ceremony",
+      "description": "A gift from our hearts to yours…. Honor the past. Embrace the present. Welcome the possibilities. Join us at SACRED GROUND for a New Year Vision Quest and Burning Bowl Ceremony, a meaningful journey of reflection, connection, and renewal. Together, we will honor the experiences and lessons of the past year, reconnect with ourselves in the present moment, and open our hearts to receive a vision, blessings and possibilities of the year ahead. Through the Burning Bowl, guided reflection, and intention setting, we will create space for new beginnings and discover what we wish to carry forward into 2027. Honor where you’ve been. Embrace where you are. Envision where you’re going. Love donations appreciated. Registration required to save a space. Walk-ins welcome if space allows.",
+      "excerpt": "",
+      "url": "https://shopsacredground.com/karen-burning-bowl/",
+      "start_date": "2027-01-02 14:00:00",
+      "end_date": "2027-01-02 16:30:00",
+      "all_day": false,
+      "featured": true,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/Screenshot_2026-10-04_at_7.48.16_PM-d560b58c-1647-4ca1-b103-fee86c5808e7.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "Free",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 32021,
+      "title": "Keeper of the Cards: Robert",
+      "description": "Keeper of the Cards: Robert No tarot required. Robert reads a traditional deck of playing cards, sharing intuitive guidance for the coming days, weeks, and months.",
+      "excerpt": "",
+      "url": "/book/robert/",
+      "start_date": "2027-01-02 15:00:00",
+      "end_date": "2027-01-02 19:30:00",
+      "all_day": false,
+      "featured": true,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/832C7C83-B4AA-4EAD-8CD7-8682D0162DEA.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$55 – $99",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 36419,
+      "title": "Integrated Energy Healing with Mary: Reiki • Cranial Sacral • Intuitive Guidance",
+      "description": "Integrated Energy Healing with Mary: Reiki • Cranial Sacral • Intuitive Guidance. Sundays Jan–May 2027. Reiki room held.",
+      "excerpt": "",
+      "url": "/mary/",
+      "start_date": "2027-01-03 11:00:00",
+      "end_date": "2027-01-03 14:00:00",
+      "all_day": false,
+      "featured": true,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Reiki-healing-hands-hovering-o_1764776353.jpg"
       },
       "categories": [],
       "tags": [],
@@ -738,60 +129,18 @@
       }
     },
     {
-      "id": 26073,
-      "title": "Tina’s Intuitive Tarot, Runes & Reiki Experience",
-      "description": "Every session with Tina is uniquely guided by your needs, intentions, and the energy of the moment. Whether you are seeking clarity through Tarot, insight from the ancient wisdom of the Runes, healing through Reiki, or a personalized blend of all three, Tina creates a customized experience designed to support your journey. Some clients come with specific questions and receive intuitive guidance through Tarot and Rune readings. Others seek relaxation, energetic balance, and renewal through Reiki. Many choose a combination of modalities, allowing insight and healing to work together in a deeply meaningful way. Available in 30 or 60-minute sessions, each appointment is thoughtfully tailored to provide the guidance, perspective, and energetic support that best serves you. Whether you’re navigating a life transition, seeking answers, or simply looking to reconnect with yourself, Tina offers a welcoming space for exploration, healing, and discovery.",
-      "excerpt": "",
-      "url": "/tina-3/",
-      "start_date": "2026-08-31 12:00:00",
-      "end_date": "2026-08-31 17:00:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "America/Chicago",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Reiki-healing-energy-visualiza_1762922335.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$55 – $99.00",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 24183,
-      "title": "Amber | Customized Therapeutic Massage Sessions",
-      "description": "Unwind with a customized therapeutic massage from Amber. Each session is tailored to your body’s needs—easing tension, improving circulation, and leaving you deeply relaxed and restored.",
-      "excerpt": "",
-      "url": "/book/amber/",
-      "start_date": "2026-09-01 12:00:00",
-      "end_date": "2026-09-01 17:00:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "America/New_York",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Professional-massage-table-in_1763322651.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$2 – $166",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 26140,
+      "id": 34881,
       "title": "Divine Insight Sessions with Janel: Akashic Records or Angel Card Readings",
       "description": "Step beyond logic and into luminous clarity with Janel’s Divine Insight Sessions—your choice of an Akashic Records Reading or an Angel Card Reading, each designed to unlock profound guidance from higher realms. Customize your session based on what you need most. Through the Akashic Records, Janel helps you access the “Book of Your Soul,” revealing patterns, past-life influences, and future potentials shaping your path today. Prefer a gentler, more symbolic connection? Her Angel Card Readings offer direct, heart-centered messages that bring reassurance, direction, and alignment to your daily life. 30-minute sessions are ideal for focused guidance—perfect for a clear question, immediate insight, or a concise Akashic or Angel Card experience. 60-minute sessions allow for a deeper, more expansive exploration, offering greater depth within the Akashic Records, extended intuitive dialogue, or a more layered and immersive reading experience. When booking, please select your session length (30 or 60 minutes). The modality—Akashic Records or Angel Card Reading—can be chosen at the time of your appointment. Whether you’re seeking clarity, confirmation, or a broader perspective, this is where insight meets the soul—and guidance becomes tangible.",
       "excerpt": "",
       "url": "/book/janel/",
-      "start_date": "2026-09-01 13:00:00",
-      "end_date": "2026-09-01 17:00:00",
+      "start_date": "2027-01-03 13:00:00",
+      "end_date": "2027-01-03 17:00:00",
       "all_day": false,
-      "featured": false,
+      "featured": true,
       "timezone": "America/Chicago",
       "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Mystical-akashic-records-with_1762837133.png"
+        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Mystical-akashic-records-with_1762837133.jpg"
       },
       "categories": [],
       "tags": [],
@@ -801,18 +150,102 @@
       }
     },
     {
-      "id": 14767,
-      "title": "Free Community Meditation",
-      "description": "Step away from the noise and into shared stillness. Each week, a different skilled practitioner brings a unique tone, intention, and insight to our meditation experience. To honor the peaceful environment, doors close promptly at 7:05 p.m. Please arrive early and allow extra time for parking. Our practitioners graciously take love donations and they are warmly appreciated. If you would like to shop, we invite you to do so before or after the session. Thank you for honoring our shared space.",
+      "id": 36537,
+      "title": "Reiki with Rose Using the Energies of the Ankh & Archangels",
+      "description": "Ankh Life Force Alignment Those who know Rose know that the spaces she creates are unlike any other. There is a quiet reverence, a sense of peace, and a palpable sacredness that begins the moment you enter the room. This next evolution of her practice is an invitation to experience the gifts of her journey—and perhaps awaken something that has always been waiting within you. After a profound journey through Egypt, Rose returned home with a deepened connection to her healing work. Immersed in the energy of ancient temples & pyramids, timeless spiritual traditions, and the enduring symbolism of the Ankh—the Key of Life—she came home carrying something that is difficult to put into words. Some experiences are learned. Others are remembered. The wisdom, presence, and sacredness Rose encountered have naturally woven themselves into the healing practice she has lovingly cultivated for years. Through Reiki, crystals, tuning forks, healing sound, sacred oils, and the symbolism of the Ankh, she creates a deeply intentional space where healing is invited, balance is restored, and the spirit is gently supported.",
       "excerpt": "",
-      "url": "https://shopsacredground.com/event/free-community-meditation-7/",
-      "start_date": "2026-09-01 19:00:00",
-      "end_date": "2026-09-01 20:00:00",
+      "url": "https://shopsacredground.com/book/rose/",
+      "start_date": "2027-01-03 15:00:00",
+      "end_date": "2027-01-03 18:00:00",
+      "all_day": false,
+      "featured": true,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/rose-egyptian-energy.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$99",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 36905,
+      "title": "Reiki with Lita",
+      "description": "Reiki with Lita Take time to rest, release, and restore with a Reiki session with Lita. Reiki is a gentle energy healing practice that supports balance in mind, body, and spirit. In this one-to-one session, you can settle in, breathe, and receive calming support for stress, clarity, and overall well-being. No previous Reiki experience is needed. Arrive in comfortable clothing and give yourself a little space afterward to integrate. Location: Sacred Ground Appointments: Book your time online",
+      "excerpt": "",
+      "url": "/book/lita-reiki/",
+      "start_date": "2027-01-04 13:00:00",
+      "end_date": "2027-01-04 16:00:00",
       "all_day": false,
       "featured": false,
-      "timezone": "UTC-5",
+      "timezone": "America/Chicago",
       "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Close-up-intimate-view-of-a-sm_1762732993.png"
+        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Reiki-healing-hands-hovering-o_1764776353.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$55 – $99",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 35129,
+      "title": "Amber | Customized Therapeutic Massage Sessions",
+      "description": "Amber’s results-driven bodywork blends therapeutic technique with genuine care. Whether you’re recovering from stress, tension, or the everyday grind, your session is shaped around what your body needs most.",
+      "excerpt": "",
+      "url": "/book/amber/",
+      "start_date": "2027-01-05 12:00:00",
+      "end_date": "2027-01-05 17:00:00",
+      "all_day": false,
+      "featured": true,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Inner-Knowing-Portal-cosmic_1766408120.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$125 – $166",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 32023,
+      "title": "Keeper of the Cards: Robert",
+      "description": "Keeper of the Cards: Robert No tarot required. Robert reads a traditional deck of playing cards, sharing intuitive guidance for the coming days, weeks, and months.",
+      "excerpt": "",
+      "url": "/book/robert/",
+      "start_date": "2027-01-05 15:00:00",
+      "end_date": "2027-01-05 20:00:00",
+      "all_day": false,
+      "featured": false,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/Screenshot-2026-06-26-at-10.02.13-AM.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$55 – $99",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 31697,
+      "title": "Meditation Free Community Event",
+      "description": "Rose will lead this week’s free community meditation. Step away from the noise and into shared stillness. Each week, a different skilled practitioner brings a unique tone, intention, and insight to our meditation experience. To honor the peaceful environment, doors close promptly at 7:05 p.m. Please arrive early and allow extra time for parking. Our practitioners graciously take love donations and they are warmly appreciated. If you would like to shop, we invite you to do so before or after the session. Thank you for honoring our shared space.",
+      "excerpt": "",
+      "url": "https://shopsacredground.com/event/meditation-free-community-event/",
+      "start_date": "2027-01-05 19:00:00",
+      "end_date": "2027-01-05 20:00:00",
+      "all_day": false,
+      "featured": false,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Close-up-intimate-view-of-a-sm_1762732993.jpg"
       },
       "categories": [],
       "tags": [],
@@ -822,39 +255,39 @@
       }
     },
     {
-      "id": 25497,
-      "title": "Ankh Lifeforce Alignment Reiki with Rose",
-      "description": "Ankh Life Force Alignment Those who know Rose know that the spaces she creates are unlike any other. There is a quiet reverence, a sense of peace, and a palpable sacredness that begins the moment you enter the room. This next evolution of her practice is an invitation to experience the gifts of her journey—and perhaps awaken something that has always been waiting within you. After a profound journey through Egypt, Rose returned home with a deepened connection to her healing work. Immersed in the energy of ancient temples & pyramids, timeless spiritual traditions, and the enduring symbolism of the Ankh—the Key of Life—she came home carrying something that is difficult to put into words. Some experiences are learned. Others are remembered. The wisdom, presence, and sacredness Rose encountered have naturally woven themselves into the healing practice she has lovingly cultivated for years. Through Reiki, crystals, tuning forks, healing sound, sacred oils, and the symbolism of the Ankh, she creates a deeply intentional space where healing is invited, balance is restored, and the spirit is gently supported.",
+      "id": 34868,
+      "title": "Tina’s Intuitive Tarot, Runes & Reiki Experience",
+      "description": "Every session with Tina is uniquely guided by your needs, intentions, and the energy of the moment. Whether you are seeking clarity through Tarot, insight from the ancient wisdom of the Runes, healing through Reiki, or a personalized blend of all three, Tina creates a customized experience designed to support your journey. Some clients come with specific questions and receive intuitive guidance through Tarot and Rune readings. Others seek relaxation, energetic balance, and renewal through Reiki. Many choose a combination of modalities, allowing insight and healing to work together in a deeply meaningful way. Available in 30 or 60-minute sessions, each appointment is thoughtfully tailored to provide the guidance, perspective, and energetic support that best serves you. Whether you’re navigating a life transition, seeking answers, or simply looking to reconnect with yourself, Tina offers a welcoming space for exploration, healing, and discovery.",
       "excerpt": "",
-      "url": "https://shopsacredground.com/book/rose/",
-      "start_date": "2026-09-02 12:00:00",
-      "end_date": "2026-09-02 17:00:00",
+      "url": "/tina-3/",
+      "start_date": "2027-01-06 12:00:00",
+      "end_date": "2027-01-06 17:00:00",
       "all_day": false,
-      "featured": false,
+      "featured": true,
       "timezone": "America/Chicago",
       "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Reiki-massage-therapy-sanctuar_1762881914.png"
+        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Array-of-mystical-oracle-stone_1763319955.jpg"
       },
       "categories": [],
       "tags": [],
-      "cost": "$99",
+      "cost": "$55 – $99.00",
       "venue": {
         "venue": "Sacred Ground"
       }
     },
     {
-      "id": 23987,
+      "id": 31768,
       "title": "Tarot with Adie",
-      "description": "Sit down with decades of wisdom. Adie’s Tarot readings offer calm, grounded insight to help you better understand where you are—and where you’re going. 30 or 60-minute sessions available.",
+      "description": "Adie’s Tarot sessions offer a space to pause, reflect, and reconnect with your path. Her intuitive guidance brings clarity and a deeper understanding of your next steps. Available in 30 or 60 minutes. Leave with a clearer perspective and renewed sense of direction.",
       "excerpt": "",
       "url": "/book/adie/",
-      "start_date": "2026-09-03 12:00:00",
-      "end_date": "2026-09-03 17:00:00",
+      "start_date": "2027-01-07 12:00:00",
+      "end_date": "2027-01-07 17:00:00",
       "all_day": false,
       "featured": false,
-      "timezone": "America/New_York",
+      "timezone": "America/Chicago",
       "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ecb69035-9fd9-4651-ae06-a95df106465e.png"
+        "url": "https://shopsacredground.com/wp-content/uploads/ai-generated-Sacred-Ground-Tarot-THE-STAR-1788890729.jpg"
       },
       "categories": [],
       "tags": [],
@@ -864,18 +297,18 @@
       }
     },
     {
-      "id": 24143,
+      "id": 36324,
       "title": "Tai Chi Gung with Sherry Gurley",
-      "description": "Discover a gentle yet powerful practice designed to restore balance, strengthen the body, and quiet the mind. Guided by Sherry Gurley, Certified Tai Chi Gung Instructor and Quantum Biofeedback Practitioner, this class combines slow, flowing movements with intentional breath and energy awareness.",
+      "description": "Move, breathe, and reconnect with Tai Chi Gung. Sherry Gurley guides this gentle, flowing practice that builds strength, eases tension, and cultivates a calm, centered mind—no experience needed.",
       "excerpt": "",
       "url": "https://shopsacredground.com/sherry/",
-      "start_date": "2026-09-03 12:00:00",
-      "end_date": "2026-09-03 13:00:00",
+      "start_date": "2027-01-07 12:00:00",
+      "end_date": "2027-01-07 13:00:00",
       "all_day": false,
       "featured": true,
-      "timezone": "America/New_York",
+      "timezone": "America/Chicago",
       "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/4070F231-3AB2-455E-BD7F-551A261CDF52.png"
+        "url": "https://shopsacredground.com/wp-content/uploads/4070F231-3AB2-455E-BD7F-551A261CDF52.jpg"
       },
       "categories": [],
       "tags": [],
@@ -885,123 +318,102 @@
       }
     },
     {
-      "id": 25517,
-      "title": "Reiki with Renee",
-      "description": "Love Donations Only Reiki with Renee Rest, recharge, and reconnect during a gentle Reiki session with Renee, a Reiki Master Teacher trained in Usui Reiki and Holy Fire® Reiki. Renee is offering these sessions for love donations while she gains additional hands-on experience and continues developing her practice. This offering also helps make Reiki accessible to community members regardless of their financial circumstances. No previous Reiki experience is needed. Come as you are, wearing comfortable clothing, and allow yourself time to receive. Location: Sacred Ground Payment: Love donation—give any amount that feels comfortable and meaningful to you.",
+      "id": 35880,
+      "title": "Beyond the Physical: Intuitive Mediumship With Lori",
+      "description": "Mediumship is a practice centered around connection, remembrance, and the belief that the bonds of love continue even after someone has passed. These private mediumship sessions are designed for individuals who would like the opportunity to connect with loved ones who have passed away in a peaceful, supportive, and grounded environment. Each 60-minute session begins with a few moments of grounding and energetic clearing, allowing you to settle into the space, quiet the outside world, and become present for the experience. From there, the medium will open to positive, loving spiritual energy and allow the connection to unfold naturally. Mediumship is not about forcing a particular person to appear or controlling exactly what comes through. Instead, the medium serves as a bridge, remaining receptive to impressions, feelings, images, memories, personalities, symbols, or messages that may arise during the session. When a connection is made, the intention is to provide meaningful information that helps you recognize and understand the loved one who may be coming forward. For many people, a mediumship session can be an opportunity for remembrance, reassurance, reflection, and even healing. Sometimes the most meaningful moments are found in small details—a familiar personality trait, a shared memory, a phrase, or a feeling that brings someone you love close to your heart again. The final 5–10 minutes of the session are reserved for debriefing, reflection, and questions. This gives you time to process what came through, talk about the experience, and leave feeling grounded and supported. Every session is unique, just as every relationship is unique. While a specific connection or message can never be guaranteed, each session is approached with respect, compassion, positive intention, and an open heart.",
+      "excerpt": "",
+      "url": "/book/lori-medium/",
+      "start_date": "2027-01-07 16:30:00",
+      "end_date": "2027-01-07 19:00:00",
+      "all_day": false,
+      "featured": false,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Ethereal-spirit-medium-connect_1763319692.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$55 – $111",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 35462,
+      "title": "Reiki with Renee Free Community Appointments (love Donations)",
+      "description": "Reiki with Renee Set aside some time to rest, breathe, and reconnect with yourself during a Reiki session with Renee. A Reiki Master Teacher trained in Usui Reiki and Holy Fire® Reiki, Renee brings a kind heart, intuitive presence, and gentle energy to every session. She is a longtime member of the Sacred Ground community who is known for her warmth, curiosity, and dedication to continued spiritual learning. Renee is currently offering sessions for love donations as she builds her practice and completes additional hands-on experience. This makes Reiki available to those who may not otherwise have access while giving Renee the opportunity to deepen her work as a practitioner. Unfortunately, people have been registering and not coming in. These appointment times are held for you, and when left empty, someone who really wants to see Renee and who could use it does not get a chance. If you register and do not call and do not show, your name goes on a list, and you will not be able to book any more free appointments. If this continues, we are going to have to start charging, and that hurts the whole community. No previous Reiki experience is necessary. Simply arrive as you are, wearing comfortable clothing and with an open mind. Payment: Love donation Location: Sacred Ground Appointments: Advance booking recommended",
       "excerpt": "",
       "url": "https://shopsacredground.com/book/renee/",
-      "start_date": "2026-09-03 17:00:00",
-      "end_date": "2026-09-03 20:00:00",
+      "start_date": "2027-01-07 17:00:00",
+      "end_date": "2027-01-07 20:00:00",
       "all_day": false,
       "featured": true,
       "timezone": "America/Chicago",
       "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/dfd9ba1d-47cb-4c67-95b1-de34a6fb480b.png"
+        "url": "https://shopsacredground.com/wp-content/uploads/dfd9ba1d-47cb-4c67-95b1-de34a6fb480b.jpg"
       },
       "categories": [],
       "tags": [],
-      "cost": "Love Donation",
+      "cost": "",
       "venue": {
         "venue": "Sacred Ground"
       }
     },
     {
-      "id": 25489,
-      "title": "The Reflexology Reset: Restorative Wellness w/ Cheryl",
-      "description": "Restore balance, reduce stress, and support your body’s natural healing through the relaxing practice of reflexology. Cheryl’s nurturing approach helps promote relaxation, improve energy flow, and leave you feeling refreshed, grounded, and renewed.",
+      "id": 37424,
+      "title": "Lisa Maria Intuitive Tarot and Somatic Healing",
+      "description": "With Lisa Maria at Sacred Ground, choose the session that meets you where you are: Intuitive Tarot or Somatic Healing. Intuitive Tarot opens a space of reflection and clarity. The cards—rich with symbolic wisdom—offer insight into your present moment and illuminate possibilities ahead. Lisa Maria’s calm, intuitive presence lets the messages unfold naturally, clear and easy to connect with. Thirty-minute sessions are ideal for one or two focused questions; sixty-minute sessions allow a deeper exploration of what is shifting. Somatic Healing is a one-hour, fully clothed session using tuning forks, intuitive awareness, and somatic listening within the biofield. Lisa Maria gently guides stagnant or overactive energy back toward balance, flow, and coherence. Each session is unique—some leave deeply relaxed, others with emotional release, clarity, or a lighter, more regulated sense of self. Book Tarot or Somatic Healing on her booking page. Both are offered during her Monday hours at Sacred Ground.",
       "excerpt": "",
-      "url": "https://shopsacredground.com/cheryl-2/",
-      "start_date": "2026-09-04 11:00:00",
-      "end_date": "2026-09-04 15:00:00",
+      "url": "/book/lisa-maria/",
+      "start_date": "2027-01-08 13:00:00",
+      "end_date": "2027-01-08 18:00:00",
       "all_day": false,
       "featured": true,
       "timezone": "America/Chicago",
       "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Reflexology-foot-chart-showing_1763319843.png"
+        "url": "https://shopsacredground.com/wp-content/uploads/lisa-maria-tarot-somatic-cosmic-v1.jpg"
       },
       "categories": [],
       "tags": [],
-      "cost": "$99",
+      "cost": "$55 – $125",
       "venue": {
         "venue": "Sacred Ground"
       }
     },
     {
-      "id": 23901,
-      "title": "Keeper of the Cards: Robert",
-      "description": "Robert – Intuitive Card Reader (Playing Card Readings) There is nothing complicated about the tools Robert uses—and that’s exactly what makes his work so extraordinary. With nothing more than a traditional deck of playing cards, Robert delivers readings that are clear, direct, and often astonishingly accurate. No elaborate spreads. No mystical theatrics. Just a method passed down through three generations, refined over time into something both simple and profoundly effective. What sets Robert apart is not just what he sees—it’s how he works. He asks no questions. You shuffle the cards. He begins to speak.",
+      "id": 36008,
+      "title": "Beyond the Physical: Intuitive Mediumship With Lori",
+      "description": "Mediumship is a practice centered around connection, remembrance, and the belief that the bonds of love continue even after someone has passed. These private mediumship sessions are designed for individuals who would like the opportunity to connect with loved ones who have passed away in a peaceful, supportive, and grounded environment. Each 60-minute session begins with a few moments of grounding and energetic clearing, allowing you to settle into the space, quiet the outside world, and become present for the experience. From there, the medium will open to positive, loving spiritual energy and allow the connection to unfold naturally. Mediumship is not about forcing a particular person to appear or controlling exactly what comes through. Instead, the medium serves as a bridge, remaining receptive to impressions, feelings, images, memories, personalities, symbols, or messages that may arise during the session. When a connection is made, the intention is to provide meaningful information that helps you recognize and understand the loved one who may be coming forward. For many people, a mediumship session can be an opportunity for remembrance, reassurance, reflection, and even healing. Sometimes the most meaningful moments are found in small details—a familiar personality trait, a shared memory, a phrase, or a feeling that brings someone you love close to your heart again. The final 5–10 minutes of the session are reserved for debriefing, reflection, and questions. This gives you time to process what came through, talk about the experience, and leave feeling grounded and supported. Every session is unique, just as every relationship is unique. While a specific connection or message can never be guaranteed, each session is approached with respect, compassion, positive intention, and an open heart.",
       "excerpt": "",
-      "url": "/book/robert/",
-      "start_date": "2026-09-04 13:00:00",
-      "end_date": "2026-09-04 18:30:00",
-      "all_day": false,
-      "featured": true,
-      "timezone": "America/New_York",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/Screenshot-2026-06-26-at-9.57.19-AM.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$55 – $99",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 26083,
-      "title": "Shaman Medium Melissa",
-      "description": "Melissa walks between worlds, carrying the wisdom of the ancients and the voice of Spirit. As a shaman and medium, she weaves together sacred medicine and divine connection, guiding you into the realms where healing and insight await. Her sessions open the doorway to messages from guides and loved ones, dissolve energetic blockages, and restore balance to the soul.",
-      "excerpt": "",
-      "url": "/book/melissa/",
-      "start_date": "2026-09-05 11:00:00",
-      "end_date": "2026-09-05 14:00:00",
+      "url": "/book/lori-medium/",
+      "start_date": "2027-01-08 16:00:00",
+      "end_date": "2027-01-08 19:00:00",
       "all_day": false,
       "featured": false,
       "timezone": "America/Chicago",
       "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Andean-mountain-peaks-with-con_1764776305.png"
+        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Ethereal-spirit-medium-connect_1763319692.jpg"
       },
       "categories": [],
       "tags": [],
-      "cost": "$99",
+      "cost": "$55 – $111",
       "venue": {
         "venue": "Sacred Ground"
       }
     },
     {
-      "id": 23945,
-      "title": "Keeper of the Cards: Robert",
-      "description": "There is nothing complicated about the tools Robert uses—and that’s exactly what makes his work so extraordinary. With nothing more than a traditional deck of playing cards, Robert delivers readings that are clear, direct, and often astonishingly accurate. No elaborate spreads. No mystical theatrics. Just a method passed down through three generations, refined over time into something both simple and profoundly effective. What sets Robert apart is not just what he sees—it’s how he works. He asks no questions. You shuffle the cards. He begins to speak. From the moment the reading starts, information",
+      "id": 28327,
+      "title": "”Awaken Your Intuition: Exploring Oracle and Tarot in a Sacred Space” With Lisa Maria",
+      "description": "This workshop is all about awakening your intuition, integrating card wisdom into daily life, and tapping into a vibrant community of like-minded individuals. Whether you’re a beginner or a returning participant, each class is designed to meet you where you are and expand your intuitive practice. Don’t have a deck? No worries! Extra decks will be available for you to explore. Start the new year with intention and clarity! Each session is a chance to set meaningful goals, manifest your desires, and align with your highest-self as you grow your intuitive practice. Mark your calendar! This inspiring workshop happens every first Friday of the month, so there’s always a new opportunity to awaken, connect, and discover. Reserve your spot today! Let’s awaken intuition together and enrich our personal journeys, making this year your most intuitive and inspired yet.",
       "excerpt": "",
-      "url": "/book/robert/",
-      "start_date": "2026-09-05 15:00:00",
-      "end_date": "2026-09-05 19:30:00",
+      "url": "/book/lisa-maria-class/",
+      "start_date": "2027-01-08 19:00:00",
+      "end_date": "2027-01-08 20:30:00",
       "all_day": false,
-      "featured": false,
-      "timezone": "America/New_York",
+      "featured": true,
+      "timezone": "America/Chicago",
       "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/Screenshot-2025-12-20-at-5.00.19-PM.png"
-      },
-      "categories": [],
-      "tags": [],
-      "cost": "$55 – $99",
-      "venue": {
-        "venue": "Sacred Ground"
-      }
-    },
-    {
-      "id": 24598,
-      "title": "Tarot With Andre",
-      "description": "Step into an evening of insight, symbolism, and possibility with Tarot with Andre . Whether you are seeking clarity around relationships, career, timing, personal growth, or simply feel drawn to explore what is unfolding beneath the surface, Andre’s readings are thoughtful, intuitive, and deeply grounded. Tarot has been used for centuries as a tool for reflection, guidance, and self-discovery. The earliest tarot decks appeared in 15th-century Italy , originally created as elaborate card games for the nobility. Over time, the imagery of the cards evolved into a rich symbolic language connected to archetypes, intuition, and the journey of the human experience. By the 18th and 19th centuries, tarot began to be used as a spiritual and intuitive practice, helping people better understand the energies, choices, and patterns present in their lives. Each card in the tarot deck carries layers of meaning. The Major Arcana explores the deeper themes and turning points of life, while the Minor Arcana often reflects the everyday situations, emotions, relationships, and decisions we encounter. A reading is not about predicting a fixed future—it is about illuminating what is present now, what may be influencing you, and where your path could lead depending on the choices you make. Andre creates a warm, welcoming space where messages can unfold naturally and without judgment. His readings often combine intuition, symbolism, and practical guidance, helping you leave with a clearer understanding of your circumstances and a deeper connection to your own inner knowing. Whether you are new to tarot or have been receiving readings for years, this experience offers the chance to pause, reflect, and reconnect with yourself in a meaningful way.",
-      "excerpt": "",
-      "url": "/book/andre-tarot/",
-      "start_date": "2026-09-05 18:00:00",
-      "end_date": "2026-09-05 22:00:00",
-      "all_day": false,
-      "featured": false,
-      "timezone": "UTC-5",
-      "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/tarot-8.png"
+        "url": "https://shopsacredground.com/wp-content/uploads/F9FE474F-4EB8-41C5-B5BB-C63EBDD80331.jpg"
       },
       "categories": [],
       "tags": [],
@@ -1011,22 +423,631 @@
       }
     },
     {
-      "id": 26142,
-      "title": "Crystal Connections With Janel",
-      "description": "Crystal Connections is an immersive gathering that blends crystal wisdom, intuitive development, and energetic literacy. This session is held during a deep winter threshold, a time traditionally associated with discernment, protection, and strengthening one’s energetic boundaries—especially important for empaths and sensitive souls. Janel weaves together crystal correspondences, subtle energy awareness, and intuitive practice, helping you understand why certain stones call to you and how to work with them intentionally. The experience includes discussion and a guided meditation, inviting clarity, grounding, and a felt sense of alignment that often continues as you explore the crystals afterward.",
+      "id": 31770,
+      "title": "Tarot with Adie",
+      "description": "Adie’s Tarot sessions offer a space to pause, reflect, and reconnect with your path. Her intuitive guidance brings clarity and a deeper understanding of your next steps. Available in 30 or 60 minutes. Leave with a clearer perspective and renewed sense of direction.",
       "excerpt": "",
-      "url": "https://shopsacredground.com/event/crystal-connections-with-janel/",
-      "start_date": "2026-09-06 14:00:00",
-      "end_date": "2026-09-06 15:30:00",
+      "url": "/book/adie/",
+      "start_date": "2027-01-09 11:00:00",
+      "end_date": "2027-01-09 15:00:00",
       "all_day": false,
       "featured": false,
       "timezone": "America/Chicago",
       "image": {
-        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_An-overhead-view-of-a-perfectl_1766407640.png"
+        "url": "https://shopsacredground.com/wp-content/uploads/ai-generated-Sacred-Ground-Tarot-THE-STAR-1788890729.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$55 – $99",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 28993,
+      "title": "Bend the Spoon, Bend the Mind With Lita",
+      "description": "What if your most powerful New Year’s tool isn’t a resolution, but an intention? Join us for a fun and engaging experience where you’ll get clear on what you want to create in the year ahead through meditation, reflection, and the surprising art of spoon bending. Discover how focused intention can help you break through limitations, shift your mindset, and step into the New Year with more purpose and possibility. In this 90-minute workshop, you’ll: • Create a powerful intention for the year ahead • Experience a guided meditation • Learn three spoon-bending techniques • Challenge limiting beliefs • Leave inspired, energized, and ready for your best year yet Bring your curiosity and an open mind. You may leave with a bent spoon and a whole new perspective.",
+      "excerpt": "",
+      "url": "https://shopsacredground.com/lita-bend-the-spoon/",
+      "start_date": "2027-01-09 13:00:00",
+      "end_date": "2027-01-09 14:30:00",
+      "all_day": false,
+      "featured": true,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/d4c60db9-c707-418a-a7e2-f8c82e92ef24.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$45",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 32025,
+      "title": "Keeper of the Cards: Robert",
+      "description": "Keeper of the Cards: Robert No tarot required. Robert reads a traditional deck of playing cards, sharing intuitive guidance for the coming days, weeks, and months.",
+      "excerpt": "",
+      "url": "/book/robert/",
+      "start_date": "2027-01-09 15:00:00",
+      "end_date": "2027-01-09 19:30:00",
+      "all_day": false,
+      "featured": false,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/Screenshot-2026-06-26-at-9.57.19-AM.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$55 – $99",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 36009,
+      "title": "Beyond the Physical: Intuitive Mediumship With Lori",
+      "description": "Mediumship is a practice centered around connection, remembrance, and the belief that the bonds of love continue even after someone has passed. These private mediumship sessions are designed for individuals who would like the opportunity to connect with loved ones who have passed away in a peaceful, supportive, and grounded environment. Each 60-minute session begins with a few moments of grounding and energetic clearing, allowing you to settle into the space, quiet the outside world, and become present for the experience. From there, the medium will open to positive, loving spiritual energy and allow the connection to unfold naturally. Mediumship is not about forcing a particular person to appear or controlling exactly what comes through. Instead, the medium serves as a bridge, remaining receptive to impressions, feelings, images, memories, personalities, symbols, or messages that may arise during the session. When a connection is made, the intention is to provide meaningful information that helps you recognize and understand the loved one who may be coming forward. For many people, a mediumship session can be an opportunity for remembrance, reassurance, reflection, and even healing. Sometimes the most meaningful moments are found in small details—a familiar personality trait, a shared memory, a phrase, or a feeling that brings someone you love close to your heart again. The final 5–10 minutes of the session are reserved for debriefing, reflection, and questions. This gives you time to process what came through, talk about the experience, and leave feeling grounded and supported. Every session is unique, just as every relationship is unique. While a specific connection or message can never be guaranteed, each session is approached with respect, compassion, positive intention, and an open heart.",
+      "excerpt": "",
+      "url": "/book/lori-medium/",
+      "start_date": "2027-01-09 16:00:00",
+      "end_date": "2027-01-09 19:00:00",
+      "all_day": false,
+      "featured": false,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Ethereal-spirit-medium-connect_1763319692.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$55 – $111",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 28330,
+      "title": "Sonic Fusion: Sound bath With Andre",
+      "description": "Driven by rhythm, vibration, and immersive sound, this experience gently shifts the brain out of mental overload and into a more expanded, intuitive state. Participants often describe vivid inner journeys, emotional release, heightened clarity, and a sense of deep connection that feels almost impossible to put into words. The energy in the room builds collectively, creating an atmosphere that is both grounding and otherworldly. Arrive early, settle in fully, and allow yourself to experience what unfolds beyond thought.",
+      "excerpt": "",
+      "url": "/book/andre-sound-healing/",
+      "start_date": "2027-01-09 19:00:00",
+      "end_date": "2027-01-09 20:30:00",
+      "all_day": false,
+      "featured": true,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_A-reclining-human-silhouette-p_1766409041.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$55",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 34882,
+      "title": "Divine Insight Sessions with Janel: Akashic Records or Angel Card Readings",
+      "description": "Step beyond logic and into luminous clarity with Janel’s Divine Insight Sessions—your choice of an Akashic Records Reading or an Angel Card Reading, each designed to unlock profound guidance from higher realms. Customize your session based on what you need most. Through the Akashic Records, Janel helps you access the “Book of Your Soul,” revealing patterns, past-life influences, and future potentials shaping your path today. Prefer a gentler, more symbolic connection? Her Angel Card Readings offer direct, heart-centered messages that bring reassurance, direction, and alignment to your daily life. 30-minute sessions are ideal for focused guidance—perfect for a clear question, immediate insight, or a concise Akashic or Angel Card experience. 60-minute sessions allow for a deeper, more expansive exploration, offering greater depth within the Akashic Records, extended intuitive dialogue, or a more layered and immersive reading experience. When booking, please select your session length (30 or 60 minutes). The modality—Akashic Records or Angel Card Reading—can be chosen at the time of your appointment. Whether you’re seeking clarity, confirmation, or a broader perspective, this is where insight meets the soul—and guidance becomes tangible.",
+      "excerpt": "",
+      "url": "/book/janel/",
+      "start_date": "2027-01-10 13:00:00",
+      "end_date": "2027-01-10 17:00:00",
+      "all_day": false,
+      "featured": false,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_blend-these-angel-card-readin_1765490396.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$55 – $99.00",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 35184,
+      "title": "Lisa Maria Intuitive Tarot and Somatic Healing",
+      "description": "With Lisa Maria at Sacred Ground, choose the session that meets you where you are: Intuitive Tarot or Somatic Healing. Intuitive Tarot opens a space of reflection and clarity. The cards—rich with symbolic wisdom—offer insight into your present moment and illuminate possibilities ahead. Lisa Maria’s calm, intuitive presence lets the messages unfold naturally, clear and easy to connect with. Thirty-minute sessions are ideal for one or two focused questions; sixty-minute sessions allow a deeper exploration of what is shifting. Somatic Healing is a one-hour, fully clothed session using tuning forks, intuitive awareness, and somatic listening within the biofield. Lisa Maria gently guides stagnant or overactive energy back toward balance, flow, and coherence. Each session is unique—some leave deeply relaxed, others with emotional release, clarity, or a lighter, more regulated sense of self. Book Tarot or Somatic Healing on her booking page. Both are offered during her Monday hours at Sacred Ground.",
+      "excerpt": "",
+      "url": "/book/lisa-maria/",
+      "start_date": "2027-01-11 12:00:00",
+      "end_date": "2027-01-11 17:00:00",
+      "all_day": false,
+      "featured": false,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/lisa-maria-tarot-somatic-cosmic-v1.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$55 – $125",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 35459,
+      "title": "Amber | Customized Therapeutic Massage Sessions",
+      "description": "Amber’s results-driven bodywork blends therapeutic technique with genuine care. Whether you’re recovering from stress, tension, or the everyday grind, your session is shaped around what your body needs most.",
+      "excerpt": "",
+      "url": "/book/amber/",
+      "start_date": "2027-01-12 12:00:00",
+      "end_date": "2027-01-12 17:00:00",
+      "all_day": false,
+      "featured": false,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Inner-Knowing-Portal-cosmic_1766408120.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$125 – $166",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 32027,
+      "title": "Keeper of the Cards: Robert",
+      "description": "Keeper of the Cards: Robert No tarot required. Robert reads a traditional deck of playing cards, sharing intuitive guidance for the coming days, weeks, and months.",
+      "excerpt": "",
+      "url": "/book/robert/",
+      "start_date": "2027-01-12 15:00:00",
+      "end_date": "2027-01-12 20:00:00",
+      "all_day": false,
+      "featured": false,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/Screenshot-2026-06-26-at-10.02.26-AM.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$55 – $99",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 31698,
+      "title": "Meditation Free Community Event",
+      "description": "Jeniffer will lead this week’s free community meditation. Step away from the noise and into shared stillness. Each week, a different skilled practitioner brings a unique tone, intention, and insight to our meditation experience. To honor the peaceful environment, doors close promptly at 7:05 p.m. Please arrive early and allow extra time for parking. Our practitioners graciously take love donations and they are warmly appreciated. If you would like to shop, we invite you to do so before or after the session. Thank you for honoring our shared space.",
+      "excerpt": "",
+      "url": "https://shopsacredground.com/event/meditation-free-community-event-2/",
+      "start_date": "2027-01-12 19:00:00",
+      "end_date": "2027-01-12 20:00:00",
+      "all_day": false,
+      "featured": false,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Close-up-intimate-view-of-a-sm_1762732993.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "Free",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 34869,
+      "title": "Tina’s Intuitive Tarot, Runes & Reiki Experience",
+      "description": "Every session with Tina is uniquely guided by your needs, intentions, and the energy of the moment. Whether you are seeking clarity through Tarot, insight from the ancient wisdom of the Runes, healing through Reiki, or a personalized blend of all three, Tina creates a customized experience designed to support your journey. Some clients come with specific questions and receive intuitive guidance through Tarot and Rune readings. Others seek relaxation, energetic balance, and renewal through Reiki. Many choose a combination of modalities, allowing insight and healing to work together in a deeply meaningful way. Available in 30 or 60-minute sessions, each appointment is thoughtfully tailored to provide the guidance, perspective, and energetic support that best serves you. Whether you’re navigating a life transition, seeking answers, or simply looking to reconnect with yourself, Tina offers a welcoming space for exploration, healing, and discovery.",
+      "excerpt": "",
+      "url": "/tina-3/",
+      "start_date": "2027-01-13 12:00:00",
+      "end_date": "2027-01-13 17:00:00",
+      "all_day": false,
+      "featured": false,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Array-of-mystical-oracle-stone_1763319955.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$55 – $99.00",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 31772,
+      "title": "Tarot with Adie",
+      "description": "Adie’s Tarot sessions offer a space to pause, reflect, and reconnect with your path. Her intuitive guidance brings clarity and a deeper understanding of your next steps. Available in 30 or 60 minutes. Leave with a clearer perspective and renewed sense of direction.",
+      "excerpt": "",
+      "url": "/book/adie/",
+      "start_date": "2027-01-14 12:00:00",
+      "end_date": "2027-01-14 17:00:00",
+      "all_day": false,
+      "featured": false,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/ai-generated-Sacred-Ground-Tarot-THE-STAR-1788890729.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$55 – $99",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 36325,
+      "title": "Tai Chi Gung with Sherry Gurley",
+      "description": "Move, breathe, and reconnect with Tai Chi Gung. Sherry Gurley guides this gentle, flowing practice that builds strength, eases tension, and cultivates a calm, centered mind—no experience needed.",
+      "excerpt": "",
+      "url": "https://shopsacredground.com/sherry/",
+      "start_date": "2027-01-14 12:00:00",
+      "end_date": "2027-01-14 13:00:00",
+      "all_day": false,
+      "featured": true,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/4070F231-3AB2-455E-BD7F-551A261CDF52.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$20",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 36453,
+      "title": "Reiki with Rose Using the Energies of the Ankh & Archangels",
+      "description": "Ankh Life Force Alignment Those who know Rose know that the spaces she creates are unlike any other. There is a quiet reverence, a sense of peace, and a palpable sacredness that begins the moment you enter the room. This next evolution of her practice is an invitation to experience the gifts of her journey—and perhaps awaken something that has always been waiting within you. After a profound journey through Egypt, Rose returned home with a deepened connection to her healing work. Immersed in the energy of ancient temples & pyramids, timeless spiritual traditions, and the enduring symbolism of the Ankh—the Key of Life—she came home carrying something that is difficult to put into words. Some experiences are learned. Others are remembered. The wisdom, presence, and sacredness Rose encountered have naturally woven themselves into the healing practice she has lovingly cultivated for years. Through Reiki, crystals, tuning forks, healing sound, sacred oils, and the symbolism of the Ankh, she creates a deeply intentional space where healing is invited, balance is restored, and the spirit is gently supported.",
+      "excerpt": "",
+      "url": "https://shopsacredground.com/book/rose/",
+      "start_date": "2027-01-14 16:00:00",
+      "end_date": "2027-01-14 19:00:00",
+      "all_day": false,
+      "featured": false,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/rose-egyptian-energy.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$99",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 29001,
+      "title": "Spirit 101: Foundations for Spiritual Connection With Eve",
+      "description": "Spirit 101: Foundations for Spiritual Connection is a five-class series designed to help you explore simple, meaningful ways to deepen your spiritual practice and become more aware of the energy within and around you. Through hands-on experiences, you’ll explore spiritual connection, energetic boundaries, creating supportive spaces, and using the senses as tools for greater awareness, balance, and connection. 1/14-Creating Your Spiritual Practice 1/28-Connecting with Your Spirit Team 2/11-Protecting Your Peace 2/25-Energy of Your Home & Personal Space 3/11-Energy of the Senses Creating Your Spiritual Practice: Explore simple, meaningful practices that can help you feel more grounded, centered, and connected. Learn how meditation, breathwork, intentions, mantras, journaling, and personal rituals can become part of a spiritual practice that feels supportive, natural, and realistic for your everyday life. Connecting with Your Spirit Team: Explore the many ways people experience spiritual guidance and connection. Learn about spirit guides, animal spirits, ancestors, signs, synchronicities, and intuitive awareness while discovering practices that can help you become more open to noticing and interpreting the guidance around you. Protecting Your Peace: Learn practical ways to create and maintain healthy energetic boundaries in everyday life. Explore grounding, clearing, visualization, emotional awareness, and simple reset techniques designed to help you feel more centered when life, people, or environments begin to feel overwhelming. Energy of Your Home & Personal Space: Discover how your surroundings can influence the way you feel. Explore ways to create a more intentional and supportive space using sound, crystals, color, scent, the elements, room-clearing practices, and simple rituals that help set the tone for your home or personal environment. Energy of the Senses: Discover how color, sound, scent, touch, and other sensory experiences can influence your mood, awareness, and personal energy. Explore simple ways to combine sensory tools with intention to create greater relaxation, balance, presence, and connection in your everyday life. Price: $55 per class Group session · attendance limit 20",
+      "excerpt": "",
+      "url": "https://shopsacredground.com/book/spirit-101/",
+      "start_date": "2027-01-14 19:00:00",
+      "end_date": "2027-01-14 21:00:00",
+      "all_day": false,
+      "featured": true,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/Spirit-101_-Spiritual-Connection-Workshop.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$55",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 37383,
+      "title": "Astrology or Angel Communication With Linn",
+      "description": "Astrology & Angel Communication with Linn Gain insight, clarity, and spiritual guidance through a personalized session with Linn. By exploring your unique birth chart, Linn reveals how the stars and planets influence your personality, emotions, relationships, and life path. Her intuitive approach helps illuminate both challenges and opportunities, offering valuable perspective for your journey ahead. In addition to astrology, Linn connects with your angels through your energy field, bringing forward messages of support, wisdom, and encouragement. These compassionate communications can help you find greater peace, direction, and confidence as you navigate life’s questions and transitions. Each session is tailored to your individual needs, creating a meaningful experience that blends astrological insight with divine guidance to support personal growth, self-discovery, and spiritual awakening.",
+      "excerpt": "",
+      "url": "https://shopsacredground.com/book/linn/",
+      "start_date": "2027-01-15 13:00:00",
+      "end_date": "2027-01-15 18:00:00",
+      "all_day": false,
+      "featured": true,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Zodiac-wheel-with-glowing-cons_1764775346.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$55 – $99",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 36594,
+      "title": "Lisa Maria Intuitive Tarot",
+      "description": "With Lisa Maria at Sacred Ground — Intuitive Tarot on Fridays. Intuitive Tarot opens a space of reflection and clarity. The cards—rich with symbolic wisdom—offer insight into your present moment and illuminate possibilities ahead. Lisa Maria’s calm, intuitive presence lets the messages unfold naturally, clear and easy to connect with. Thirty-minute sessions are ideal for one or two focused questions; sixty-minute sessions allow a deeper exploration of what is shifting. Friday hours: 1:00–6:00 PM Central. Book Intuitive Tarot on her booking page.",
+      "excerpt": "",
+      "url": "/book/lisa-maria-tarot/",
+      "start_date": "2027-01-15 16:00:00",
+      "end_date": "2027-01-15 19:00:00",
+      "all_day": false,
+      "featured": true,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/lisa-maria-tarot-somatic-cosmic-v1.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$55 – $125",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 35463,
+      "title": "Reiki with Renee Free Community Appointments (love Donations)",
+      "description": "Reiki with Renee Set aside some time to rest, breathe, and reconnect with yourself during a Reiki session with Renee. A Reiki Master Teacher trained in Usui Reiki and Holy Fire® Reiki, Renee brings a kind heart, intuitive presence, and gentle energy to every session. She is a longtime member of the Sacred Ground community who is known for her warmth, curiosity, and dedication to continued spiritual learning. Renee is currently offering sessions for love donations as she builds her practice and completes additional hands-on experience. This makes Reiki available to those who may not otherwise have access while giving Renee the opportunity to deepen her work as a practitioner. Unfortunately, people have been registering and not coming in. These appointment times are held for you, and when left empty, someone who really wants to see Renee and who could use it does not get a chance. If you register and do not call and do not show, your name goes on a list, and you will not be able to book any more free appointments. If this continues, we are going to have to start charging, and that hurts the whole community. No previous Reiki experience is necessary. Simply arrive as you are, wearing comfortable clothing and with an open mind. Payment: Love donation Location: Sacred Ground Appointments: Advance booking recommended",
+      "excerpt": "",
+      "url": "https://shopsacredground.com/book/renee/",
+      "start_date": "2027-01-15 17:00:00",
+      "end_date": "2027-01-15 20:00:00",
+      "all_day": false,
+      "featured": false,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/dfd9ba1d-47cb-4c67-95b1-de34a6fb480b.jpg"
       },
       "categories": [],
       "tags": [],
       "cost": "",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 33563,
+      "title": "Crafting with Intentions",
+      "description": "Begin the new year with purpose, creativity, and meaningful intentions. Join me for Crafting with Intentions: New Year Intention Jar, a hands-on spiritual crafting workshop where you’ll create a personalized keepsake to hold your hopes, dreams, and intentions throughout the coming year. Through a gentle guided meditation, you’ll reflect on what you wish to welcome into your life in 2027. You’ll then decorate and fill your glass intention jar with handwritten intentions, crystal chips symbolizing clarity, love and growth, lavender and rose petals representing peace and tenderness, and decorative twine with a personalized handwritten tag. Your finished jar will serve as a beautiful reminder of your intentions and the possibilities that lie ahead. No artistic experience is needed. All spiritual paths are welcome, and all supplies are included. Come create, connect, and begin the new year with intention.",
+      "excerpt": "",
+      "url": "/karen-creations/",
+      "start_date": "2027-01-15 19:00:00",
+      "end_date": "2027-01-15 20:30:00",
+      "all_day": false,
+      "featured": true,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/Screenshot-2026-12-29-at-12.55.52-PM.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$33",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 31774,
+      "title": "Tarot with Adie",
+      "description": "Adie’s Tarot sessions offer a space to pause, reflect, and reconnect with your path. Her intuitive guidance brings clarity and a deeper understanding of your next steps. Available in 30 or 60 minutes. Leave with a clearer perspective and renewed sense of direction.",
+      "excerpt": "",
+      "url": "/book/adie/",
+      "start_date": "2027-01-16 11:00:00",
+      "end_date": "2027-01-16 15:00:00",
+      "all_day": false,
+      "featured": true,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/ai-generated-Sacred-Ground-Tarot-THE-STAR-1788890729.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$55 – $99",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 36454,
+      "title": "Reiki with Rose Using the Energies of the Ankh & Archangels",
+      "description": "Ankh Life Force Alignment Those who know Rose know that the spaces she creates are unlike any other. There is a quiet reverence, a sense of peace, and a palpable sacredness that begins the moment you enter the room. This next evolution of her practice is an invitation to experience the gifts of her journey—and perhaps awaken something that has always been waiting within you. After a profound journey through Egypt, Rose returned home with a deepened connection to her healing work. Immersed in the energy of ancient temples & pyramids, timeless spiritual traditions, and the enduring symbolism of the Ankh—the Key of Life—she came home carrying something that is difficult to put into words. Some experiences are learned. Others are remembered. The wisdom, presence, and sacredness Rose encountered have naturally woven themselves into the healing practice she has lovingly cultivated for years. Through Reiki, crystals, tuning forks, healing sound, sacred oils, and the symbolism of the Ankh, she creates a deeply intentional space where healing is invited, balance is restored, and the spirit is gently supported.",
+      "excerpt": "",
+      "url": "https://shopsacredground.com/book/rose/",
+      "start_date": "2027-01-16 11:00:00",
+      "end_date": "2027-01-16 15:00:00",
+      "all_day": false,
+      "featured": false,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/rose-egyptian-energy.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$99",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 35697,
+      "title": "New Year Empowerment: Creating a Vision for 2027 With Cheryl K",
+      "description": "During this workshop we will review 2026, completing unfinished business, making space for the New Year, allowing us to enter 2027 with a fresh view, a clean slate. From this space ANYTHING is possible. Wishes, wishes, wishes…What do YOU want for the 2027 New Year? We will connect to our heart’s desire, providing an opening to create with intention. Following your inspiration is a gift to yourself and the world. Let’s create! This workshop will include guided meditation, tools and techniques, writing exercises, and group sharing. Initiate your growth period. Participants of this workshop often leave feeling: · Centered and grounded · Lighter, relieved · Inspired · Focused and energized Fee $125 Price: $125 Group session · attendance limit 25",
+      "excerpt": "",
+      "url": "https://shopsacredground.com/book/cheryl-new-year/",
+      "start_date": "2027-01-16 13:00:00",
+      "end_date": "2027-01-16 16:30:00",
+      "all_day": false,
+      "featured": true,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/New-Year-Workshop-2027.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$125",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 32029,
+      "title": "Keeper of the Cards: Robert",
+      "description": "Keeper of the Cards: Robert No tarot required. Robert reads a traditional deck of playing cards, sharing intuitive guidance for the coming days, weeks, and months.",
+      "excerpt": "",
+      "url": "/book/robert/",
+      "start_date": "2027-01-16 15:00:00",
+      "end_date": "2027-01-16 19:30:00",
+      "all_day": false,
+      "featured": true,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/Screenshot-2026-06-26-at-9.59.59-AM.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$55 – $99",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 35767,
+      "title": "Tarot & Astrology With Andre",
+      "description": "Tarot & Astrology with Andre (A Continuing Journey Part 2) Four-week course at Sacred Ground $222 total or $55.50 per week (just call to add your name to the list) The Tower and The Star land side by side. You know their meanings, but what are they saying together? In traditional tarot correspondences, The Tower is linked to Mars, the planet of action and conflict, and The Star to Aquarius, a sign associated with new possibilities. Read together, they raise a question you might have missed: What can you finally imagine now that the old plan has fallen apart? That’s the kind of connection you’ll explore in Andre’s four-week class. You’ll look at how a planet can bring out what’s driving a card, how a zodiac sign can change the way you read its message, and what the balance of fire, earth, air, and water can tell you about a spread. A reading full of fire might speak to someone who’s ready to act. Add a single earth card, and it might point to the practical step that makes all that momentum count. This class is for tarot readers who know their cards and want to get better at hearing the conversation between them. Who can attend This class builds on Andre’s tarot course. If you’ve completed his course, you’re eligible to register. If you have tarot experience from elsewhere and feel ready for this class, please speak with Andre personally before registering. How to register Pay $222 in full when you book online, or call Sacred Ground to put your name on the list and pay $55.50 each week when you come in. Both payment options require a commitment to all four weeks. You must sign up before the series begins and start with Week 1. Missed classes Payment is required for all four sessions, including any you miss. Please work directly with Andre to arrange a makeup.",
+      "excerpt": "",
+      "url": "https://shopsacredground.com/book/tarot-astrology/",
+      "start_date": "2027-01-17 12:00:00",
+      "end_date": "2027-01-17 14:00:00",
+      "all_day": false,
+      "featured": true,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Intuitive-tarot-cards-floating_1762837337.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$222",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 26525,
+      "title": "Reiki Share Free Community Event",
+      "description": "Reiki Share Join our Reiki Share gathering, a welcoming space for both experienced practitioners and those curious about energy healing. This community-centered event offers an opportunity to give and receive Reiki in a supportive, heart-centered environment while connecting with others on a healing path. Whether you are a Reiki Master, newly certified practitioner, or simply interested in experiencing Reiki energy, all are welcome. Participants will have the chance to practice, exchange healing energy, ask questions, and deepen their understanding of Reiki in a relaxed and nurturing setting. Come recharge, connect, and experience the power of collective healing energy within a compassionate community. Join our Reiki Share gathering, a welcoming space for both experienced practitioners and those curious about energy healing. This community-centered event offers an opportunity to give and receive Reiki in a supportive, heart-centered environment while connecting with others on a healing path. Whether you are a Reiki Master, newly certified practitioner, or simply interested in experiencing Reiki energy, all are welcome. Participants will have the chance to practice, exchange healing energy, ask questions, and deepen their understanding of Reiki in a relaxed and nurturing setting. Come recharge, connect, and experience the power of collective healing energy within a compassionate community.",
+      "excerpt": "",
+      "url": "https://shopsacredground.com/event/reiki-share-free-community-event/",
+      "start_date": "2027-01-17 15:00:00",
+      "end_date": "2027-01-17 17:00:00",
+      "all_day": false,
+      "featured": true,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_mystical-reiki-share-with-a-gl_1767925832.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "Free",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 35185,
+      "title": "Lisa Maria Intuitive Tarot and Somatic Healing",
+      "description": "With Lisa Maria at Sacred Ground, choose the session that meets you where you are: Intuitive Tarot or Somatic Healing. Intuitive Tarot opens a space of reflection and clarity. The cards—rich with symbolic wisdom—offer insight into your present moment and illuminate possibilities ahead. Lisa Maria’s calm, intuitive presence lets the messages unfold naturally, clear and easy to connect with. Thirty-minute sessions are ideal for one or two focused questions; sixty-minute sessions allow a deeper exploration of what is shifting. Somatic Healing is a one-hour, fully clothed session using tuning forks, intuitive awareness, and somatic listening within the biofield. Lisa Maria gently guides stagnant or overactive energy back toward balance, flow, and coherence. Each session is unique—some leave deeply relaxed, others with emotional release, clarity, or a lighter, more regulated sense of self. Book Tarot or Somatic Healing on her booking page. Both are offered during her Monday hours at Sacred Ground.",
+      "excerpt": "",
+      "url": "/book/lisa-maria/",
+      "start_date": "2027-01-18 12:00:00",
+      "end_date": "2027-01-18 17:00:00",
+      "all_day": false,
+      "featured": true,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/lisa-maria-tarot-somatic-cosmic-v1.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$55 – $125",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 35131,
+      "title": "Amber | Customized Therapeutic Massage Sessions",
+      "description": "Amber’s results-driven bodywork blends therapeutic technique with genuine care. Whether you’re recovering from stress, tension, or the everyday grind, your session is shaped around what your body needs most.",
+      "excerpt": "",
+      "url": "/book/amber/",
+      "start_date": "2027-01-19 12:00:00",
+      "end_date": "2027-01-19 17:00:00",
+      "all_day": false,
+      "featured": true,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Inner-Knowing-Portal-cosmic_1766408120.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$125 – $166",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 32031,
+      "title": "Keeper of the Cards: Robert",
+      "description": "Keeper of the Cards: Robert No tarot required. Robert reads a traditional deck of playing cards, sharing intuitive guidance for the coming days, weeks, and months.",
+      "excerpt": "",
+      "url": "/book/robert/",
+      "start_date": "2027-01-19 15:00:00",
+      "end_date": "2027-01-19 20:00:00",
+      "all_day": false,
+      "featured": false,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Classic-playing-cards-fanned-o_1764775825.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "$55 – $99",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 31699,
+      "title": "Meditation Free Community Event",
+      "description": "Melissa will lead this week’s free community meditation. Step away from the noise and into shared stillness. Each week, a different skilled practitioner brings a unique tone, intention, and insight to our meditation experience. To honor the peaceful environment, doors close promptly at 7:05 p.m. Please arrive early and allow extra time for parking. Our practitioners graciously take love donations and they are warmly appreciated. If you would like to shop, we invite you to do so before or after the session. Thank you for honoring our shared space.",
+      "excerpt": "",
+      "url": "https://shopsacredground.com/event/meditation-free-community-event-3/",
+      "start_date": "2027-01-19 19:00:00",
+      "end_date": "2027-01-19 20:00:00",
+      "all_day": false,
+      "featured": false,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/ai_generated_Close-up-intimate-view-of-a-sm_1762732993.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "Free",
+      "venue": {
+        "venue": "Sacred Ground"
+      }
+    },
+    {
+      "id": 31668,
+      "title": "Free Community Educational Night",
+      "description": "Mary Hoyer will present this month’s Free Community Educational Night. Reiki Weave: how to use the weaves for multi-dimensional healing. This night includes the history of Reiki Weave and how the multi-dimensional aspect was discovered for rapid healing. Join us for our Free Community Educational Night an evening of learning, connection, and spiritual growth. Each month features a different topic and guide, offering fresh insight into the practices and tools that support your journey. These gatherings are free and open to all. Come with an open heart and a curious mind no experience necessary.",
+      "excerpt": "",
+      "url": "https://shopsacredground.com/event/free-community-educational-night/",
+      "start_date": "2027-01-20 19:00:00",
+      "end_date": "2027-01-20 20:30:00",
+      "all_day": false,
+      "featured": true,
+      "timezone": "America/Chicago",
+      "image": {
+        "url": "https://shopsacredground.com/wp-content/uploads/sg-educational-night-generic.jpg"
+      },
+      "categories": [],
+      "tags": [],
+      "cost": "Free",
       "venue": {
         "venue": "Sacred Ground"
       }
