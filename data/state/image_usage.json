@@ -690,6 +690,18 @@
     },
     {
       "date": "2026-12-31",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-afternoon-spotlight-2027-01-practitioners-lita-tina-v2.jpg",
+      "rule": "afternoon_spotlight_plate",
+      "campaign": "afternoon_spotlight"
+    },
+    {
+      "date": "2026-12-31",
+      "url": "https://shopsacredground.com/wp-content/uploads/sg-morning-flyer-2026-12-31.jpg",
+      "rule": "morning_flyer",
+      "campaign": "today"
+    },
+    {
+      "date": "2026-12-31",
       "url": "https://shopsacredground.com/wp-content/uploads/04-lisa-one-week.jpg",
       "rule": "noon_event_plate",
       "campaign": "noon_event",
