@@ -198,6 +198,29 @@ class VideoSafetyTests(unittest.TestCase):
             self.skipTest("fireworks file not present")
         self.assertFalse(self._mf.flyer_is_banned_mystic_navy_pil(path))
 
+    def test_fireworks_url_uses_locked_local_file_when_wordpress_forbids_download(self):
+        from marketing import publish
+
+        url = "https://shopsacredground.com/wp-content/uploads/sg-holiday-fireworks-2027-01-01-1.mp4"
+        path = os.path.join(ROOT, "assets/sg-morning-flyer-2027-01-01-newyear-closed.mp4")
+        if not os.path.isfile(path):
+            self.skipTest("fireworks file not present")
+        with patch("urllib.request.urlopen", side_effect=OSError("forbidden")):
+            self.assertFalse(self._mf.image_url_looks_like_banned_compositor_upload(url))
+            draft = {
+                "campaign": "today",
+                "platform": "facebook",
+                "fingerprint": "today|2027-01-01|facebook|30297",
+                "status": "approved",
+                "approval_status": "approved",
+                "image": {"url": url, "rule": "morning_flyer"},
+                "notes": ["flyer_day:2027-01-01"],
+            }
+            with patch("marketing.publish.control.phase", return_value=2), patch(
+                "marketing.publish.control.is_paused", return_value=False
+            ):
+                self.assertEqual(publish.can_schedule(draft), (True, "ok"))
+
 
 del AutopilotTests
 
