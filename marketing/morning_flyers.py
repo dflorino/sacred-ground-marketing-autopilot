@@ -298,6 +298,39 @@ def _abs_asset(path: str) -> str:
     return os.path.join(ROOT, path)
 
 
+def _local_path_for_morning_url(url: str) -> str:
+    """Locked local file for a morning flyer URL, if that file is on disk.
+
+    This host often 403s `/wp-content/uploads/*`. Zernio still fetches the
+    public URL. The navy-PIL / video safety gate should inspect the locked
+    local bytes instead of failing closed on our download.
+    """
+    u = str(url or "").strip()
+    if not u:
+        return ""
+    flyers = load_flyers_config().get("flyers") or {}
+    for entry in flyers.values():
+        if not isinstance(entry, dict):
+            continue
+        pairs = [
+            (entry.get("url"), entry.get("local")),
+            (entry.get("url_instagram"), entry.get("local_instagram")),
+            (entry.get("still_url"), entry.get("still_local")),
+        ]
+        cinematic = entry.get("cinematic") if isinstance(entry.get("cinematic"), dict) else {}
+        assets = cinematic.get("assets") if isinstance(cinematic.get("assets"), dict) else {}
+        for asset in assets.values():
+            if isinstance(asset, dict):
+                pairs.append((asset.get("url"), asset.get("local")))
+        for remote, local in pairs:
+            if str(remote or "").strip() != u:
+                continue
+            abs_path = _abs_asset(str(local or "").strip())
+            if abs_path and os.path.isfile(abs_path):
+                return abs_path
+    return ""
+
+
 def entry_generation_source(entry: Optional[Dict[str, Any]]) -> str:
     if not isinstance(entry, dict):
         return ""
@@ -452,6 +485,12 @@ def image_url_is_banned_mystic_navy_pil(url: str, *, timeout: float = 20.0) -> b
     is_video_url = video_safety.url_is_video(u)
     if is_video_url and u in _VIDEO_URL_RESULTS:
         return _VIDEO_URL_RESULTS[u]
+    local = _local_path_for_morning_url(u)
+    if local:
+        banned = flyer_is_banned_mystic_navy_pil(local)
+        if is_video_url:
+            _VIDEO_URL_RESULTS[u] = banned
+        return banned
     try:
         req = urllib.request.Request(
             u,
